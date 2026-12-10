@@ -5,3 +5,7 @@ desktop.ini
 .env.*
 .vercel
 *.zip
+__pycache__/
+*.py[cod]
+*$py.class
+node_modules/
