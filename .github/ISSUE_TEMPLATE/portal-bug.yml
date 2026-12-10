@@ -1,0 +1,37 @@
+name: Portal Bug / Broken Link Report
+description: Report a broken link, UI alignment glitch, search/filter bug, or EN/HI translation issue on DigiShaala.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: portal
+    attributes:
+      label: Affected Portal Route
+      options:
+        - / (Master Gateway)
+        - /kvs/ (KVS Hub)
+        - /kvs/student/
+        - /kvs/teacher/
+        - /kvs/principal/
+        - /cbse/ (CBSE Hub)
+        - /cbse/student/
+        - /cbse/teacher/
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Portal Language Mode
+      options:
+        - English (EN)
+        - Hindi (HI)
+        - Both EN & HI
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Description & Steps to Reproduce
+      placeholder: Describe what happened and which button/section/region/school was selected.
+    validations:
+      required: true

@@ -1,0 +1,27 @@
+{
+  "name": "digishaala-platform",
+  "version": "4.1.0",
+  "private": true,
+  "description": "Unified DigiShaala digital creativity, CPD certification, DCAIS curriculum, and analytics platform for KVS & CBSE under Adobe Express for Education.",
+  "homepage": "https://digishaala.in/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kushagrakushwah/Digishaala.git"
+  },
+  "scripts": {
+    "preview": "python -m http.server 8080",
+    "verify": "python scripts/verify_portal.py",
+    "package": "python scripts/package_cloudflare.py",
+    "build:certs": "python scripts/build_certificates.py"
+  },
+  "keywords": [
+    "digishaala",
+    "adobe-express-for-education",
+    "kvs",
+    "cbse",
+    "nep-2020",
+    "cpd",
+    "dcais",
+    "cloudflare-pages"
+  ]
+}

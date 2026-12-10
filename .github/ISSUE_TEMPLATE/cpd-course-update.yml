@@ -1,0 +1,44 @@
+name: CPD Course Rollout / Update
+description: Activate an upcoming CPD module (e.g., CPD-08 to CPD-10) or update course/recording/assignment links across KVS & CBSE.
+title: "[CPD Update]: "
+labels: ["cpd", "curriculum-update"]
+body:
+  - type: input
+    id: module_code
+    attributes:
+      label: CPD Module Code
+      description: e.g., CPD-08, CPD-09, CPD-10, CPD-L
+      placeholder: CPD-08
+    validations:
+      required: true
+  - type: checkboxes
+    id: portals
+    attributes:
+      label: Target Portals
+      options:
+        - label: KVS Educator Hub (/kvs/teacher/)
+          required: false
+        - label: Teacher CBSE Portal (/cbse/teacher/)
+          required: false
+  - type: input
+    id: course_url
+    attributes:
+      label: Adobe Express Published Course URL
+      placeholder: https://new.express.adobe.com/publishedV2/...
+    validations:
+      required: true
+  - type: input
+    id: recording_url
+    attributes:
+      label: Session Recording URL (Optional)
+      placeholder: https://drive.google.com/...
+  - type: input
+    id: assignment_url
+    attributes:
+      label: Assignment Form URL (Optional)
+      placeholder: https://forms.gle/...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Syllabus / Copy Notes
+      placeholder: Mention Hindi translation updates, badges, or PDF syllabus updates needed.

@@ -1,0 +1,33 @@
+name: DigiShaala Portal QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Verify Assets, Mirrors, JS Syntax & Cloudflare Bundle
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run DigiShaala Portal Verification Suite
+        run: python scripts/verify_portal.py
+
+      - name: Dry-Package Cloudflare Pages Bundle & Validate Zip
+        run: python scripts/package_cloudflare.py --output /tmp/digishaala-ci.zip

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live DigiShaala Portal
+    url: https://digishaala.in/
+    about: Open the live DigiShaala KVS & CBSE portal platform
+  - name: Operations & Maintenance Runbook
+    url: https://github.com/kushagrakushwah/Digishaala/blob/main/docs/OPERATIONS-RUNBOOK.md
+    about: SOPs for updating CPD modules, importing certificate Excel sheets, and deploying

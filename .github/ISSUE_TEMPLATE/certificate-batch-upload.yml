@@ -1,0 +1,26 @@
+name: CPD Certificate Batch Upload
+description: Request or document a new Principal / Teacher CPD Certificate Excel batch compilation.
+title: "[Certificates]: Batch Upload — "
+labels: ["certificates", "data-update"]
+body:
+  - type: input
+    id: workbook_name
+    attributes:
+      label: Source Excel File Name & Date
+      placeholder: Principal and Teacher CPD Certificate (Dec 2026).xlsx
+    validations:
+      required: true
+  - type: checkboxes
+    id: sheets
+    attributes:
+      label: Included Excel Tabs
+      options:
+        - label: Principal sheet
+        - label: Teacher sheet
+  - type: textarea
+    id: counts
+    attributes:
+      label: Expected Record Counts & Notes
+      placeholder: "e.g., Principal: +120 rows, Teacher: +1,450 rows. Updated status from Yet to Dispatch -> Issued."
+    validations:
+      required: true
