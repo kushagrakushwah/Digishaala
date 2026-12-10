@@ -1,0 +1,26 @@
+# DigiShaala Cloudflare Redirects & Rewrites
+
+# Asset and download rewrites (serve from shared assets if accessed relatively)
+/kvs/teacher/assets/*       /assets/:splat       200
+/kvs/student/assets/*       /assets/:splat       200
+/cbse/teacher/assets/*      /assets/:splat       200
+/cbse/student/assets/*      /assets/:splat       200
+/kvs/teacher/downloads/*    /downloads/:splat    200
+/cbse/teacher/downloads/*   /downloads/:splat    200
+
+# Normalise clean URLs with trailing slash
+/kvs              /kvs/                301
+/cbse             /cbse/               301
+/kvs/student      /kvs/student/        301
+/kvs/teacher      /kvs/teacher/        301
+/kvs/principal    /kvs/principal/      301
+/cbse/student     /cbse/student/       301
+/cbse/teacher     /cbse/teacher/       301
+
+# Legacy root shortcuts
+/student          /kvs/student/        302
+/teacher          /kvs/teacher/        302
+/principal        /kvs/principal/      302
+/student/         /kvs/student/        302
+/teacher/         /kvs/teacher/        302
+/principal/       /kvs/principal/      302

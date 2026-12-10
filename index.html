@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adobe Express for Education | KVS & CBSE Digital Learning Portal</title>
+<meta name="description" content="Empowering KVS and CBSE schools across India with Adobe Express for Education under NEP 2020. Access student, teacher, and principal dashboards.">
+<meta property="og:title" content="Adobe Express for Education | KVS & CBSE Portal">
+<meta property="og:description" content="India's premier digital creative learning platform for KVS and CBSE schools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --adobe-red: #FA0F00;
+    --deep-blue: #0d1b6e;
+    --medium-blue: #1565C0;
+    --golden: #FFB300;
+    --kvs-green: #1B5E20;
+    --cbse-teal: #00695C;
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+    --text-dark: #1a1a2e;
+    --text-muted: #6c757d;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    overflow-x: hidden;
+    background: #0d1b6e;
+  }
+
+  /* PARTICLES */
+  #particles {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 0; overflow: hidden;
+  }
+  .particle {
+    position: absolute; border-radius: 50%;
+    animation: float-particle linear infinite; opacity: 0;
+  }
+  @keyframes float-particle {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.45; }
+    90% { opacity: 0.2; }
+    100% { transform: translateY(-100px) rotate(720deg); opacity: 0; }
+  }
+
+  /* NAVBAR */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 48px;
+    background: rgba(13, 27, 110, 0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    transition: all 0.3s ease;
+  }
+  nav.scrolled {
+    padding: 12px 48px;
+    background: rgba(13, 27, 110, 0.98);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.35);
+  }
+
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 38px; height: 38px;
+    background: var(--adobe-red);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 15px rgba(250, 15, 0, 0.4);
+    flex-shrink: 0;
+  }
+  .logo-icon svg { width: 22px; height: 22px; fill: white; }
+
+  .logo-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800; font-size: 1.25rem;
+    color: white; line-height: 1.15;
+  }
+  .logo-text span {
+    display: block; font-size: 0.75rem;
+    font-weight: 600; color: rgba(255,255,255,0.7);
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+
+  .nav-links { display: flex; align-items: center; gap: 8px; }
+  .nav-link {
+    color: rgba(255,255,255,0.85); text-decoration: none;
+    padding: 8px 18px; border-radius: 25px;
+    font-size: 0.9rem; font-weight: 500;
+    transition: all 0.3s;
+  }
+  .nav-link:hover { color: white; background: rgba(255,255,255,0.12); }
+  .nav-cta {
+    background: var(--adobe-red); color: white;
+    padding: 10px 22px; border-radius: 25px;
+    font-weight: 600; font-size: 0.88rem;
+    text-decoration: none; transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(250,15,0,0.3);
+  }
+  .nav-cta:hover {
+    background: #d40e00; transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(250,15,0,0.5);
+  }
+
+  /* MAIN TOP PORTALS SECTION (DIRECTLY ON FRONT/TOP) */
+  .top-portals-section {
+    position: relative;
+    padding: 120px 24px 80px;
+    background: linear-gradient(165deg,
+      #0d1b6e 0%,
+      #13227a 25%,
+      #1a237e 50%,
+      #111a4e 75%,
+      #080e30 100%
+    );
+    overflow: hidden;
+  }
+  .top-portals-section::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 20% 30%, rgba(250,15,0,0.18) 0%, transparent 55%),
+                radial-gradient(ellipse at 80% 20%, rgba(21,101,192,0.3) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 90%, rgba(255,179,0,0.12) 0%, transparent 55%);
+    pointer-events: none;
+  }
+
+  .top-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* HEADER BLOCK ON TOP */
+  .section-header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .nep-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22);
+    color: var(--golden); padding: 7px 20px; border-radius: 50px;
+    font-size: 0.82rem; font-weight: 600; margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+  }
+  .nep-tag .dot {
+    width: 8px; height: 8px; background: var(--golden);
+    border-radius: 50%; animation: pulse-dot 1.5s ease infinite;
+  }
+  @keyframes pulse-dot { 0%,100% { transform:scale(1); opacity:1; } 50% { transform:scale(1.4); opacity:0.7; } }
+
+  .section-eyebrow {
+    display: inline-block;
+    background: rgba(250,15,0,0.2);
+    color: #ff6b6b;
+    border: 1px solid rgba(250,15,0,0.4);
+    padding: 6px 22px; border-radius: 50px;
+    font-size: 0.8rem; font-weight: 800;
+    text-transform: uppercase; letter-spacing: 2px;
+    margin-bottom: 14px;
+  }
+
+  .main-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2.3rem, 5.2vw, 4.2rem);
+    font-weight: 900; color: white;
+    line-height: 1.12; margin-bottom: 14px;
+    letter-spacing: -1px;
+  }
+  .accent-gradient {
+    background: linear-gradient(90deg, #FFB300 0%, #FA0F00 70%, #ff8a80 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .main-subtitle {
+    color: rgba(255,255,255,0.78);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    max-width: 680px; margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  /* PORTAL CARDS (SIDE BY SIDE) */
+  .portals-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 32px; max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .portal-card {
+    border-radius: 24px; overflow: hidden;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    cursor: pointer; text-decoration: none;
+    display: flex; flex-direction: column;
+    background: white; border: 1px solid rgba(255,255,255,0.15);
+  }
+  .portal-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 35px 80px rgba(0,0,0,0.55);
+  }
+
+  .card-header {
+    padding: 42px 36px 30px;
+    position: relative; overflow: hidden;
+    color: white;
+  }
+  .card-header::before {
+    content: ''; position: absolute;
+    top: -50%; right: -30%; width: 280px; height: 280px;
+    border-radius: 50%; background: rgba(255,255,255,0.08);
+    pointer-events: none;
+  }
+
+  /* KVS CARD HEADER */
+  .kvs-card .card-header {
+    background: linear-gradient(135deg, #0d1b6e 0%, #1565C0 60%, #1976D2 100%);
+  }
+  /* CBSE CARD HEADER */
+  .cbse-card .card-header {
+    background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 60%, #388E3C 100%);
+  }
+
+  .card-icon {
+    width: 68px; height: 68px; border-radius: 18px;
+    background: rgba(255,255,255,0.18);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px; font-size: 34px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+  .card-board-label {
+    font-size: 0.78rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 2px;
+    color: rgba(255,255,255,0.7); margin-bottom: 6px;
+  }
+  .card-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.85rem; font-weight: 800; color: white;
+    line-height: 1.15; margin-bottom: 10px;
+  }
+  .card-tagline {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.94rem; line-height: 1.55;
+  }
+
+  .card-body {
+    padding: 32px 36px;
+    display: flex; flex-direction: column;
+    flex: 1; justify-content: space-between;
+  }
+  .portal-chips {
+    display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 26px;
+  }
+  .chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 20px; border-radius: 50px;
+    font-size: 0.9rem; font-weight: 600;
+    text-decoration: none; transition: all 0.3s;
+    border: 2px solid;
+  }
+  .kvs-card .chip {
+    color: var(--deep-blue); border-color: rgba(13,27,110,0.2);
+    background: rgba(13,27,110,0.05);
+  }
+  .kvs-card .chip:hover {
+    background: var(--deep-blue); color: white;
+    border-color: var(--deep-blue); transform: translateY(-2px);
+  }
+
+  .cbse-card .chip {
+    color: var(--kvs-green); border-color: rgba(27,94,32,0.2);
+    background: rgba(27,94,32,0.05);
+  }
+  .cbse-card .chip:hover {
+    background: var(--kvs-green); color: white;
+    border-color: var(--kvs-green); transform: translateY(-2px);
+  }
+
+  .card-cta {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 22px; border-top: 1px solid #f0f0f0;
+  }
+  .card-cta-link {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-weight: 700; font-size: 0.98rem; text-decoration: none;
+    padding: 12px 26px; border-radius: 50px; transition: all 0.3s;
+    font-family: 'Poppins', sans-serif;
+  }
+  .kvs-card .card-cta-link {
+    background: var(--deep-blue); color: white;
+    box-shadow: 0 4px 15px rgba(13,27,110,0.3);
+  }
+  .kvs-card .card-cta-link:hover {
+    background: #0a1555; transform: translateX(4px);
+    box-shadow: 0 8px 25px rgba(13,27,110,0.5);
+  }
+  .cbse-card .card-cta-link {
+    background: var(--kvs-green); color: white;
+    box-shadow: 0 4px 15px rgba(27,94,32,0.3);
+  }
+  .cbse-card .card-cta-link:hover {
+    background: #145214; transform: translateX(4px);
+    box-shadow: 0 8px 25px rgba(27,94,32,0.5);
+  }
+  .card-portal-count {
+    font-size: 0.82rem; color: var(--text-muted); font-weight: 600;
+  }
+
+  /* NEP SECTION */
+  .nep-section {
+    background: #ffffff;
+    padding: 90px 24px;
+    color: var(--text-dark);
+  }
+  .nep-content {
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .nep-badge {
+    display: inline-block;
+    background: rgba(250,15,0,0.1); color: var(--adobe-red);
+    padding: 7px 22px; border-radius: 50px;
+    font-size: 0.82rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 18px;
+  }
+  .nep-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+    font-weight: 800; color: var(--deep-blue);
+    line-height: 1.25; margin-bottom: 16px;
+  }
+  .nep-desc {
+    color: var(--text-muted);
+    font-size: 1.05rem; line-height: 1.75;
+    max-width: 760px; margin: 0 auto 50px;
+  }
+
+  .nep-features {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 28px; text-align: left;
+  }
+  .nep-feature {
+    background: #f8f9fc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px; padding: 32px 26px;
+    transition: all 0.3s ease;
+  }
+  .nep-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.08);
+    border-color: #cbd5e1;
+  }
+  .nep-feature-icon { font-size: 2.6rem; margin-bottom: 16px; }
+  .nep-feature h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.15rem; font-weight: 700;
+    margin-bottom: 10px; color: var(--deep-blue);
+  }
+  .nep-feature p {
+    color: #4a5568; font-size: 0.92rem; line-height: 1.65;
+  }
+
+
+  /* FOOTER */
+  footer {
+    background: #040924;
+    color: rgba(255,255,255,0.65);
+    padding: 40px 24px 32px;
+    text-align: center;
+  }
+  .footer-links {
+    display: flex; justify-content: center; gap: 24px;
+    flex-wrap: wrap; margin-bottom: 36px;
+  }
+  .footer-links a {
+    color: rgba(255,255,255,0.7); text-decoration: none;
+    font-size: 0.9rem; font-weight: 500;
+    transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--golden); }
+
+  .footer-divider {
+    border: none; border-top: 1px solid rgba(255,255,255,0.1);
+    margin: 24px auto; max-width: 900px;
+  }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px; max-width: 900px; margin: 0 auto;
+    font-size: 0.82rem; color: rgba(255,255,255,0.45);
+  }
+  .adobe-badge {
+    background: var(--adobe-red); color: white;
+    padding: 2px 10px; border-radius: 4px;
+    font-weight: 700; font-size: 0.72rem; letter-spacing: 0.5px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .portals-grid { grid-template-columns: 1fr; max-width: 550px; }
+    .nep-features { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    nav { padding: 12px 18px; }
+    .nav-links { display: none; }
+    .top-portals-section { padding: 100px 16px 50px; }
+    .card-header { padding: 32px 24px 24px; }
+    .card-body { padding: 24px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div id="particles"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="/" class="nav-logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M15.1 2H24v20L15.1 2zM8.9 2H0v20L8.9 2zM12 9.4L17.6 22h-3.8l-1.6-4H8.1L12 9.4z"/></svg>
+    </div>
+    <div class="logo-text">
+      Adobe Express
+      <span>for Education</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="/kvs/" class="nav-link">🏫 KVS Portal</a>
+    <a href="/cbse/" class="nav-link">🎓 CBSE Portal</a>
+    <a href="/kvs/" class="nav-cta">Launch Portal →</a>
+  </div>
+</nav>
+
+<!-- TOP FRONT SECTION: CHOOSE YOUR PORTAL (TWO BOARDS. ONE MISSION. DIGITAL INDIA) -->
+<section class="top-portals-section">
+  <div class="top-container">
+
+    <div class="section-header">
+      <div class="nep-tag">
+        <span class="dot"></span>
+        Adobe Express for Education | NEP 2020 Digital Initiative
+      </div>
+      <br>
+      <div class="section-eyebrow">CHOOSE YOUR PORTAL</div>
+      <h1 class="main-title">Two Boards. One Mission.<br><span class="accent-gradient">Digital Education.</span></h1>
+      <p class="main-subtitle">Select your educational board to access student activities, teacher resources, and administrative dashboards.</p>
+    </div>
+
+    <!-- THE 2 BIG PORTAL CARDS ON FRONT TOP -->
+    <div class="portals-grid">
+
+      <!-- KVS CARD -->
+      <a href="/kvs/" class="portal-card kvs-card">
+        <div class="card-header">
+          <div class="card-icon">🏫</div>
+          <div class="card-board-label">Kendriya Vidyalaya Sangathan</div>
+          <div class="card-title">KVS Digital<br>Learning Hub</div>
+          <div class="card-tagline">Access student activities, teacher CPD modules, and principal dashboards for KVS schools across India.</div>
+        </div>
+        <div class="card-body">
+          <div class="portal-chips">
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/kvs/student/';">
+              <span>🎒</span> Student
+            </span>
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/kvs/teacher/';">
+              <span>👨‍🏫</span> Teacher
+            </span>
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/kvs/principal/';">
+              <span>🏛️</span> Principal
+            </span>
+          </div>
+          <div class="card-cta">
+            <span class="card-cta-link">
+              Enter KVS Portal
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            <span class="card-portal-count">3 Portals Available</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- CBSE CARD -->
+      <a href="/cbse/" class="portal-card cbse-card">
+        <div class="card-header">
+          <div class="card-icon">🎓</div>
+          <div class="card-board-label">Central Board of Secondary Education</div>
+          <div class="card-title">CBSE Digital<br>Learning Hub</div>
+          <div class="card-tagline">Explore creative learning activities, track progress, and manage your CBSE school's Adobe Express program.</div>
+        </div>
+        <div class="card-body">
+          <div class="portal-chips">
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/cbse/student/';">
+              <span>🎒</span> Student
+            </span>
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/cbse/teacher/';">
+              <span>👨‍🏫</span> Teacher
+            </span>
+          </div>
+          <div class="card-cta">
+            <span class="card-cta-link">
+              Enter CBSE Portal
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            <span class="card-portal-count">2 Portals Available</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- NEP 2020 SECTION (KEPT AS REQUESTED) -->
+<section class="nep-section">
+  <div class="nep-content">
+    <div class="nep-badge">NEP 2020 Aligned</div>
+    <h2 class="nep-title">Transforming Education with<br>Creative Digital Skills</h2>
+    <p class="nep-desc">Built on the vision of NEP 2020 — equipping every Indian student and teacher with 21st-century digital creativity skills through Adobe Express for Education, completely free for all KVS and CBSE schools.</p>
+
+    <div class="nep-features">
+      <div class="nep-feature">
+        <div class="nep-feature-icon">🎨</div>
+        <h3>Creative Learning</h3>
+        <p>Monthly Adobe Express activities aligned with curriculum — posters, presentations, videos, and infographics.</p>
+      </div>
+      <div class="nep-feature">
+        <div class="nep-feature-icon">📊</div>
+        <h3>Progress Tracking</h3>
+        <p>Real-time dashboards for teachers and principals to monitor student participation and project completion.</p>
+      </div>
+      <div class="nep-feature">
+        <div class="nep-feature-icon">🏆</div>
+        <h3>CPD &amp; Certification</h3>
+        <p>Professional development modules for teachers to earn Adobe certifications and advance their digital skills.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/kvs/">KVS Portal</a>
+    <a href="/kvs/student/">KVS Student</a>
+    <a href="/kvs/teacher/">KVS Teacher</a>
+    <a href="/kvs/principal/">KVS Principal</a>
+    <a href="/cbse/">CBSE Portal</a>
+    <a href="/cbse/student/">CBSE Student</a>
+    <a href="/cbse/teacher/">CBSE Teacher</a>
+  </div>
+
+  <hr class="footer-divider">
+
+  <div class="footer-bottom">
+    <div>© 2026 Adobe Express for Education · All rights reserved</div>
+    <div>Powered by <span class="adobe-badge">Adobe</span> Express for Education</div>
+    <div>Built for India's 1.5 Crore+ Students</div>
+  </div>
+</footer>
+
+<script>
+  // Floating Particles
+  (function() {
+    const container = document.getElementById('particles');
+    const colors = ['#FA0F00','#FFB300','#1565C0','rgba(255,255,255,0.4)','#4CAF50'];
+    for (let i = 0; i < 35; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      const size = Math.random() * 10 + 4;
+      p.style.cssText = `width:${size}px;height:${size}px;background:${colors[Math.floor(Math.random()*colors.length)]};left:${Math.random()*100}%;animation-duration:${Math.random()*15+12}s;animation-delay:${Math.random()*8}s;`;
+      container.appendChild(p);
+    }
+  })();
+
+  // Navbar Scroll Effect
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
+  });
+</script>
+</body>
+</html>

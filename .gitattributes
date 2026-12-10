@@ -1,0 +1,17 @@
+# Prevent line-ending conversion on binary assets (especially ASCII-header PDFs on Windows)
+* text=auto
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.xlsx binary
+*.xls binary
+*.docx binary
+*.doc binary
+*.zip binary
+*.woff binary
+*.woff2 binary
+*.ttf binary

@@ -1,0 +1,590 @@
+﻿{
+  "meta": {
+    "title": "Adobe Express for Education",
+    "version": "2.0.0",
+    "author": "Adobe Education Team"
+  },
+  "common": {
+    "siteTitle": {
+      "en": "Adobe Express for Education",
+      "hi": "à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤«à¥‰à¤° à¤à¤œà¥à¤•à¥‡à¤¶à¤¨"
+    },
+    "tagline": {
+      "en": "Official Digital Learning & Creative Skills Portal",
+      "hi": "à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¶à¤¿à¤•à¥à¤·à¤£ à¤à¤µà¤‚ à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤•à¥Œà¤¶à¤² à¤ªà¥‹à¤°à¥à¤Ÿà¤²"
+    },
+    "homeLink": {
+      "en": "Home",
+      "hi": "à¤¹à¥‹à¤®"
+    },
+    "teacherLink": {
+      "en": "Teacher Portal",
+      "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤ªà¥‹à¤°à¥à¤Ÿà¤²"
+    },
+    "studentLink": {
+      "en": "Student Portal",
+      "hi": "à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤ªà¥‹à¤°à¥à¤Ÿà¤²"
+    },
+    "backHome": {
+      "en": "â† Back to Portal Home",
+      "hi": "â† à¤ªà¥‹à¤°à¥à¤Ÿà¤² à¤¹à¥‹à¤® à¤ªà¤° à¤µà¤¾à¤ªà¤¸"
+    },
+    "searchPlaceholder": {
+      "en": "Search curriculum, CPD modules, or activities...",
+      "hi": "à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤®, à¤¸à¥€à¤ªà¥€à¤¡à¥€ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² à¤¯à¤¾ à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚ à¤–à¥‹à¤œà¥‡à¤‚..."
+    },
+    "openBtn": {
+      "en": "Open Resource",
+      "hi": "à¤¸à¤‚à¤¸à¤¾à¤§à¤¨ à¤–à¥‹à¤²à¥‡à¤‚"
+    },
+    "watchTutorial": {
+      "en": "Watch Tutorial",
+      "hi": "à¤Ÿà¥à¤¯à¥‚à¤Ÿà¥‹à¤°à¤¿à¤¯à¤² à¤¦à¥‡à¤–à¥‡à¤‚"
+    },
+    "openActivity": {
+      "en": "Open in Express",
+      "hi": "à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤®à¥‡à¤‚ à¤–à¥‹à¤²à¥‡à¤‚"
+    },
+    "submitActivity": {
+      "en": "Submit Project",
+      "hi": "à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤•à¤°à¥‡à¤‚"
+    },
+    "copyLink": {
+      "en": "Copy Link",
+      "hi": "à¤²à¤¿à¤‚à¤• à¤•à¥‰à¤ªà¥€ à¤•à¤°à¥‡à¤‚"
+    },
+    "linkCopied": {
+      "en": "Link copied to clipboard!",
+      "hi": "à¤²à¤¿à¤‚à¤• à¤•à¥à¤²à¤¿à¤ªà¤¬à¥‹à¤°à¥à¤¡ à¤ªà¤° à¤•à¥‰à¤ªà¥€ à¤¹à¥‹ à¤—à¤¯à¤¾!"
+    }
+  },
+  "home": {
+    "badge": {
+      "en": "Ministry of Education & Adobe Certified Initiative",
+      "hi": "à¤¶à¤¿à¤•à¥à¤·à¤¾ à¤®à¤‚à¤¤à¥à¤°à¤¾à¤²à¤¯ à¤à¤µà¤‚ à¤à¤¡à¥‹à¤¬ à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤ªà¤¹à¤²"
+    },
+    "welcomeTitle": {
+      "en": "Empowering Every Classroom with Creative Digital Skills",
+      "hi": "à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤•à¥Œà¤¶à¤² à¤¸à¥‡ à¤¹à¤° à¤•à¤•à¥à¤·à¤¾ à¤•à¤¾ à¤¸à¤¶à¤•à¥à¤¤à¤¿à¤•à¤°à¤£"
+    },
+    "welcomeSubtitle": {
+      "en": "A unified enterprise platform providing verified educator credentials, 5 accredited CPD modules, and a 12-month student project studio.",
+      "hi": "à¤à¤• à¤à¤•à¥€à¤•à¥ƒà¤¤ à¤®à¤‚à¤š à¤œà¥‹ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤¶à¤¿à¤•à¥à¤·à¤• à¤•à¥à¤°à¥‡à¤¡à¥‡à¤‚à¤¶à¤¿à¤¯à¤²à¥à¤¸, 5 à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤¾ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤¸à¥€à¤ªà¥€à¤¡à¥€ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² à¤”à¤° 12-à¤®à¤¾à¤¹ à¤•à¤¾ à¤›à¤¾à¤¤à¥à¤° à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¸à¥à¤Ÿà¥‚à¤¡à¤¿à¤¯à¥‹ à¤ªà¥à¤°à¤¦à¤¾à¤¨ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+    },
+    "stats": [
+      { "num": "5", "label": { "en": "CPD Modules", "hi": "à¤¸à¥€à¤ªà¥€à¤¡à¥€ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤²" } },
+      { "num": "12", "label": { "en": "Monthly Activities", "hi": "à¤®à¤¾à¤¹à¤µà¤¾à¤° à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚" } },
+      { "num": "16+", "label": { "en": "DCAIS Projects", "hi": "à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿà¥à¤¸" } },
+      { "num": "100%", "label": { "en": "Free for Schools", "hi": "à¤¸à¥à¤•à¥‚à¤²à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤¨à¤¿à¤ƒà¤¶à¥à¤²à¥à¤•" } }
+    ],
+    "teacherCard": {
+      "title": { "en": "Teacher Portal", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤ªà¥‹à¤°à¥à¤Ÿà¤²" },
+      "badge": { "en": "For Educators & Administrators", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤•à¥‹à¤‚ à¤à¤µà¤‚ à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤•à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤" },
+      "desc": {
+        "en": "Authenticate with your institutional Adobe ID, complete 5 accredited Continuous Professional Development (CPD) modules, and explore the complete DCAIS curriculum repository.",
+        "hi": "à¤…à¤ªà¤¨à¥€ à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤à¤¡à¥‹à¤¬ à¤†à¤ˆà¤¡à¥€ à¤¸à¥‡ à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤•à¤°à¥‡à¤‚, 5 à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤¾ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤¸à¥€à¤ªà¥€à¤¡à¥€ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² à¤ªà¥‚à¤°à¥‡ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤­à¤‚à¤¡à¤¾à¤° à¤¦à¥‡à¤–à¥‡à¤‚à¥¤"
+      },
+      "cta": { "en": "Open Teacher Portal â†’", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤ªà¥‹à¤°à¥à¤Ÿà¤² à¤–à¥‹à¤²à¥‡à¤‚ â†’" },
+      "highlights": [
+        { "en": "Adobe ID & SSO Institutional Access", "hi": "à¤à¤¡à¥‹à¤¬ à¤†à¤ˆà¤¡à¥€ à¤à¤µà¤‚ à¤à¤¸à¤à¤¸à¤“ à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤ªà¤¹à¥à¤‚à¤š" },
+        { "en": "5 Continuous Professional Development (CPD) Modules", "hi": "5 à¤¸à¤¤à¤¤ à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• à¤µà¤¿à¤•à¤¾à¤¸ (à¤¸à¥€à¤ªà¥€à¤¡à¥€) à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤²" },
+        { "en": "DCAIS E-Modules, Teacher Manual & Activities Tree", "hi": "à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤ˆ-à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤², à¤¶à¤¿à¤•à¥à¤·à¤• à¤¨à¤¿à¤¯à¤®à¤¾à¤µà¤²à¥€ à¤”à¤° à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚" }
+      ]
+    },
+    "studentCard": {
+      "title": { "en": "Student Portal", "hi": "à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤ªà¥‹à¤°à¥à¤Ÿà¤²" },
+      "badge": { "en": "For Grades 6â€“12 Students", "hi": "à¤•à¤•à¥à¤·à¤¾ 6â€“12 à¤•à¥‡ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¤¿à¤¯à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤" },
+      "desc": {
+        "en": "An interactive 12-month creative dashboard. Select your current month, watch step-by-step video tutorials, design in Adobe Express, and submit completed projects.",
+        "hi": "à¤à¤• à¤‡à¤‚à¤Ÿà¤°à¥ˆà¤•à¥à¤Ÿà¤¿à¤µ 12-à¤®à¤¹à¥€à¤¨à¥‡ à¤•à¤¾ à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤¡à¥ˆà¤¶à¤¬à¥‹à¤°à¥à¤¡à¥¤ à¤…à¤ªà¤¨à¤¾ à¤®à¤¹à¥€à¤¨à¤¾ à¤šà¥à¤¨à¥‡à¤‚, à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤Ÿà¥à¤¯à¥‚à¤Ÿà¥‹à¤°à¤¿à¤¯à¤² à¤¦à¥‡à¤–à¥‡à¤‚, à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤®à¥‡à¤‚ à¤¬à¤¨à¤¾à¤à¤‚ à¤”à¤° à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤"
+      },
+      "cta": { "en": "Open Student Portal â†’", "hi": "à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤ªà¥‹à¤°à¥à¤Ÿà¤² à¤–à¥‹à¤²à¥‡à¤‚ â†’" },
+      "highlights": [
+        { "en": "12 Month-Wise Curriculum Projects (Janâ€“Dec)", "hi": "12 à¤®à¤¾à¤¹à¤µà¤¾à¤° à¤¶à¥ˆà¤•à¥à¤·à¤£à¤¿à¤• à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿà¥à¤¸ (à¤œà¤¨à¤µà¤°à¥€â€“à¤¦à¤¿à¤¸à¤‚à¤¬à¤°)" },
+        { "en": "Step-by-Step Video Tutorials", "hi": "à¤šà¤°à¤£-à¤¦à¤°-à¤šà¤°à¤£ à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤Ÿà¥à¤¯à¥‚à¤Ÿà¥‹à¤°à¤¿à¤¯à¤²" },
+        { "en": "Direct Cloud Project Submission", "hi": "à¤¸à¥€à¤§à¤¾ à¤•à¥à¤²à¤¾à¤‰à¤¡ à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¸à¤¬à¤®à¤¿à¤¶à¤¨" }
+      ]
+    }
+  },
+  "teacher": {
+    "title": {
+      "en": "Educator Dashboard & Curriculum Hub",
+      "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤¡à¥ˆà¤¶à¤¬à¥‹à¤°à¥à¤¡ à¤à¤µà¤‚ à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤•à¥‡à¤‚à¤¦à¥à¤°"
+    },
+    "subtitle": {
+      "en": "Institutional credential management, accredited professional training (CPD 1â€“5), and DCAIS instructional resources",
+      "hi": "à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤•à¥à¤°à¥‡à¤¡à¥‡à¤‚à¤¶à¤¿à¤¯à¤² à¤ªà¥à¤°à¤¬à¤‚à¤§à¤¨, à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• à¤ªà¥à¤°à¤¶à¤¿à¤•à¥à¤·à¤£ (à¤¸à¥€à¤ªà¥€à¤¡à¥€ 1â€“5), à¤”à¤° à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤¶à¤¿à¤•à¥à¤·à¤£ à¤¸à¤‚à¤¸à¤¾à¤§à¤¨"
+    },
+    "adobeIdSection": {
+      "title": {
+        "en": "A. Adobe ID & Password Section",
+        "hi": "à¤. à¤à¤¡à¥‹à¤¬ à¤†à¤ˆà¤¡à¥€ à¤à¤µà¤‚ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤…à¤¨à¥à¤­à¤¾à¤—"
+      },
+      "desc": {
+        "en": "Dedicated credential management, license verification, and institutional authentication guidance for school teachers.",
+        "hi": "à¤¸à¥à¤•à¥‚à¤² à¤•à¥‡ à¤¶à¤¿à¤•à¥à¤·à¤•à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤®à¤°à¥à¤ªà¤¿à¤¤ à¤•à¥à¤°à¥‡à¤¡à¥‡à¤‚à¤¶à¤¿à¤¯à¤² à¤ªà¥à¤°à¤¬à¤‚à¤§à¤¨, à¤²à¤¾à¤‡à¤¸à¥‡à¤‚à¤¸ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¨ à¤”à¤° à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨à¥¤"
+      },
+      "notice": {
+        "title": { "en": "Teacher Login Instructions:", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤²à¥‰à¤—à¤¿à¤¨ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶:" },
+        "text": {
+          "en": "When signing in to Adobe Express, always select 'Company or School Account' and input your registered institutional/school domain email ID.",
+          "hi": "à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤®à¥‡à¤‚ à¤¸à¤¾à¤‡à¤¨ à¤‡à¤¨ à¤•à¤°à¤¤à¥‡ à¤¸à¤®à¤¯, à¤¹à¤®à¥‡à¤¶à¤¾ 'Company or School Account' à¤šà¥à¤¨à¥‡à¤‚ à¤”à¤° à¤…à¤ªà¤¨à¤¾ à¤ªà¤‚à¤œà¥€à¤•à¥ƒà¤¤ à¤¸à¥à¤•à¥‚à¤² à¤¡à¥‹à¤®à¥‡à¤¨ à¤ˆà¤®à¥‡à¤² à¤¦à¤°à¥à¤œ à¤•à¤°à¥‡à¤‚à¥¤"
+        }
+      },
+      "items": [
+        {
+          "id": "adobe-id-info",
+          "icon": "ðŸ”‘",
+          "title": { "en": "Adobe ID & Institutional Email", "hi": "à¤à¤¡à¥‹à¤¬ à¤†à¤ˆà¤¡à¥€ à¤à¤µà¤‚ à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤ˆà¤®à¥‡à¤²" },
+          "desc": { "en": "Guidelines on using your school-provisioned email for full Adobe Express enterprise features.", "hi": "à¤ªà¥‚à¤°à¥à¤£ à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤¸à¥à¤µà¤¿à¤§à¤¾à¤“à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤ªà¤¨à¥‡ à¤¸à¥à¤•à¥‚à¤² à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤ªà¥à¤°à¤¦à¤¤à¥à¤¤ à¤ˆà¤®à¥‡à¤² à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤¦à¤¿à¤¶à¤¾à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¥¤" },
+          "link": "https://helpx.adobe.com/enterprise/using/edu-deployment.html",
+          "action": { "en": "View ID Guide", "hi": "à¤†à¤ˆà¤¡à¥€ à¤—à¤¾à¤‡à¤¡ à¤¦à¥‡à¤–à¥‡à¤‚" }
+        },
+        {
+          "id": "credentials-guide",
+          "icon": "ðŸ›¡ï¸",
+          "title": { "en": "Password & Login Credentials Guidance", "hi": "à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤à¤µà¤‚ à¤²à¥‰à¤—à¤¿à¤¨ à¤•à¥à¤°à¥‡à¤¡à¥‡à¤‚à¤¶à¤¿à¤¯à¤² à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨" },
+          "desc": { "en": "Best practices for setting strong passwords, maintaining security, and institutional credential compliance.", "hi": "à¤®à¤œà¤¬à¥‚à¤¤ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤¸à¥‡à¤Ÿ à¤•à¤°à¤¨à¥‡, à¤¸à¥à¤°à¤•à¥à¤·à¤¾ à¤¬à¤¨à¤¾à¤ à¤°à¤–à¤¨à¥‡ à¤”à¤° à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤•à¥à¤°à¥‡à¤¡à¥‡à¤‚à¤¶à¤¿à¤¯à¤² à¤…à¤¨à¥à¤ªà¤¾à¤²à¤¨ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤°à¥à¤µà¥‹à¤¤à¥à¤¤à¤® à¤…à¤­à¥à¤¯à¤¾à¤¸à¥¤" },
+          "link": "https://helpx.adobe.com/manage-account/using/create-update-adobe-id.html",
+          "action": { "en": "Credential Guide", "hi": "à¤•à¥à¤°à¥‡à¤¡à¥‡à¤‚à¤¶à¤¿à¤¯à¤² à¤—à¤¾à¤‡à¤¡" }
+        },
+        {
+          "id": "direct-portal",
+          "icon": "ðŸš€",
+          "title": { "en": "Direct Login to Adobe Express for Education", "hi": "à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤«à¥‰à¤° à¤à¤œà¥à¤•à¥‡à¤¶à¤¨ à¤¡à¤¾à¤¯à¤°à¥‡à¤•à¥à¤Ÿ à¤²à¥‰à¤—à¤¿à¤¨" },
+          "desc": { "en": "Direct launch link to the official web application workspace with single-click sign-in.", "hi": "à¤¸à¤¿à¤‚à¤—à¤²-à¤•à¥à¤²à¤¿à¤• à¤¸à¤¾à¤‡à¤¨-à¤‡à¤¨ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤µà¥‡à¤¬ à¤à¤ªà¥à¤²à¤¿à¤•à¥‡à¤¶à¤¨ à¤•à¤¾à¤°à¥à¤¯à¤•à¥à¤·à¥‡à¤¤à¥à¤° à¤•à¤¾ à¤¸à¥€à¤§à¤¾ à¤²à¤¿à¤‚à¤•à¥¤" },
+          "link": "https://express.adobe.com",
+          "action": { "en": "Launch Express", "hi": "à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤–à¥‹à¤²à¥‡à¤‚" }
+        },
+        {
+          "id": "password-reset",
+          "icon": "ðŸ”„",
+          "title": { "en": "Password Reset & Account Recovery Support", "hi": "à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤°à¥€à¤¸à¥‡à¤Ÿ à¤à¤µà¤‚ à¤–à¤¾à¤¤à¤¾ à¤ªà¥à¤¨à¤°à¥à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤à¤¿ à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾" },
+          "desc": { "en": "Official self-service password recovery and technical support portal for teachers.", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤•à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤¸à¥à¤µ-à¤¸à¥‡à¤µà¤¾ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤ªà¥à¤¨à¤°à¥à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤à¤¿ à¤”à¤° à¤¤à¤•à¤¨à¥€à¤•à¥€ à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾ à¤ªà¥‹à¤°à¥à¤Ÿà¤²à¥¤" },
+          "link": "https://account.adobe.com/reset-password",
+          "action": { "en": "Reset Password", "hi": "à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤°à¥€à¤¸à¥‡à¤Ÿ" }
+        },
+        {
+          "id": "sso-instructions",
+          "icon": "ðŸŒ",
+          "title": { "en": "Single Sign-On (SSO) & School Account Instructions", "hi": "à¤¸à¤¿à¤‚à¤—à¤² à¤¸à¤¾à¤‡à¤¨-à¤‘à¤¨ (à¤à¤¸à¤à¤¸à¤“) à¤à¤µà¤‚ à¤¸à¥à¤•à¥‚à¤² à¤–à¤¾à¤¤à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶" },
+          "desc": { "en": "Step-by-step instructions for institutional Google Workspace or Microsoft Azure AD single sign-on.", "hi": "à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤—à¤¤ à¤—à¥‚à¤—à¤² à¤µà¤°à¥à¤•à¤¸à¥à¤ªà¥‡à¤¸ à¤¯à¤¾ à¤®à¤¾à¤‡à¤•à¥à¤°à¥‹à¤¸à¥‰à¤«à¥à¤Ÿ à¤à¤œà¤¼à¥à¤¯à¥‹à¤° à¤à¤¡à¥€ à¤¸à¤¿à¤‚à¤—à¤² à¤¸à¤¾à¤‡à¤¨-à¤‘à¤¨ à¤•à¥‡ à¤²à¤¿à¤ à¤šà¤°à¤£-à¤¦à¤°-à¤šà¤°à¤£ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¥¤" },
+          "link": "https://helpx.adobe.com/enterprise/using/sso.html",
+          "action": { "en": "SSO Instructions", "hi": "à¤à¤¸à¤à¤¸à¤“ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶" }
+        }
+      ]
+    },
+    "cpdSection": {
+      "title": {
+        "en": "B. CPD â€“ Continuous Professional Development",
+        "hi": "à¤¬à¥€. à¤¸à¥€à¤ªà¥€à¤¡à¥€ â€“ à¤¸à¤¤à¤¤ à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• à¤µà¤¿à¤•à¤¾à¤¸"
+      },
+      "desc": {
+        "en": "5 progressive, accredited modules designed to equip educators with foundational to advanced digital creativity pedagogy.",
+        "hi": "5 à¤ªà¥à¤°à¤—à¤¤à¤¿à¤¶à¥€à¤², à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤¾ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² à¤œà¥‹ à¤¶à¤¿à¤•à¥à¤·à¤•à¥‹à¤‚ à¤•à¥‹ à¤¬à¥à¤¨à¤¿à¤¯à¤¾à¤¦à¥€ à¤¸à¥‡ à¤²à¥‡à¤•à¤° à¤‰à¤¨à¥à¤¨à¤¤ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤•à¤¤à¤¾ à¤¶à¤¿à¤•à¥à¤·à¤£ à¤¸à¥‡ à¤²à¥ˆà¤¸ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¡à¤¿à¤œà¤¼à¤¾à¤‡à¤¨ à¤•à¤¿à¤ à¤—à¤ à¤¹à¥ˆà¤‚à¥¤"
+      },
+      "modules": [
+        {
+          "id": "cpd-1",
+          "code": "CPD 1",
+          "hours": "2 Hours â€¢ Foundational",
+          "title": {
+            "en": "CPD 1: Introduction to Adobe Express in the Classroom",
+            "hi": "à¤¸à¥€à¤ªà¥€à¤¡à¥€ 1: à¤•à¤•à¥à¤·à¤¾ à¤®à¥‡à¤‚ à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤•à¤¾ à¤ªà¤°à¤¿à¤šà¤¯"
+          },
+          "objective": {
+            "en": "Understand cloud-based creative workspaces, template customization, and digital visual literacy for daily school lessons.",
+            "hi": "à¤¦à¥ˆà¤¨à¤¿à¤• à¤¸à¥à¤•à¥‚à¤² à¤ªà¤¾à¤ à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤•à¥à¤²à¤¾à¤‰à¤¡-à¤†à¤§à¤¾à¤°à¤¿à¤¤ à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤•à¤¾à¤°à¥à¤¯à¤•à¥à¤·à¥‡à¤¤à¥à¤°, à¤Ÿà¥‡à¤®à¥à¤ªà¥à¤²à¥‡à¤Ÿ à¤…à¤¨à¥à¤•à¥‚à¤²à¤¨ à¤”à¤° à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¦à¥ƒà¤¶à¥à¤¯ à¤¸à¤¾à¤•à¥à¤·à¤°à¤¤à¤¾ à¤•à¥‹ à¤¸à¤®à¤à¤¨à¤¾à¥¤"
+          },
+          "content": {
+            "en": "Guided walkthrough video on Express tools, educator starter assets, and school template library.",
+            "hi": "à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤Ÿà¥‚à¤²à¥à¤¸, à¤¶à¤¿à¤•à¥à¤·à¤• à¤¸à¥à¤Ÿà¤¾à¤°à¥à¤Ÿà¤° à¤¸à¤¾à¤®à¤—à¥à¤°à¥€ à¤”à¤° à¤¸à¥à¤•à¥‚à¤² à¤Ÿà¥‡à¤®à¥à¤ªà¥à¤²à¥‡à¤Ÿ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤ªà¤° à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤¤ à¤µà¥€à¤¡à¤¿à¤¯à¥‹à¥¤"
+          },
+          "assignment": {
+            "en": "Design an inspiring Welcome to Class bulletin poster or subject overview infographic.",
+            "hi": "à¤•à¤•à¥à¤·à¤¾ à¤¸à¥à¤µà¤¾à¤—à¤¤ à¤¬à¥à¤²à¥‡à¤Ÿà¤¿à¤¨ à¤ªà¥‹à¤¸à¥à¤Ÿà¤° à¤¯à¤¾ à¤µà¤¿à¤·à¤¯ à¤…à¤µà¤²à¥‹à¤•à¤¨ à¤‡à¤¨à¥à¤«à¥‹à¤—à¥à¤°à¤¾à¤«à¤¿à¤• à¤¡à¤¿à¤œà¤¾à¤‡à¤¨ à¤•à¤°à¥‡à¤‚à¥¤"
+          },
+          "contentLink": "https://edex.adobe.com/courses/express-in-the-classroom",
+          "assignmentLink": "https://express.adobe.com/sp/design/posters",
+          "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+        },
+        {
+          "id": "cpd-2",
+          "code": "CPD 2",
+          "hours": "2.5 Hours â€¢ Pedagogy",
+          "title": {
+            "en": "CPD 2: Visual Storytelling & Graphic Design for Educators",
+            "hi": "à¤¸à¥€à¤ªà¥€à¤¡à¥€ 2: à¤¶à¤¿à¤•à¥à¤·à¤•à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤¦à¥ƒà¤¶à¥à¤¯ à¤•à¤¹à¤¾à¤¨à¥€ à¤”à¤° à¤—à¥à¤°à¤¾à¤«à¤¿à¤• à¤¡à¤¿à¤œà¤¾à¤‡à¤¨"
+          },
+          "objective": {
+            "en": "Apply design principles (color theory, typography, hierarchy, alignment) to turn dry text into memorable visual learning aids.",
+            "hi": "à¤ªà¤¾à¤ à¥à¤¯ à¤¸à¤¾à¤®à¤—à¥à¤°à¥€ à¤•à¥‹ à¤¯à¤¾à¤¦à¤—à¤¾à¤° à¤¦à¥ƒà¤¶à¥à¤¯ à¤¶à¤¿à¤•à¥à¤·à¤£ à¤¸à¤¾à¤®à¤—à¥à¤°à¥€ à¤®à¥‡à¤‚ à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¡à¤¿à¤œà¤¾à¤‡à¤¨ à¤¸à¤¿à¤¦à¥à¤§à¤¾à¤‚à¤¤à¥‹à¤‚ (à¤°à¤‚à¤— à¤¸à¤¿à¤¦à¥à¤§à¤¾à¤‚à¤¤, à¤Ÿà¤¾à¤‡à¤ªà¥‹à¤—à¥à¤°à¤¾à¤«à¥€, à¤ªà¤¦à¤¾à¤¨à¥à¤•à¥à¤°à¤®) à¤•à¥‹ à¤²à¤¾à¤—à¥‚ à¤•à¤°à¤¨à¤¾à¥¤"
+          },
+          "content": {
+            "en": "Comprehensive graphic design principles eBook, Adobe color palettes guide, and sample classroom decks.",
+            "hi": "à¤µà¥à¤¯à¤¾à¤ªà¤• à¤—à¥à¤°à¤¾à¤«à¤¿à¤• à¤¡à¤¿à¤œà¤¾à¤‡à¤¨ à¤¸à¤¿à¤¦à¥à¤§à¤¾à¤‚à¤¤ à¤ˆ-à¤¬à¥à¤•, à¤à¤¡à¥‹à¤¬ à¤°à¤‚à¤— à¤ªà¥ˆà¤²à¥‡à¤Ÿ à¤—à¤¾à¤‡à¤¡ à¤”à¤° à¤•à¤•à¥à¤·à¤¾ à¤ªà¥à¤°à¤¸à¥à¤¤à¥à¤¤à¤¿ à¤¸à¥à¤²à¤¾à¤‡à¤¡à¥¤"
+          },
+          "assignment": {
+            "en": "Produce a multi-page chapter summary guide with custom visual diagrams and bullet summaries.",
+            "hi": "à¤•à¤¸à¥à¤Ÿà¤® à¤¦à¥ƒà¤¶à¥à¤¯ à¤†à¤°à¥‡à¤–à¥‹à¤‚ à¤”à¤° à¤¸à¤¾à¤°à¤¾à¤‚à¤¶à¥‹à¤‚ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤à¤• à¤¬à¤¹à¥-à¤ªà¥ƒà¤·à¥à¤ à¥€à¤¯ à¤…à¤§à¥à¤¯à¤¾à¤¯ à¤—à¤¾à¤‡à¤¡ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+          },
+          "contentLink": "https://edex.adobe.com/courses/visual-design-foundations",
+          "assignmentLink": "https://express.adobe.com/sp/design/documents",
+          "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+        },
+        {
+          "id": "cpd-3",
+          "code": "CPD 3",
+          "hours": "3 Hours â€¢ Multimedia",
+          "title": {
+            "en": "CPD 3: Interactive Media & Classroom Video Storytelling",
+            "hi": "à¤¸à¥€à¤ªà¥€à¤¡à¥€ 3: à¤‡à¤‚à¤Ÿà¤°à¥ˆà¤•à¥à¤Ÿà¤¿à¤µ à¤®à¥€à¤¡à¤¿à¤¯à¤¾ à¤”à¤° à¤•à¤•à¥à¤·à¤¾ à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤¸à¥à¤Ÿà¥‹à¤°à¥€à¤Ÿà¥‡à¤²à¤¿à¤‚à¤—"
+          },
+          "objective": {
+            "en": "Integrate quick video creation, audio narration, and kinetic text animations to present complex science and humanities topics.",
+            "hi": "à¤œà¤Ÿà¤¿à¤² à¤µà¤¿à¤œà¥à¤žà¤¾à¤¨ à¤”à¤° à¤®à¤¾à¤¨à¤µà¤¿à¤•à¥€ à¤µà¤¿à¤·à¤¯à¥‹à¤‚ à¤•à¥‹ à¤ªà¥à¤°à¤¸à¥à¤¤à¥à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¤à¥à¤µà¤°à¤¿à¤¤ à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£, à¤‘à¤¡à¤¿à¤¯à¥‹ à¤µà¤¿à¤µà¤°à¤£ à¤”à¤° à¤—à¤¤à¤¿à¤œ à¤Ÿà¥‡à¤•à¥à¤¸à¥à¤Ÿ à¤à¤¨à¤¿à¤®à¥‡à¤¶à¤¨ à¤•à¥‹ à¤à¤•à¥€à¤•à¥ƒà¤¤ à¤•à¤°à¤¨à¤¾à¥¤"
+          },
+          "content": {
+            "en": "Micro-lessons on storyboard writing, royalty-free audio tracks, and automated voice synchronization.",
+            "hi": "à¤¸à¥à¤Ÿà¥‹à¤°à¥€à¤¬à¥‹à¤°à¥à¤¡ à¤²à¥‡à¤–à¤¨, à¤°à¥‰à¤¯à¤²à¥à¤Ÿà¥€-à¤®à¥à¤•à¥à¤¤ à¤‘à¤¡à¤¿à¤¯à¥‹ à¤Ÿà¥à¤°à¥ˆà¤• à¤”à¤° à¤¸à¥à¤µà¤šà¤¾à¤²à¤¿à¤¤ à¤†à¤µà¤¾à¤œ à¤¸à¤¿à¤‚à¤•à¥à¤°à¤¨à¤¾à¤‡à¤œà¤¼à¥‡à¤¶à¤¨ à¤ªà¤° à¤®à¤¾à¤‡à¤•à¥à¤°à¥‹-à¤ªà¤¾à¤ à¥¤"
+          },
+          "assignment": {
+            "en": "Create a 60â€“90 second explainer video introducing a historical event, scientific concept, or moral story.",
+            "hi": "à¤à¤• à¤à¤¤à¤¿à¤¹à¤¾à¤¸à¤¿à¤• à¤˜à¤Ÿà¤¨à¤¾ à¤¯à¤¾ à¤µà¥ˆà¤œà¥à¤žà¤¾à¤¨à¤¿à¤• à¤…à¤µà¤§à¤¾à¤°à¤£à¤¾ à¤•à¤¾ à¤ªà¤°à¤¿à¤šà¤¯ à¤¦à¥‡à¤¤à¥‡ à¤¹à¥à¤ 60â€“90 à¤¸à¥‡à¤•à¤‚à¤¡ à¤•à¤¾ à¤µà¥à¤¯à¤¾à¤–à¥à¤¯à¤¾à¤¤à¥à¤®à¤• à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+          },
+          "contentLink": "https://edex.adobe.com/courses/video-in-education",
+          "assignmentLink": "https://express.adobe.com/sp/design/videos",
+          "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+        },
+        {
+          "id": "cpd-4",
+          "code": "CPD 4",
+          "hours": "3 Hours â€¢ Portfolios",
+          "title": {
+            "en": "CPD 4: Collaborative Student Portfolios & Digital Web Pages",
+            "hi": "à¤¸à¥€à¤ªà¥€à¤¡à¥€ 4: à¤¸à¤¹à¤¯à¥‹à¤—à¤¾à¤¤à¥à¤®à¤• à¤›à¤¾à¤¤à¥à¤° à¤ªà¥‹à¤°à¥à¤Ÿà¤«à¥‹à¤²à¤¿à¤¯à¥‹ à¤”à¤° à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤µà¥‡à¤¬ à¤ªà¥‡à¤œ"
+          },
+          "objective": {
+            "en": "Guide students in building digital portfolios, documenting project-based learning, and publishing clean web reports.",
+            "hi": "à¤›à¤¾à¤¤à¥à¤°à¥‹à¤‚ à¤•à¥‹ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤ªà¥‹à¤°à¥à¤Ÿà¤«à¥‹à¤²à¤¿à¤¯à¥‹ à¤¬à¤¨à¤¾à¤¨à¥‡, à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ-à¤†à¤§à¤¾à¤°à¤¿à¤¤ à¤¸à¥€à¤–à¤¨à¥‡ à¤•à¤¾ à¤¦à¤¸à¥à¤¤à¤¾à¤µà¥‡à¤œà¥€à¤•à¤°à¤£ à¤•à¤°à¤¨à¥‡ à¤”à¤° à¤µà¥‡à¤¬ à¤°à¤¿à¤ªà¥‹à¤°à¥à¤Ÿ à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¿à¤¤ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨ à¤•à¤°à¤¨à¤¾à¥¤"
+          },
+          "content": {
+            "en": "Web page builder tutorials, digital portfolio assessment rubrics, and exemplar student project galleries.",
+            "hi": "à¤µà¥‡à¤¬ à¤ªà¥‡à¤œ à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£ à¤Ÿà¥à¤¯à¥‚à¤Ÿà¥‹à¤°à¤¿à¤¯à¤², à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤ªà¥‹à¤°à¥à¤Ÿà¤«à¥‹à¤²à¤¿à¤¯à¥‹ à¤®à¥‚à¤²à¥à¤¯à¤¾à¤‚à¤•à¤¨ à¤°à¥‚à¤¬à¥à¤°à¤¿à¤•à¥à¤¸ à¤”à¤° à¤…à¤¨à¥à¤•à¤°à¤£à¥€à¤¯ à¤›à¤¾à¤¤à¥à¤° à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¦à¥€à¤°à¥à¤˜à¤¾à¤à¤‚à¥¤"
+          },
+          "assignment": {
+            "en": "Build a responsive class portfolio web page showcasing student work, photos, and project reflection write-ups.",
+            "hi": "à¤›à¤¾à¤¤à¥à¤°à¥‹à¤‚ à¤•à¥‡ à¤•à¤¾à¤®, à¤«à¥‹à¤Ÿà¥‹ à¤”à¤° à¤ªà¤°à¤¿à¤¯à¥‹à¤œà¤¨à¤¾ à¤¸à¤®à¥€à¤•à¥à¤·à¤¾ à¤•à¥‹ à¤ªà¥à¤°à¤¦à¤°à¥à¤¶à¤¿à¤¤ à¤•à¤°à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤à¤• à¤°à¤¿à¤¸à¥à¤ªà¥‰à¤¨à¥à¤¸à¤¿à¤µ à¤•à¥à¤²à¤¾à¤¸ à¤ªà¥‹à¤°à¥à¤Ÿà¤«à¥‹à¤²à¤¿à¤¯à¥‹ à¤µà¥‡à¤¬ à¤ªà¥‡à¤œ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+          },
+          "contentLink": "https://edex.adobe.com/courses/digital-portfolios",
+          "assignmentLink": "https://express.adobe.com/sp/design/webpages",
+          "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+        },
+        {
+          "id": "cpd-5",
+          "code": "CPD 5",
+          "hours": "2.5 Hours â€¢ AI in Education",
+          "title": {
+            "en": "CPD 5: Generative AI & Creative Pedagogies with Adobe Firefly",
+            "hi": "à¤¸à¥€à¤ªà¥€à¤¡à¥€ 5: à¤œà¥‡à¤¨à¥‡à¤°à¥‡à¤Ÿà¤¿à¤µ à¤à¤†à¤ˆ à¤”à¤° à¤à¤¡à¥‹à¤¬ à¤«à¤¾à¤¯à¤°à¤«à¥à¤²à¤¾à¤ˆ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤¶à¤¿à¤•à¥à¤·à¤£à¤¶à¤¾à¤¸à¥à¤¤à¥à¤°"
+          },
+          "objective": {
+            "en": "Harness generative AI prompts responsibly for creative ideation, differentiated worksheets, and ethical AI classroom discussions.",
+            "hi": "à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤µà¤¿à¤šà¤¾à¤° à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£, à¤µà¤°à¥à¤•à¤¶à¥€à¤Ÿ à¤”à¤° à¤¨à¥ˆà¤¤à¤¿à¤• à¤à¤†à¤ˆ à¤•à¤•à¥à¤·à¤¾ à¤šà¤°à¥à¤šà¤¾à¤“à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤œà¥‡à¤¨à¥‡à¤°à¥‡à¤Ÿà¤¿à¤µ à¤à¤†à¤ˆ à¤ªà¥à¤°à¥‰à¤®à¥à¤ªà¥à¤Ÿà¥à¤¸ à¤•à¤¾ à¤œà¤¿à¤®à¥à¤®à¥‡à¤¦à¤¾à¤°à¥€ à¤¸à¥‡ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¤¨à¤¾à¥¤"
+          },
+          "content": {
+            "en": "Teacher prompt engineering handbook, safety & copyright guidelines, and sample classroom AI activities.",
+            "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤ªà¥à¤°à¥‰à¤®à¥à¤ªà¥à¤Ÿ à¤‡à¤‚à¤œà¥€à¤¨à¤¿à¤¯à¤°à¤¿à¤‚à¤— à¤¹à¥ˆà¤‚à¤¡à¤¬à¥à¤•, à¤¸à¥à¤°à¤•à¥à¤·à¤¾ à¤à¤µà¤‚ à¤•à¥‰à¤ªà¥€à¤°à¤¾à¤‡à¤Ÿ à¤¦à¤¿à¤¶à¤¾à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶ à¤”à¤° à¤•à¤•à¥à¤·à¤¾ à¤à¤†à¤ˆ à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚à¥¤"
+          },
+          "assignment": {
+            "en": "Develop an AI-assisted lesson plan complete with student creative task prompts and evaluation criteria.",
+            "hi": "à¤›à¤¾à¤¤à¥à¤° à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤•à¤¾à¤°à¥à¤¯à¥‹à¤‚ à¤”à¤° à¤®à¥‚à¤²à¥à¤¯à¤¾à¤‚à¤•à¤¨ à¤®à¤¾à¤¨à¤¦à¤‚à¤¡à¥‹à¤‚ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤à¤• à¤à¤†à¤ˆ-à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤ªà¤¾à¤  à¤¯à¥‹à¤œà¤¨à¤¾ à¤µà¤¿à¤•à¤¸à¤¿à¤¤ à¤•à¤°à¥‡à¤‚à¥¤"
+          },
+          "contentLink": "https://edex.adobe.com/courses/ai-in-education",
+          "assignmentLink": "https://express.adobe.com/sp/design/ai",
+          "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+        }
+      ]
+    },
+    "dcaisSection": {
+      "title": {
+        "en": "C. DCAIS â€“ Digital Creativity and Innovation Skills",
+        "hi": "à¤¸à¥€. à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ â€“ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤•à¤¤à¤¾ à¤”à¤° à¤¨à¤µà¤¾à¤šà¤¾à¤° à¤•à¥Œà¤¶à¤²"
+      },
+      "desc": {
+        "en": "Comprehensive digital curriculum framework, teacher pedagogical manuals, and modular student activity packages.",
+        "hi": "à¤µà¥à¤¯à¤¾à¤ªà¤• à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤°à¥‚à¤ªà¤°à¥‡à¤–à¤¾, à¤¶à¤¿à¤•à¥à¤·à¤• à¤¶à¥ˆà¤•à¥à¤·à¤£à¤¿à¤• à¤¨à¤¿à¤¯à¤®à¤¾à¤µà¤²à¥€, à¤”à¤° à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤²à¤° à¤›à¤¾à¤¤à¥à¤° à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ à¤ªà¥ˆà¤•à¥‡à¤œà¥¤"
+      },
+      "coreResources": [
+        {
+          "icon": "ðŸ’»",
+          "title": { "en": "DCAIS E-Modules", "hi": "à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤ˆ-à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤²" },
+          "desc": { "en": "Interactive digital learning units with self-check quizzes for students.", "hi": "à¤›à¤¾à¤¤à¥à¤°à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¥à¤µ-à¤®à¥‚à¤²à¥à¤¯à¤¾à¤‚à¤•à¤¨ à¤•à¥à¤µà¤¿à¤œà¤¼ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤‡à¤‚à¤Ÿà¤°à¥ˆà¤•à¥à¤Ÿà¤¿à¤µ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤²à¤°à¥à¤¨à¤¿à¤‚à¤— à¤‡à¤•à¤¾à¤‡à¤¯à¤¾à¤‚à¥¤" },
+          "badge": { "en": "Interactive Modules", "hi": "à¤‡à¤‚à¤Ÿà¤°à¥ˆà¤•à¥à¤Ÿà¤¿à¤µ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤²" },
+          "link": "https://edex.adobe.com"
+        },
+        {
+          "icon": "ðŸ“–",
+          "title": { "en": "Teacher Manual (Instructional Guide)", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤¨à¤¿à¤¯à¤®à¤¾à¤µà¤²à¥€ (à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¿à¤•à¤¾)" },
+          "desc": { "en": "Pedagogical frameworks, lesson timelines, grading rubrics, and computer lab setups.", "hi": "à¤¶à¥ˆà¤•à¥à¤·à¤£à¤¿à¤• à¤°à¥‚à¤ªà¤°à¥‡à¤–à¤¾, à¤ªà¤¾à¤  à¤¸à¤®à¤¯à¤°à¥‡à¤–à¤¾, à¤—à¥à¤°à¥‡à¤¡à¤¿à¤‚à¤— à¤°à¥‚à¤¬à¥à¤°à¤¿à¤•à¥à¤¸ à¤”à¤° à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤²à¥ˆà¤¬ à¤¸à¥‡à¤Ÿà¤…à¤ªà¥¤" },
+          "badge": { "en": "Educator Manual", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤®à¥ˆà¤¨à¥à¤…à¤²" },
+          "link": "https://edex.adobe.com"
+        },
+        {
+          "icon": "ðŸ“š",
+          "title": { "en": "DCAIS Curriculum Book", "hi": "à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤ªà¥à¤¸à¥à¤¤à¤•" },
+          "desc": { "en": "Complete textbook covering all 4 modules, student worksheets, and glossary.", "hi": "à¤¸à¤­à¥€ 4 à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤², à¤›à¤¾à¤¤à¥à¤° à¤µà¤°à¥à¤•à¤¶à¥€à¤Ÿ à¤”à¤° à¤¶à¤¬à¥à¤¦à¤¾à¤µà¤²à¥€ à¤•à¥‹ à¤•à¤µà¤° à¤•à¤°à¤¨à¥‡ à¤µà¤¾à¤²à¥€ à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤ªà¤¾à¤ à¥à¤¯à¤ªà¥à¤¸à¥à¤¤à¤•à¥¤" },
+          "badge": { "en": "Full Curriculum Book", "hi": "à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤ªà¥à¤¸à¥à¤¤à¤•" },
+          "link": "https://edex.adobe.com"
+        },
+        {
+          "icon": "ðŸŽ¯",
+          "title": { "en": "Activities of DCAIS", "hi": "à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤•à¥€ à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚" },
+          "desc": { "en": "12 practical classroom activities grouped across 4 progressive digital learning modules.", "hi": "4 à¤ªà¥à¤°à¤—à¤¤à¤¿à¤¶à¥€à¤² à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¶à¤¿à¤•à¥à¤·à¤£ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² à¤®à¥‡à¤‚ à¤¸à¤®à¥‚à¤¹à¥€à¤•à¥ƒà¤¤ 12 à¤µà¥à¤¯à¤¾à¤µà¤¹à¤¾à¤°à¤¿à¤• à¤•à¤•à¥à¤·à¤¾ à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚à¥¤" },
+          "badge": { "en": "12 Activities", "hi": "12 à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚" },
+          "link": "#dcaisActivitiesTree"
+        }
+      ],
+      "activitiesTreeTitle": {
+        "en": "Activities of DCAIS â€“ Modular Breakdown",
+        "hi": "à¤¡à¥€à¤¸à¥€à¤à¤†à¤ˆà¤à¤¸ à¤•à¥€ à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿à¤¯à¤¾à¤‚ â€“ à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤²à¤° à¤µà¤¿à¤µà¤°à¤£"
+      },
+      "modules": [
+        {
+          "code": "Module 1",
+          "title": { "en": "Module 1: Foundations of Digital Art & Visual Grammar", "hi": "à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² 1: à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤•à¤²à¤¾ à¤à¤µà¤‚ à¤¦à¥ƒà¤¶à¥à¤¯ à¤µà¥à¤¯à¤¾à¤•à¤°à¤£ à¤•à¥‡ à¤†à¤§à¤¾à¤°" },
+          "activities": [
+            { "code": "Activity 1.1", "name": { "en": "Activity 1.1: Geometric Shapes & Vector Composition", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 1.1: à¤œà¥à¤¯à¤¾à¤®à¤¿à¤¤à¥€à¤¯ à¤†à¤•à¤¾à¤° à¤”à¤° à¤µà¥‡à¤•à¥à¤Ÿà¤° à¤¸à¤‚à¤°à¤šà¤¨à¤¾" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 1.2", "name": { "en": "Activity 1.2: Exploring Contrast, Harmony & Color Wheels", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 1.2: à¤•à¤‚à¤Ÿà¥à¤°à¤¾à¤¸à¥à¤Ÿ, à¤¸à¤¾à¤®à¤‚à¤œà¤¸à¥à¤¯ à¤”à¤° à¤°à¤‚à¤— à¤šà¤•à¥à¤° à¤•à¥€ à¤–à¥‹à¤œ" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 1.3", "name": { "en": "Activity 1.3: Creating an Environmental Campaign Poster", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 1.3: à¤ªà¤°à¥à¤¯à¤¾à¤µà¤°à¤£ à¤…à¤­à¤¿à¤¯à¤¾à¤¨ à¤ªà¥‹à¤¸à¥à¤Ÿà¤° à¤•à¤¾ à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£" }, "link": "https://express.adobe.com" }
+          ]
+        },
+        {
+          "code": "Module 2",
+          "title": { "en": "Module 2: Typography, Hierarchy & Information Layouts", "hi": "à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² 2: à¤Ÿà¤¾à¤‡à¤ªà¥‹à¤—à¥à¤°à¤¾à¤«à¥€, à¤ªà¤¦à¤¾à¤¨à¥à¤•à¥à¤°à¤® à¤”à¤° à¤¸à¥‚à¤šà¤¨à¤¾ à¤²à¥‡à¤†à¤‰à¤Ÿ" },
+          "activities": [
+            { "code": "Activity 2.1", "name": { "en": "Activity 2.1: Serif vs. Sans-Serif Font Pairings", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 2.1: à¤¸à¥‡à¤°à¤¿à¤«à¤¼ à¤¬à¤¨à¤¾à¤® à¤¸à¥ˆà¤‚à¤¸-à¤¸à¥‡à¤°à¤¿à¤«à¤¼ à¤«à¤¼à¥‰à¤¨à¥à¤Ÿ à¤¯à¥à¤—à¥à¤®à¤¨" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 2.2", "name": { "en": "Activity 2.2: Designing Visual Infographics from Data", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 2.2: à¤¡à¥‡à¤Ÿà¤¾ à¤¸à¥‡ à¤µà¤¿à¤œà¤¼à¥à¤…à¤² à¤‡à¤¨à¥à¤«à¥‹à¤—à¥à¤°à¤¾à¤«à¤¿à¤•à¥à¤¸ à¤¡à¤¿à¤œà¤¾à¤‡à¤¨ à¤•à¤°à¤¨à¤¾" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 2.3", "name": { "en": "Activity 2.3: Educational School Event Flyer & Social Post", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 2.3: à¤¶à¥ˆà¤•à¥à¤·à¤£à¤¿à¤• à¤¸à¥à¤•à¥‚à¤² à¤•à¤¾à¤°à¥à¤¯à¤•à¥à¤°à¤® à¤«à¤¼à¥à¤²à¤¾à¤¯à¤° à¤”à¤° à¤¸à¥‹à¤¶à¤² à¤ªà¥‹à¤¸à¥à¤Ÿ" }, "link": "https://express.adobe.com" }
+          ]
+        },
+        {
+          "code": "Module 3",
+          "title": { "en": "Module 3: Motion Storytelling & Digital Audio-Video", "hi": "à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² 3: à¤®à¥‹à¤¶à¤¨ à¤¸à¥à¤Ÿà¥‹à¤°à¥€à¤Ÿà¥‡à¤²à¤¿à¤‚à¤— à¤”à¤° à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤‘à¤¡à¤¿à¤¯à¥‹-à¤µà¥€à¤¡à¤¿à¤¯à¥‹" },
+          "activities": [
+            { "code": "Activity 3.1", "name": { "en": "Activity 3.1: Visual Storyboarding & Scene Pacing", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 3.1: à¤¦à¥ƒà¤¶à¥à¤¯ à¤¸à¥à¤Ÿà¥‹à¤°à¥€à¤¬à¥‹à¤°à¥à¤¡à¤¿à¤‚à¤— à¤”à¤° à¤¦à¥ƒà¤¶à¥à¤¯ à¤—à¤¤à¤¿" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 3.2", "name": { "en": "Activity 3.2: Clear Voiceover Recording & Music Balancing", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 3.2: à¤¸à¥à¤ªà¤·à¥à¤Ÿ à¤µà¥‰à¤¯à¤¸à¤“à¤µà¤° à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡à¤¿à¤‚à¤— à¤”à¤° à¤¸à¤‚à¤—à¥€à¤¤ à¤¸à¤‚à¤¤à¥à¤²à¤¨" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 3.3", "name": { "en": "Activity 3.3: Producing an Animated Historical Explainer", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 3.3: à¤à¤• à¤à¤¨à¤¿à¤®à¥‡à¤Ÿà¥‡à¤¡ à¤à¤¤à¤¿à¤¹à¤¾à¤¸à¤¿à¤• à¤µà¥ƒà¤¤à¥à¤¤à¤šà¤¿à¤¤à¥à¤° à¤¬à¤¨à¤¾à¤¨à¤¾" }, "link": "https://express.adobe.com" }
+          ]
+        },
+        {
+          "code": "Module 4",
+          "title": { "en": "Module 4: Web Portfolios & Creative Capstone Showcase", "hi": "à¤®à¥‰à¤¡à¥à¤¯à¥‚à¤² 4: à¤µà¥‡à¤¬ à¤ªà¥‹à¤°à¥à¤Ÿà¤«à¥‹à¤²à¤¿à¤¯à¥‹ à¤”à¤° à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤•à¥ˆà¤ªà¤¸à¥à¤Ÿà¥‹à¤¨ à¤¶à¥‹à¤•à¥‡à¤¸" },
+          "activities": [
+            { "code": "Activity 4.1", "name": { "en": "Activity 4.1: Responsive Single-Page Web Layouts", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 4.1: à¤°à¤¿à¤¸à¥à¤ªà¥‰à¤¨à¥à¤¸à¤¿à¤µ à¤¸à¤¿à¤‚à¤—à¤²-à¤ªà¥‡à¤œ à¤µà¥‡à¤¬ à¤²à¥‡à¤†à¤‰à¤Ÿ" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 4.2", "name": { "en": "Activity 4.2: Photo Glide-Shows & Rich Media Integration", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 4.2: à¤«à¥‹à¤Ÿà¥‹ à¤—à¥à¤²à¤¾à¤‡à¤¡-à¤¶à¥‹ à¤”à¤° à¤¸à¤®à¥ƒà¤¦à¥à¤§ à¤®à¥€à¤¡à¤¿à¤¯à¤¾ à¤à¤•à¥€à¤•à¤°à¤£" }, "link": "https://express.adobe.com" },
+            { "code": "Activity 4.3", "name": { "en": "Activity 4.3: Annual Digital Portfolio Presentation & Reflection", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ 4.3: à¤µà¤¾à¤°à¥à¤·à¤¿à¤• à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤ªà¥‹à¤°à¥à¤Ÿà¤«à¥‹à¤²à¤¿à¤¯à¥‹ à¤ªà¥à¤°à¤¸à¥à¤¤à¥à¤¤à¤¿ à¤à¤µà¤‚ à¤¸à¤®à¥€à¤•à¥à¤·à¤¾" }, "link": "https://express.adobe.com" }
+          ]
+        }
+      ]
+    }
+  },
+  "student": {
+    "title": {
+      "en": "Student Creative Activity Dashboard",
+      "hi": "à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ à¤¡à¥ˆà¤¶à¤¬à¥‹à¤°à¥à¤¡"
+    },
+    "subtitle": {
+      "en": "Month-wise curriculum project studio. Select your month, follow the video tutorial, design in Adobe Express, and submit!",
+      "hi": "à¤®à¤¾à¤¹à¤µà¤¾à¤° à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¸à¥à¤Ÿà¥‚à¤¡à¤¿à¤¯à¥‹à¥¤ à¤…à¤ªà¤¨à¤¾ à¤®à¤¹à¥€à¤¨à¤¾ à¤šà¥à¤¨à¥‡à¤‚, à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤Ÿà¥à¤¯à¥‚à¤Ÿà¥‹à¤°à¤¿à¤¯à¤² à¤¦à¥‡à¤–à¥‡à¤‚, à¤à¤¡à¥‹à¤¬ à¤à¤•à¥à¤¸à¤ªà¥à¤°à¥‡à¤¸ à¤®à¥‡à¤‚ à¤¬à¤¨à¤¾à¤à¤‚ à¤”à¤° à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤•à¤°à¥‡à¤‚!"
+    },
+    "flowSteps": [
+      { "step": "1", "en": "Select Month", "hi": "à¤®à¤¹à¥€à¤¨à¤¾ à¤šà¥à¤¨à¥‡à¤‚" },
+      { "step": "2", "en": "Watch Tutorial", "hi": "à¤Ÿà¥à¤¯à¥‚à¤Ÿà¥‹à¤°à¤¿à¤¯à¤² à¤¦à¥‡à¤–à¥‡à¤‚" },
+      { "step": "3", "en": "Open Activity", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ à¤–à¥‹à¤²à¥‡à¤‚" },
+      { "step": "4", "en": "Submit Activity", "hi": "à¤—à¤¤à¤¿à¤µà¤¿à¤§à¤¿ à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤•à¤°à¥‡à¤‚" }
+    ],
+    "months": [
+      {
+        "id": "january",
+        "monthName": { "en": "January", "hi": "à¤œà¤¨à¤µà¤°à¥€" },
+        "theme": { "en": "Patriotism & Civic Pride", "hi": "à¤¦à¥‡à¤¶à¤­à¤•à¥à¤¤à¤¿ à¤à¤µà¤‚ à¤¨à¤¾à¤—à¤°à¤¿à¤• à¤—à¥Œà¤°à¤µ" },
+        "activityName": { "en": "Republic Day Poster Design", "hi": "à¤—à¤£à¤¤à¤‚à¤¤à¥à¤° à¤¦à¤¿à¤µà¤¸ à¤ªà¥‹à¤¸à¥à¤Ÿà¤° à¤¡à¤¿à¤œà¤¾à¤‡à¤¨" },
+        "desc": {
+          "en": "Design an inspiring, patriotic poster celebrating the Constitution of India and national diversity. Experiment with India-themed color palettes, typographic hierarchy, and vector emblems.",
+          "hi": "à¤­à¤¾à¤°à¤¤ à¤•à¥‡ à¤¸à¤‚à¤µà¤¿à¤§à¤¾à¤¨ à¤”à¤° à¤°à¤¾à¤·à¥à¤Ÿà¥à¤°à¥€à¤¯ à¤µà¤¿à¤µà¤¿à¤§à¤¤à¤¾ à¤•à¤¾ à¤œà¤¶à¥à¤¨ à¤®à¤¨à¤¾à¤¤à¥‡ à¤¹à¥à¤ à¤à¤• à¤ªà¥à¤°à¥‡à¤°à¤• à¤¦à¥‡à¤¶à¤­à¤•à¥à¤¤à¤¿ à¤ªà¥‹à¤¸à¥à¤Ÿà¤° à¤¡à¤¿à¤œà¤¾à¤‡à¤¨ à¤•à¤°à¥‡à¤‚à¥¤"
+        },
+        "skills": ["Vector Art", "Typography", "Color Contrast"],
+        "duration": "30 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+poster+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/posters",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "february",
+        "monthName": { "en": "February", "hi": "à¤«à¤°à¤µà¤°à¥€" },
+        "theme": { "en": "Festivals & Cultural Heritage", "hi": "à¤¤à¥à¤¯à¥‹à¤¹à¤¾à¤° à¤à¤µà¤‚ à¤¸à¤¾à¤‚à¤¸à¥à¤•à¥ƒà¤¤à¤¿à¤• à¤µà¤¿à¤°à¤¾à¤¸à¤¤" },
+        "activityName": { "en": "My Favourite Festival Greeting", "hi": "à¤®à¥‡à¤°à¤¾ à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤¤à¥à¤¯à¥‹à¤¹à¤¾à¤° à¤—à¥à¤°à¥€à¤Ÿà¤¿à¤‚à¤—" },
+        "desc": {
+          "en": "Create a vibrant, heartfelt digital greeting card illustrating traditional folk art, festivities, and cultural harmony using Adobe Express shapes, textures, and personalized greetings.",
+          "hi": "à¤ªà¤¾à¤°à¤‚à¤ªà¤°à¤¿à¤• à¤²à¥‹à¤• à¤•à¤²à¤¾, à¤‰à¤¤à¥à¤¸à¤µ à¤”à¤° à¤¸à¤¾à¤‚à¤¸à¥à¤•à¥ƒà¤¤à¤¿à¤• à¤¸à¤¦à¥à¤­à¤¾à¤µ à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤à¤• à¤œà¥€à¤µà¤‚à¤¤ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤—à¥à¤°à¥€à¤Ÿà¤¿à¤‚à¤— à¤•à¤¾à¤°à¥à¤¡ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Card Layout", "Layering", "Pattern Design"],
+        "duration": "25 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+card+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/cards",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "march",
+        "monthName": { "en": "March", "hi": "à¤®à¤¾à¤°à¥à¤š" },
+        "theme": { "en": "Inspiration & Leadership", "hi": "à¤ªà¥à¤°à¥‡à¤°à¤£à¤¾ à¤à¤µà¤‚ à¤¨à¥‡à¤¤à¥ƒà¤¤à¥à¤µ" },
+        "activityName": { "en": "Women's Day Tribute Story", "hi": "à¤®à¤¹à¤¿à¤²à¤¾ à¤¦à¤¿à¤µà¤¸ à¤¶à¥à¤°à¤¦à¥à¤§à¤¾à¤‚à¤œà¤²à¤¿ à¤•à¤¹à¤¾à¤¨à¥€" },
+        "desc": {
+          "en": "Curate an inspiring photo collage and quote layout celebrating prominent women scientists, leaders, or personal family role models who make a difference in society.",
+          "hi": "à¤ªà¥à¤°à¤®à¥à¤– à¤®à¤¹à¤¿à¤²à¤¾ à¤µà¥ˆà¤œà¥à¤žà¤¾à¤¨à¤¿à¤•à¥‹à¤‚, à¤¨à¥‡à¤¤à¤¾à¤“à¤‚ à¤¯à¤¾ à¤ªà¤¾à¤°à¤¿à¤µà¤¾à¤°à¤¿à¤• à¤†à¤¦à¤°à¥à¤¶à¥‹à¤‚ à¤•à¤¾ à¤œà¤¶à¥à¤¨ à¤®à¤¨à¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤à¤• à¤ªà¥à¤°à¥‡à¤°à¤• à¤«à¥‹à¤Ÿà¥‹ à¤•à¥‹à¤²à¤¾à¤œ à¤”à¤° à¤‰à¤¦à¥à¤§à¤°à¤£ à¤²à¥‡à¤†à¤‰à¤Ÿ à¤¤à¥ˆà¤¯à¤¾à¤° à¤•à¤°à¥‡à¤‚à¥¤"
+        },
+        "skills": ["Photo Collage", "Quote Typography", "Storytelling"],
+        "duration": "35 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+collage+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/social",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "april",
+        "monthName": { "en": "April", "hi": "à¤…à¤ªà¥à¤°à¥ˆà¤²" },
+        "theme": { "en": "Climate & Sustainability", "hi": "à¤œà¤²à¤µà¤¾à¤¯à¥ à¤à¤µà¤‚ à¤¸à¤¤à¤¤ à¤µà¤¿à¤•à¤¾à¤¸" },
+        "activityName": { "en": "Earth Day Awareness Poster", "hi": "à¤ªà¥ƒà¤¥à¥à¤µà¥€ à¤¦à¤¿à¤µà¤¸ à¤œà¤¾à¤—à¤°à¥‚à¤•à¤¤à¤¾ à¤ªà¥‹à¤¸à¥à¤Ÿà¤°" },
+        "desc": {
+          "en": "Develop an eye-catching educational poster spotlighting renewable energy, water conservation, or zero-waste habits for school campuses.",
+          "hi": "à¤¸à¥à¤•à¥‚à¤² à¤ªà¤°à¤¿à¤¸à¤°à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤¨à¤µà¥€à¤•à¤°à¤£à¥€à¤¯ à¤Šà¤°à¥à¤œà¤¾, à¤œà¤² à¤¸à¤‚à¤°à¤•à¥à¤·à¤£ à¤¯à¤¾ à¤¶à¥‚à¤¨à¥à¤¯-à¤…à¤ªà¤¶à¤¿à¤·à¥à¤Ÿ à¤†à¤¦à¤¤à¥‹à¤‚ à¤ªà¤° à¤ªà¥à¤°à¤•à¤¾à¤¶ à¤¡à¤¾à¤²à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤à¤• à¤†à¤•à¤°à¥à¤·à¤• à¤ªà¥‹à¤¸à¥à¤Ÿà¤° à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Data Visualization", "Icon Design", "Information Hierarchy"],
+        "duration": "40 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+infographic+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/posters",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "may",
+        "monthName": { "en": "May", "hi": "à¤®à¤ˆ" },
+        "theme": { "en": "Creative Leisure & Hobbies", "hi": "à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤…à¤µà¤•à¤¾à¤¶ à¤à¤µà¤‚ à¤¶à¥Œà¤•" },
+        "activityName": { "en": "Summer Vacation Scrapbook", "hi": "à¤—à¥à¤°à¥€à¤·à¥à¤®à¤¾à¤µà¤•à¤¾à¤¶ à¤¸à¥à¤•à¥à¤°à¥ˆà¤ªà¤¬à¥à¤•" },
+        "desc": {
+          "en": "Compile vacation memories, book reading logs, or nature walk photos into an artistic multi-page digital scrapbook album.",
+          "hi": "à¤›à¥à¤Ÿà¥à¤Ÿà¤¿à¤¯à¥‹à¤‚ à¤•à¥€ à¤¯à¤¾à¤¦à¥‹à¤‚, à¤ªà¥à¤¸à¥à¤¤à¤• à¤ªà¤ à¤¨ à¤¸à¥‚à¤šà¥€ à¤¯à¤¾ à¤ªà¥à¤°à¤•à¥ƒà¤¤à¤¿ à¤¯à¤¾à¤¤à¥à¤°à¤¾ à¤•à¥€ à¤¤à¤¸à¥à¤µà¥€à¤°à¥‹à¤‚ à¤•à¥‹ à¤à¤• à¤•à¤²à¤¾à¤¤à¥à¤®à¤• à¤¬à¤¹à¥-à¤ªà¥ƒà¤·à¥à¤ à¥€à¤¯ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¸à¥à¤•à¥à¤°à¥ˆà¤ªà¤¬à¥à¤• à¤®à¥‡à¤‚ à¤¸à¤‚à¤œà¥‹à¤à¤‚à¥¤"
+        },
+        "skills": ["Digital Scrapbooking", "Photo Framing", "Text Annotations"],
+        "duration": "45 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+scrapbook+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/photo",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "june",
+        "monthName": { "en": "June", "hi": "à¤œà¥‚à¤¨" },
+        "theme": { "en": "Eco-Action & Video", "hi": "à¤ªà¤°à¥à¤¯à¤¾à¤µà¤°à¤£ à¤•à¤¾à¤°à¥à¤¯ à¤à¤µà¤‚ à¤µà¥€à¤¡à¤¿à¤¯à¥‹" },
+        "activityName": { "en": "Environment Day Campaign Video", "hi": "à¤ªà¤°à¥à¤¯à¤¾à¤µà¤°à¤£ à¤¦à¤¿à¤µà¤¸ à¤…à¤­à¤¿à¤¯à¤¾à¤¨ à¤µà¥€à¤¡à¤¿à¤¯à¥‹" },
+        "desc": {
+          "en": "Produce a snappy 30-to-60-second video message urging peers to reduce single-use plastic. Incorporate voiceover, animated text, and background beats.",
+          "hi": "à¤¸à¤¾à¤¥à¤¿à¤¯à¥‹à¤‚ à¤•à¥‹ à¤ªà¥à¤²à¤¾à¤¸à¥à¤Ÿà¤¿à¤• à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤® à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤ªà¥à¤°à¥‡à¤°à¤¿à¤¤ à¤•à¤°à¤¤à¥‡ à¤¹à¥à¤ 30 à¤¸à¥‡ 60 à¤¸à¥‡à¤•à¤‚à¤¡ à¤•à¤¾ à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤¸à¤‚à¤¦à¥‡à¤¶ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Video Editing", "Audio Voiceover", "Motion Graphics"],
+        "duration": "45 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+video+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/videos",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "july",
+        "monthName": { "en": "July", "hi": "à¤œà¥à¤²à¤¾à¤ˆ" },
+        "theme": { "en": "Literary Arts & Illustration", "hi": "à¤¸à¤¾à¤¹à¤¿à¤¤à¥à¤¯à¤¿à¤• à¤•à¤²à¤¾ à¤à¤µà¤‚ à¤šà¤¿à¤¤à¥à¤°à¤£" },
+        "activityName": { "en": "My Favourite Book Cover, Redesigned", "hi": "à¤®à¥‡à¤°à¥€ à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤ªà¥à¤¸à¥à¤¤à¤• à¤•à¤¾ à¤¨à¤¯à¤¾ à¤•à¤µà¤°" },
+        "desc": {
+          "en": "Select any storybook or classic novel you adore and redesign its front and back jacket with fresh illustrative artwork and compelling blurb copy.",
+          "hi": "à¤•à¤¿à¤¸à¥€ à¤­à¥€ à¤•à¤¹à¤¾à¤¨à¥€ à¤¯à¤¾ à¤‰à¤ªà¤¨à¥à¤¯à¤¾à¤¸ à¤•à¤¾ à¤šà¤¯à¤¨ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤¨à¤ à¤šà¤¿à¤¤à¥à¤°à¥‹à¤‚ à¤µ à¤†à¤•à¤°à¥à¤·à¤• à¤µà¤¿à¤µà¤°à¤£ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤‰à¤¸à¤•à¥‡ à¤•à¤µà¤° à¤•à¥€ à¤ªà¥à¤¨à¤°à¥à¤•à¤²à¥à¤ªà¤¨à¤¾ à¤•à¤°à¥‡à¤‚à¥¤"
+        },
+        "skills": ["Book Jacket Design", "Creative Typography", "Visual Metaphors"],
+        "duration": "35 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+book+cover+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/bookcovers",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "august",
+        "monthName": { "en": "August", "hi": "à¤…à¤—à¤¸à¥à¤¤" },
+        "theme": { "en": "National Independence", "hi": "à¤°à¤¾à¤·à¥à¤Ÿà¥à¤°à¥€à¤¯ à¤¸à¥à¤µà¤¤à¤‚à¤¤à¥à¤°à¤¤à¤¾" },
+        "activityName": { "en": "Independence Day Digital Collage", "hi": "à¤¸à¥à¤µà¤¤à¤‚à¤¤à¥à¤°à¤¤à¤¾ à¤¦à¤¿à¤µà¤¸ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤•à¥‹à¤²à¤¾à¤œ" },
+        "desc": {
+          "en": "Honor freedom fighters and our nation's progress with a multi-layered historic collage combining tricolor gradients, historic photographs, and quotes.",
+          "hi": "à¤¤à¤¿à¤°à¤‚à¤—à¥‡ à¤°à¤‚à¤—à¥‹à¤‚, à¤à¤¤à¤¿à¤¹à¤¾à¤¸à¤¿à¤• à¤¤à¤¸à¥à¤µà¥€à¤°à¥‹à¤‚ à¤”à¤° à¤ªà¥à¤°à¥‡à¤°à¤• à¤‰à¤¦à¥à¤§à¤°à¤£à¥‹à¤‚ à¤•à¥‹ à¤®à¤¿à¤²à¤¾à¤•à¤° à¤¸à¥à¤µà¤¤à¤‚à¤¤à¥à¤°à¤¤à¤¾ à¤¸à¥‡à¤¨à¤¾à¤¨à¤¿à¤¯à¥‹à¤‚ à¤•à¥‹ à¤¶à¥à¤°à¤¦à¥à¤§à¤¾à¤‚à¤œà¤²à¤¿ à¤¦à¥‡à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤•à¥‹à¤²à¤¾à¤œ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Collage Composition", "Blending Modes", "Gradient Fills"],
+        "duration": "30 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+collage+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/collages",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "september",
+        "monthName": { "en": "September", "hi": "à¤¸à¤¿à¤¤à¤‚à¤¬à¤°" },
+        "theme": { "en": "Gratitude & Education", "hi": "à¤•à¥ƒà¤¤à¤œà¥à¤žà¤¤à¤¾ à¤à¤µà¤‚ à¤¶à¤¿à¤•à¥à¤·à¤¾" },
+        "activityName": { "en": "Teachers' Day Thank-You Card", "hi": "à¤¶à¤¿à¤•à¥à¤·à¤• à¤¦à¤¿à¤µà¤¸ à¤§à¤¨à¥à¤¯à¤µà¤¾à¤¦ à¤•à¤¾à¤°à¥à¤¡" },
+        "desc": {
+          "en": "Design an elegant custom tribute card to express heartfelt gratitude to your favorite teachers, mentors, or school coaches.",
+          "hi": "à¤…à¤ªà¤¨à¥‡ à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤¶à¤¿à¤•à¥à¤·à¤•à¥‹à¤‚ à¤”à¤° à¤—à¥à¤°à¥à¤“à¤‚ à¤•à¥‡ à¤ªà¥à¤°à¤¤à¤¿ à¤†à¤­à¤¾à¤° à¤µà¥à¤¯à¤•à¥à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤à¤• à¤¸à¥à¤‚à¤¦à¤° à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤•à¤¾à¤°à¥à¤¡ à¤¤à¥ˆà¤¯à¤¾à¤° à¤•à¤°à¥‡à¤‚à¥¤"
+        },
+        "skills": ["Personalized Card Art", "Calligraphic Typography", "Print Ready"],
+        "duration": "25 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+greeting+card+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/cards",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "october",
+        "monthName": { "en": "October", "hi": "à¤…à¤•à¥à¤Ÿà¥‚à¤¬à¤°" },
+        "theme": { "en": "Peace & Non-Violence", "hi": "à¤¶à¤¾à¤‚à¤¤à¤¿ à¤à¤µà¤‚ à¤…à¤¹à¤¿à¤‚à¤¸à¤¾" },
+        "activityName": { "en": "Gandhi Jayanti Peace Poster", "hi": "à¤—à¤¾à¤‚à¤§à¥€ à¤œà¤¯à¤‚à¤¤à¥€ à¤¶à¤¾à¤‚à¤¤à¤¿ à¤ªà¥‹à¤¸à¥à¤Ÿà¤°" },
+        "desc": {
+          "en": "Illustrate timeless values of truth, peaceful coexistence, and community service inspired by the teachings of Mahatma Gandhi.",
+          "hi": "à¤®à¤¹à¤¾à¤¤à¥à¤®à¤¾ à¤—à¤¾à¤‚à¤§à¥€ à¤•à¥‡ à¤†à¤¦à¤°à¥à¤¶à¥‹à¤‚ à¤¸à¥‡ à¤ªà¥à¤°à¥‡à¤°à¤¿à¤¤ à¤¸à¤¤à¥à¤¯, à¤…à¤¹à¤¿à¤‚à¤¸à¤¾ à¤”à¤° à¤¸à¥‡à¤µà¤¾ à¤•à¥‡ à¤®à¥‚à¤²à¥à¤¯à¥‹à¤‚ à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤ªà¥‹à¤¸à¥à¤Ÿà¤° à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Poster Design", "Monochrome Palettes", "Iconography"],
+        "duration": "30 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+poster+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/posters",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "november",
+        "monthName": { "en": "November", "hi": "à¤¨à¤µà¤‚à¤¬à¤°" },
+        "theme": { "en": "Imagination & Storytelling", "hi": "à¤•à¤²à¥à¤ªà¤¨à¤¾ à¤à¤µà¤‚ à¤•à¤¹à¤¾à¤¨à¥€" },
+        "activityName": { "en": "Children's Day Comic Strip", "hi": "à¤¬à¤¾à¤² à¤¦à¤¿à¤µà¤¸ à¤•à¥‰à¤®à¤¿à¤• à¤¸à¥à¤Ÿà¥à¤°à¤¿à¤ª" },
+        "desc": {
+          "en": "Bring your imagination alive by writing and designing an entertaining 4-panel comic strip with character dialogues, speech bubbles, and sound effects.",
+          "hi": "à¤ªà¤¾à¤¤à¥à¤°à¥‹à¤‚ à¤•à¥‡ à¤¸à¤‚à¤µà¤¾à¤¦, à¤¸à¥à¤ªà¥€à¤š à¤¬à¤¬à¤²à¥à¤¸ à¤”à¤° à¤§à¥à¤µà¤¨à¤¿ à¤ªà¥à¤°à¤­à¤¾à¤µà¥‹à¤‚ à¤•à¥‡ à¤¸à¤¾à¤¥ 4-à¤ªà¥ˆà¤¨à¤² à¤µà¤¾à¤²à¥€ à¤®à¤¨à¥‹à¤°à¤‚à¤œà¤• à¤•à¥‰à¤®à¤¿à¤• à¤¸à¥à¤Ÿà¥à¤°à¤¿à¤ª à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Sequential Art", "Comic Lettering", "Character Design"],
+        "duration": "40 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+comic+strip+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/comics",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      },
+      {
+        "id": "december",
+        "monthName": { "en": "December", "hi": "à¤¦à¤¿à¤¸à¤‚à¤¬à¤°" },
+        "theme": { "en": "Reflection & Vision", "hi": "à¤¸à¤®à¥€à¤•à¥à¤·à¤¾ à¤à¤µà¤‚ à¤¸à¤‚à¤•à¤²à¥à¤ª" },
+        "activityName": { "en": "Year-End Reflection Video", "hi": "à¤µà¤°à¥à¤·-à¤…à¤‚à¤¤ à¤¸à¤®à¥€à¤•à¥à¤·à¤¾ à¤µà¥€à¤¡à¤¿à¤¯à¥‹" },
+        "desc": {
+          "en": "Produce a personal 60-second celebration reel reflecting on your favorite school memories, creative milestones, and dreams for the upcoming year.",
+          "hi": "à¤…à¤ªà¤¨à¥€ à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤¸à¥à¤•à¥‚à¤² à¤•à¥€ à¤¯à¤¾à¤¦à¥‹à¤‚ à¤”à¤° à¤†à¤—à¤¾à¤®à¥€ à¤µà¤°à¥à¤· à¤•à¥‡ à¤¸à¤ªà¤¨à¥‹à¤‚ à¤•à¥‹ à¤¦à¤°à¥à¤¶à¤¾à¤¤à¥‡ à¤¹à¥à¤ 60 à¤¸à¥‡à¤•à¤‚à¤¡ à¤•à¤¾ à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤¬à¤¨à¤¾à¤à¤‚à¥¤"
+        },
+        "skills": ["Video Compilation", "Music Sync", "Title Animation"],
+        "duration": "45 mins",
+        "tutorialLink": "https://www.youtube.com/results?search_query=adobe+express+recap+video+tutorial",
+        "activityLink": "https://express.adobe.com/sp/design/videos",
+        "submissionLink": "https://docs.google.com/forms/d/e/1FAIpQLScEzxzVqZp3ivr-C18TAimHJV-hXIFzVaVmR-q7Ab-031xVQA/viewform?usp=header"
+      }
+    ]
+  }
+}
