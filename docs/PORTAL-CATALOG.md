@@ -7,15 +7,17 @@ Comprehensive functional map of every route, section, tab, CPD module, DCAIS cur
 ## 1. Master Gateways
 
 ### Root Gateway (`/`) — [`index.html`](../index.html)
-- **Theme:** `"Two Boards. One Mission. Digital Education."` — NEP 2020 badge, dark-navy & Adobe Red animated particle canvas.
+- **Theme:** `"Three Boards. One Mission. Digital Education."` — NEP 2020 badge, dark-navy & Adobe Red animated particle canvas.
 - **Direct Board Cards:**
   - **KVS Digital Learning Hub (`/kvs/`):** Quick-jump chips to `Student`, `Teacher`, and `Principal` portals.
   - **CBSE Digital Learning Hub (`/cbse/`):** Quick-jump chips to `Student` and `Teacher` portals.
+  - **Bihar Board Learning Hub (`/biharboard/`):** Seal Crimson & Gold emblem card with quick-jump chips to `Student` and `Teacher` portals.
 - **Program Highlights:** Creative Learning, Real-Time Progress Tracking, CPD & Certification.
 
 ### Board Hubs (`/kvs/` & `/cbse/`)
 - **KVS Hub ([`kvs/index.html`](../kvs/index.html)):** Blue shield aesthetic routing directly to Student Studio, Teacher Portal, and Principal Dashboard.
 - **CBSE Hub ([`cbse/index.html`](../cbse/index.html)):** CBSE crest emblem, NEP 2020 banner, animated program counters, and cards for Student CBSE Portal & Teacher CBSE Portal.
+- **Bihar Board Hub ([`biharboard/index.html`](../biharboard/index.html)):** Official BSEB circular seal emblem (`assets/bihar-board-logo.png`), Seal Crimson & Sandalwood Gold theme, and cards routing to Bihar Board Student Portal & Bihar Board Teacher Portal *(clean non-DCAIS curriculum track)*.
 
 ---
 

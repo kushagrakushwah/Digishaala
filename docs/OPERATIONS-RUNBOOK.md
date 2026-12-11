@@ -8,19 +8,21 @@ Standard Operating Procedures (SOPs) for maintaining, updating, verifying, and d
 
 When a new Adobe Express course URL goes live:
 
-1. **Locate module definitions** in both educator portals so KVS and CBSE stay synchronized:
+1. **Locate module definitions** in all three educator portals so KVS, CBSE, and Bihar Board stay synchronized:
    - `kvs/teacher/index.html`
    - `cbse/teacher/index.html`
+   - `biharboard/teacher/index.html`
 2. Find the corresponding module object inside the inline `CPD_MODULES` array (for example `code: 'CPD-08'`).
 3. Update:
    - `courseLink`: Replace with the published `https://new.express.adobe.com/...` URL.
    - `recordingLink`: Update Google Drive folder / video recording link if available.
    - `week1Assignment` / `week2Assignment`: Set Google Form submission links.
    - Update badge/pill text (e.g. changing `'CPD 1–7 Live'` badges and EN/HI subtitles if expanding live Series 2 coverage).
-4. **Update/Regenerate Module Syllabus PDF** in **all three mirrored directories**:
+4. **Update/Regenerate Module Syllabus PDF** in **all four mirrored directories**:
    - `assets/cpd/<CODE>.pdf`
    - `kvs/teacher/assets/cpd/<CODE>.pdf`
    - `cbse/teacher/assets/cpd/<CODE>.pdf`
+   - `biharboard/teacher/assets/cpd/<CODE>.pdf`
 5. Run verification:
    ```bash
    python scripts/verify_portal.py

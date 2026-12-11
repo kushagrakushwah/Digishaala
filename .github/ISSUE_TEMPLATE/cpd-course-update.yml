@@ -20,6 +20,8 @@ body:
           required: false
         - label: Teacher CBSE Portal (/cbse/teacher/)
           required: false
+        - label: Bihar Board Teacher Portal (/biharboard/teacher/)
+          required: false
   - type: input
     id: course_url
     attributes:

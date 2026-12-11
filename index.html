@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adobe Express for Education | KVS & CBSE Digital Learning Portal</title>
-<meta name="description" content="Empowering KVS and CBSE schools across India with Adobe Express for Education under NEP 2020. Access student, teacher, and principal dashboards.">
-<meta property="og:title" content="Adobe Express for Education | KVS & CBSE Portal">
-<meta property="og:description" content="India's premier digital creative learning platform for KVS and CBSE schools.">
+<title>DigiShaala | Adobe Express for Education — KVS, CBSE & Bihar Board</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23FA0F00'/><path d='M58 22H75V78L58 22ZM42 22H25V78L42 22ZM50 42L64 78H54L50 67H40L50 42Z' fill='white'/></svg>">
+<meta name="description" content="Empowering KVS, CBSE, and Bihar Board schools across India with Adobe Express for Education under NEP 2020. Access student, teacher, and principal dashboards.">
+<meta property="og:title" content="DigiShaala | KVS, CBSE & Bihar Board Portal">
+<meta property="og:description" content="India's premier digital creative learning platform for KVS, CBSE, and Bihar Board schools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -18,6 +19,9 @@
     --golden: #FFB300;
     --kvs-green: #1B5E20;
     --cbse-teal: #00695C;
+    --bseb-crimson: #C51D1E;
+    --bseb-maroon: #7B1113;
+    --bseb-gold: #DDA87D;
     --white: #ffffff;
     --light-gray: #f8f9fa;
     --text-dark: #1a1a2e;
@@ -188,10 +192,10 @@
     line-height: 1.6;
   }
 
-  /* PORTAL CARDS (SIDE BY SIDE) */
+  /* PORTAL CARDS (THREE BOARDS GRID) */
   .portals-grid {
-    display: grid; grid-template-columns: 1fr 1fr;
-    gap: 32px; max-width: 1100px;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 26px; max-width: 1240px;
     margin: 0 auto;
   }
 
@@ -227,6 +231,20 @@
   /* CBSE CARD HEADER */
   .cbse-card .card-header {
     background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 60%, #388E3C 100%);
+  }
+  /* BIHAR BOARD CARD HEADER */
+  .bseb-card .card-header {
+    background: linear-gradient(135deg, #7B1113 0%, #C51D1E 62%, #8A3626 100%);
+  }
+  .bseb-card .card-icon {
+    background: #FFFFFF;
+    padding: 4px;
+    border: 2px solid #DDA87D;
+    overflow: hidden;
+  }
+  .bseb-card .card-icon img {
+    width: 100%; height: 100%;
+    object-fit: cover; border-radius: 50%; display: block;
   }
 
   .card-icon {
@@ -285,6 +303,15 @@
     border-color: var(--kvs-green); transform: translateY(-2px);
   }
 
+  .bseb-card .chip {
+    color: var(--bseb-maroon); border-color: rgba(197,29,30,0.22);
+    background: rgba(197,29,30,0.06);
+  }
+  .bseb-card .chip:hover {
+    background: var(--bseb-crimson); color: white;
+    border-color: var(--bseb-crimson); transform: translateY(-2px);
+  }
+
   .card-cta {
     display: flex; align-items: center; justify-content: space-between;
     padding-top: 22px; border-top: 1px solid #f0f0f0;
@@ -310,6 +337,14 @@
   .cbse-card .card-cta-link:hover {
     background: #145214; transform: translateX(4px);
     box-shadow: 0 8px 25px rgba(27,94,32,0.5);
+  }
+  .bseb-card .card-cta-link {
+    background: var(--bseb-crimson); color: white;
+    box-shadow: 0 4px 15px rgba(197,29,30,0.3);
+  }
+  .bseb-card .card-cta-link:hover {
+    background: var(--bseb-maroon); transform: translateX(4px);
+    box-shadow: 0 8px 25px rgba(123,17,19,0.5);
   }
   .card-portal-count {
     font-size: 0.82rem; color: var(--text-muted); font-weight: 600;
@@ -406,7 +441,7 @@
   }
 
   /* RESPONSIVE */
-  @media (max-width: 900px) {
+  @media (max-width: 1060px) {
     .portals-grid { grid-template-columns: 1fr; max-width: 550px; }
     .nep-features { grid-template-columns: 1fr; }
   }
@@ -438,6 +473,7 @@
   <div class="nav-links">
     <a href="/kvs/" class="nav-link">🏫 KVS Portal</a>
     <a href="/cbse/" class="nav-link">🎓 CBSE Portal</a>
+    <a href="/biharboard/" class="nav-link">🏛️ Bihar Board</a>
     <a href="/kvs/" class="nav-cta">Launch Portal →</a>
   </div>
 </nav>
@@ -453,8 +489,8 @@
       </div>
       <br>
       <div class="section-eyebrow">CHOOSE YOUR PORTAL</div>
-      <h1 class="main-title">Two Boards. One Mission.<br><span class="accent-gradient">Digital Education.</span></h1>
-      <p class="main-subtitle">Select your educational board to access student activities, teacher resources, and administrative dashboards.</p>
+      <h1 class="main-title">Three Boards. One Mission.<br><span class="accent-gradient">Digital Education.</span></h1>
+      <p class="main-subtitle">Select your educational board to access student activities, teacher CPD resources, and administrative dashboards.</p>
     </div>
 
     <!-- THE 2 BIG PORTAL CARDS ON FRONT TOP -->
@@ -517,6 +553,35 @@
         </div>
       </a>
 
+      <!-- BIHAR BOARD CARD -->
+      <a href="/biharboard/" class="portal-card bseb-card">
+        <div class="card-header">
+          <div class="card-icon">
+            <img src="assets/bihar-board-logo.png" alt="Bihar Board Logo">
+          </div>
+          <div class="card-board-label">Bihar School Examination Board</div>
+          <div class="card-title">Bihar Board<br>Learning Hub</div>
+          <div class="card-tagline">Access monthly student challenges, Innovation Bootcamp, teacher CPD modules, and Grade 6–8 classroom resources.</div>
+        </div>
+        <div class="card-body">
+          <div class="portal-chips">
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/biharboard/student/';">
+              <span>🎒</span> Student
+            </span>
+            <span class="chip" onclick="event.preventDefault(); window.location.href='/biharboard/teacher/';">
+              <span>👨‍🏫</span> Teacher
+            </span>
+          </div>
+          <div class="card-cta">
+            <span class="card-cta-link">
+              Enter Bihar Board
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            <span class="card-portal-count">2 Portals Available</span>
+          </div>
+        </div>
+      </a>
+
     </div>
 
   </div>
@@ -527,7 +592,7 @@
   <div class="nep-content">
     <div class="nep-badge">NEP 2020 Aligned</div>
     <h2 class="nep-title">Transforming Education with<br>Creative Digital Skills</h2>
-    <p class="nep-desc">Built on the vision of NEP 2020 — equipping every Indian student and teacher with 21st-century digital creativity skills through Adobe Express for Education, completely free for all KVS and CBSE schools.</p>
+    <p class="nep-desc">Built on the vision of NEP 2020 — equipping every Indian student and teacher with 21st-century digital creativity skills through Adobe Express for Education, completely free for all KVS, CBSE, and Bihar Board schools.</p>
 
     <div class="nep-features">
       <div class="nep-feature">
@@ -561,6 +626,9 @@
     <a href="/cbse/">CBSE Portal</a>
     <a href="/cbse/student/">CBSE Student</a>
     <a href="/cbse/teacher/">CBSE Teacher</a>
+    <a href="/biharboard/">Bihar Board</a>
+    <a href="/biharboard/student/">Bihar Student</a>
+    <a href="/biharboard/teacher/">Bihar Teacher</a>
   </div>
 
   <hr class="footer-divider">

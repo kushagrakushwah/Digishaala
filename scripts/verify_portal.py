@@ -34,6 +34,9 @@ HTML_FILES = [
     "cbse/index.html",
     "cbse/student/index.html",
     "cbse/teacher/index.html",
+    "biharboard/index.html",
+    "biharboard/student/index.html",
+    "biharboard/teacher/index.html",
 ]
 
 JS_FILES = [
@@ -60,6 +63,12 @@ MIRROR_GROUPS = [
         "cbse/dcais-data.js",
         "cbse/student/dcais-data.js",
     ],
+    [
+        "assets/bihar-board-logo.png",
+        "biharboard/assets/bihar-board-logo.png",
+        "biharboard/student/assets/bihar-board-logo.png",
+        "biharboard/teacher/assets/bihar-board-logo.png",
+    ],
 ]
 
 EXPECTED_CPDS = [f"CPD-{i:02d}.pdf" for i in range(1, 11)] + ["CPD-L.pdf"]
@@ -67,6 +76,7 @@ CPD_DIRS = [
     "assets/cpd",
     "kvs/teacher/assets/cpd",
     "cbse/teacher/assets/cpd",
+    "biharboard/teacher/assets/cpd",
 ]
 
 
@@ -113,6 +123,19 @@ def check_cloudflare_configs() -> None:
     for required_hdr in ["X-Frame-Options:", "X-Content-Type-Options:", "Cache-Control:"]:
         assert required_hdr in headers_txt, f"_headers missing header: {required_hdr}"
     print(f"[OK] Cloudflare _redirects ({len(lines)} rules) & _headers valid")
+
+
+def check_bihar_board_boundaries() -> None:
+    bseb_htmls = [
+        "biharboard/index.html",
+        "biharboard/student/index.html",
+        "biharboard/teacher/index.html",
+    ]
+    for rel in bseb_htmls:
+        with open(os.path.join(ROOT, rel), "r", encoding="utf-8") as f:
+            txt = f.read()
+        assert "dcais" not in txt.lower(), f"Unexpected DCAIS reference inside {rel}"
+    print("[OK] Bihar Board DCAIS-exclusion boundary verified (0 DCAIS hits across 3 portals)")
 
 
 def check_mirrors() -> None:
@@ -229,6 +252,7 @@ def main() -> int:
     check_core_files()
     check_json_files()
     check_cloudflare_configs()
+    check_bihar_board_boundaries()
     check_mirrors()
     check_html_and_js()
     check_dataset_integrity()

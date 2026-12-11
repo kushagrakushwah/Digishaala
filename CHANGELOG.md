@@ -4,6 +4,12 @@ All notable milestones, releases, and architectural evolutions of the **DigiShaa
 
 ---
 
+## [4.2.0] — 2026-12-11 (Bihar Board Portal Rollout)
+### Added
+- **Bihar Board Digital Learning Hub (`/biharboard/`, `/bseb/` aliases):** Added the **Bihar School Examination Board (BSEB)** Hub, Student Portal (`/biharboard/student/`), and Teacher Portal (`/biharboard/teacher/`) styled cleanly in the official seal Crimson, Maroon, Sandalwood Gold, and Earth Charcoal theme with `assets/bihar-board-logo.png`.
+- **Clean Non-DCAIS Architecture:** Replicated the full CBSE Student (12-Month Creative Challenges + Innovation Bootcamp) & Teacher (CPD 01–10 with `CPD-07` Live, CPD Leadership, Grades 6–8 Classroom Worksheets, Bootcamp Mentorship, Access Management Hub) capabilities with zero DCAIS dependencies.
+- **3-Board DigiShaala Master Gateway (`index.html`):** Upgraded master gateway from 2 boards to 3 boards (KVS, CBSE, Bihar Board) with responsive 3-column desktop grid, `/biharboard/` routes in `_redirects`, and automated verification rules in `scripts/verify_portal.py`.
+
 ## [4.1.0] — 2026-12-10 & 2026-12-11 (Repository & Engineering Suite + Series 2 Launch)
 ### Added
 - **Engineering & Documentation Suite:** Added comprehensive mission chronicle (`docs/EVOLUTION.md`), technical architecture reference (`docs/ARCHITECTURE.md`), portal catalog (`docs/PORTAL-CATALOG.md`), operations runbook (`docs/OPERATIONS-RUNBOOK.md`), governance docs (`CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md`), `.editorconfig`, `.gitattributes` binary protection, `package.json`, automated QA verifier (`scripts/verify_portal.py`), Excel certificate compiler (`scripts/build_certificates.py`), Cloudflare packager (`scripts/package_cloudflare.py`), GitHub Actions CI, and structured issue/PR templates.

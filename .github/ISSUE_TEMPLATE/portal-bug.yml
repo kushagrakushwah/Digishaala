@@ -16,6 +16,9 @@ body:
         - /cbse/ (CBSE Hub)
         - /cbse/student/
         - /cbse/teacher/
+        - /biharboard/ (Bihar Board Hub)
+        - /biharboard/student/
+        - /biharboard/teacher/
     validations:
       required: true
   - type: dropdown

@@ -8,11 +8,11 @@
 
 # DigiShaala
 
-**Two Boards. One Mission. Digital Education.**  
-*The unified national portal platform for **Kendriya Vidyalaya Sangathan (KVS)** and **Central Board of Secondary Education (CBSE)** under the **Adobe Express for Education** & **NEP 2020** initiative.*
+**Three Boards. One Mission. Digital Education.**  
+*The unified national portal platform for **Kendriya Vidyalaya Sangathan (KVS)**, **Central Board of Secondary Education (CBSE)**, and **Bihar School Examination Board (Bihar Board / BSEB)** under the **Adobe Express for Education** & **NEP 2020** initiative.*
 
 [![Live Platform](https://img.shields.io/badge/Live%20Platform-digishaala.in-FA0F00?style=for-the-badge&logo=cloudflare&logoColor=white)](https://digishaala.in/)
-[![Boards Covered](https://img.shields.io/badge/Education%20Boards-KVS%20%7C%20CBSE-0d1b6e?style=for-the-badge)](#portal-directory)
+[![Boards Covered](https://img.shields.io/badge/Education%20Boards-KVS%20%7C%20CBSE%20%7C%20Bihar%20Board-0d1b6e?style=for-the-badge)](#portal-directory)
 [![NEP 2020 Aligned](https://img.shields.io/badge/Framework-NEP%202020-FFB300?style=for-the-badge&labelColor=1a1a2e)](#curriculum--programs)
 [![Bilingual](https://img.shields.io/badge/Language-English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80-1B5E20?style=for-the-badge)](#portal-directory)
 [![Edge Hosting](https://img.shields.io/badge/Hosted%20On-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)](#deployment--hosting)
@@ -26,10 +26,10 @@
 
 ## Our Mission
 
-**DigiShaala** (`https://digishaala.in/`) transforms India's K–12 digital creativity ecosystem by giving **Students**, **Educators**, and **School Principals** across **KVS** and **CBSE** a single, zero-barrier, lightning-fast web platform — **100% free for schools** and aligned with the **National Education Policy (NEP 2020)** and **50-Hour Continuous Professional Development (CPD)** mandate.
+**DigiShaala** (`https://digishaala.in/`) transforms India's K–12 digital creativity ecosystem by giving **Students**, **Educators**, and **School Principals** across **KVS**, **CBSE**, and **Bihar Board (BSEB)** a single, zero-barrier, lightning-fast web platform — **100% free for schools** and aligned with the **National Education Policy (NEP 2020)** and **50-Hour Continuous Professional Development (CPD)** mandate.
 
-What began as **a single static Adobe Express for Education dashboard** has evolved into a **unified dual-board national ecosystem**:
-- **8 live route entry points** across **KVS** (`Student`, `Teacher`, `Principal`, `Hub`) and **CBSE** (`Student`, `Teacher`, `Hub`) behind one global gateway.
+What began as **a single static Adobe Express for Education dashboard** has evolved into a **unified multi-board national ecosystem**:
+- **11 live route entry points** across **KVS** (`Student`, `Teacher`, `Principal`, `Hub`), **CBSE** (`Student`, `Teacher`, `Hub`), and **Bihar Board** (`Student`, `Teacher`, `Hub`) behind one global gateway.
 - **Zero-backend, zero-login edge architecture** capable of serving entire schools simultaneously from Cloudflare's edge cache.
 - **Full lifecycle integration** connecting **Adobe ID provisioning**, **Educator CPD training (Series 1 & 2 GenAI + Leadership)**, **Searchable Official CPD Certificates**, **DCAIS Classroom Curriculum & Interactive E-Modules**, **15 Regional Exam Forms**, **Autumn & Digital Innovation Bootcamps**, and **National/Regional/School Executive Analytics**.
 
@@ -96,7 +96,10 @@ flowchart LR
 | **`/cbse/`** | **CBSE Digital Learning Hub** | CBSE Community | Dual-card CBSE gateway highlighting NEP 2020 alignment & animated impact counters | [`cbse/index.html`](cbse/index.html) |
 | **`/cbse/student/`** | **CBSE Student Creative Studio** | CBSE Students (Grades 3–8) | Monthly Creative Activities, **222 AIM Activities** across **Grades 3–5**, **Grades 6–8 EN & HI**, **Kaushal Bodh**, Weekly Modules, Interactive E-Modules, CBSE Digital Innovation Bootcamp | [`cbse/student/index.html`](cbse/student/index.html) |
 | **`/cbse/teacher/`** | **Teacher CBSE Portal** | CBSE Teachers | 50-Hour CBSE CPD Framework (`CPD 01–10` with **`CPD-07` Live**), CPD Leadership, DCAIS Curriculum Monitor, Classroom Resources, 15 Regional Exam Forms & Answer Key, Bootcamp, Access Hub | [`cbse/teacher/index.html`](cbse/teacher/index.html) |
-| Legacy aliases | `/student`, `/teacher`, `/principal` | Existing Bookmarks | Clean `302` redirects mapped via [`_redirects`](_redirects) to `/kvs/*` routes | [`_redirects`](_redirects) |
+| **`/biharboard/`** *(aliases: `/bseb/`, `/bihar/`)* | **Bihar Board Digital Learning Hub** | Bihar Board Community | BSEB Seal Crimson & Gold hub with official seal emblem, connecting Student & Teacher workspaces *(non-DCAIS track)* | [`biharboard/index.html`](biharboard/index.html) |
+| **`/biharboard/student/`** | **Bihar Board Student Portal** | Bihar Board Students | Bilingual EN/HI **12-Month Creative Challenges** (3-step workflow, November school toggle) & **Bihar Board Digital Innovation Bootcamp** | [`biharboard/student/index.html`](biharboard/student/index.html) |
+| **`/biharboard/teacher/`** | **Bihar Board Teacher Portal** | Bihar Board Teachers | **CPD 01–10 (`CPD-07` Live)**, **CPD Leadership**, **Grades 6–8 Classroom Resources**, **Digital Innovation Bootcamp**, and **Access Management Hub** | [`biharboard/teacher/index.html`](biharboard/teacher/index.html) |
+| Legacy & alias redirects | `/student`, `/teacher`, `/principal`, `/bseb/*` | Bookmarks & Subpaths | Clean `301`/`302` redirects mapped via [`_redirects`](_redirects) | [`_redirects`](_redirects) |
 
 ---
 

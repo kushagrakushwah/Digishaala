@@ -15,7 +15,7 @@ flowchart TB
     subgraph CF["Cloudflare Pages Edge Runtime"]
         Headers["_headers<br/>CSP-safe Security Headers + no-cache HTML"]
         Redir["_redirects<br/>301 Trailing Slash · 302 Root Aliases · 200 Asset Rewrites"]
-        Root["/index.html<br/>Two-Board Master Gateway"]
+        Root["/index.html<br/>Three-Board Master Gateway"]
 
         subgraph KVS["KVS Stack (/kvs/)"]
             KHub["/kvs/index.html"]
@@ -30,16 +30,23 @@ flowchart TB
             CTch["/cbse/teacher/index.html<br/>Self-contained CPD 01-10 + DCAIS"]
         end
 
+        subgraph BSEB["Bihar School Examination Board (/biharboard/)"]
+            BH["/biharboard/index.html<br/>Seal Crimson & Gold Emblem"]
+            BStu["/biharboard/student/index.html<br/>Monthly Challenges + Bootcamp"]
+            BTch["/biharboard/teacher/index.html<br/>CPD 01-10 · Classroom · Bootcamp · Access"]
+        end
+
         Shared["Shared Static Layer<br/>/assets/ · /downloads/ · /css/ · /js/ · /data/"]
     end
 
     Internet --> DNS --> CF
     Legacy -. "301 Permanent Redirects" .-> DNS
-    Root --> KHub & CHub
+    Root --> KHub & CHub & BH
     KHub --> KStu & KTch & KPrn
     CHub --> CStu & CTch
+    BH --> BStu & BTch
     CF --> Headers & Redir
-    KTch & KPrn & CStu --> Shared
+    KTch & KPrn & CStu & BTch --> Shared
 ```
 
 ---
@@ -51,7 +58,7 @@ Because DigiShaala grew iteratively from a single site to a multi-board ecosyste
 | Pattern | Where Used | Why Chosen |
 |---|---|---|
 | **Gen 1: Modular Spectrum SPA** | Root `css/`, `js/`, `data/content.json` | Built cleanly for Adobe Spectrum styling and external bilingual `EN`/`HI` JSON localization during initial `Adobe-Dashboard` creation (`Sep 23, 2026`). Preserved as shared styles/reference layer. |
-| **Gen 2: Atomic Self-Contained HTML Portals** | `/kvs/student/`, `/kvs/teacher/`, `/cbse/student/`, `/cbse/teacher/` | Defeats aggressive school proxy caches that serve mismatched `.html` and `.js`/`.css` versions. All layout CSS, bilingual dictionaries, curriculum arrays, and UI controllers compile inline inside one atomic HTML response while still referencing shared static images, PDFs, and large registries cleanly. |
+| **Gen 2: Atomic Self-Contained HTML Portals** | `/kvs/student/`, `/kvs/teacher/`, `/cbse/student/`, `/cbse/teacher/`, `/biharboard/student/`, `/biharboard/teacher/` | Defeats aggressive school proxy caches that serve mismatched `.html` and `.js`/`.css` versions. All layout CSS, bilingual dictionaries, curriculum arrays, and UI controllers compile inline inside one atomic HTML response while still referencing shared static images, PDFs, and large registries cleanly. |
 | **Gen 3: Data-Backed Executive Analytics SPA** | `/kvs/principal/` (`index.html`, `styles.css`, `app.js`, `data.js`, `cpd-certificates-data.js`) | Separates the **10.35 MB** national school/faculty telemetry file (`data.js`) and **1.07 MB** CPD certificate registry (`cpd-certificates-data.js`) from UI controller logic (`app.js`), allowing independent data refreshes without rewriting analytics views. |
 
 ---
@@ -98,8 +105,9 @@ Extracted and offline-cached from `aeskills.github.io/AIM` for instant rendering
 ## 4. Cloudflare Edge Routing (`_redirects`) & Headers (`_headers`)
 
 ### Asset Rewrites & Canonicalization ([`_redirects`](../_redirects))
-- **Status `200` Asset Rewrites:** Relative references such as `/kvs/teacher/assets/*`, `/cbse/teacher/assets/*`, `/kvs/student/assets/*`, `/cbse/student/assets/*`, `/kvs/teacher/downloads/*`, and `/cbse/teacher/downloads/*` resolve to canonical `/assets/*` and `/downloads/*` on Cloudflare Pages, while synced local mirror folders guarantee standalone portability outside Cloudflare Pages (e.g., local HTTP servers or alternate hosts).
-- **Status `301` Clean URL Normalization:** Enforces trailing slashes (`/kvs` → `/kvs/`, `/cbse` → `/cbse/`, and all portal subpaths).
+- **Status `200` Asset Rewrites:** Relative references such as `/kvs/teacher/assets/*`, `/cbse/teacher/assets/*`, `/biharboard/teacher/assets/*`, `/kvs/student/assets/*`, `/cbse/student/assets/*`, `/biharboard/student/assets/*`, `/kvs/teacher/downloads/*`, `/cbse/teacher/downloads/*`, and `/biharboard/teacher/downloads/*` resolve to canonical `/assets/*` and `/downloads/*` on Cloudflare Pages, while synced local mirror folders guarantee standalone portability outside Cloudflare Pages (e.g., local HTTP servers or alternate hosts).
+- **Status `301` Clean URL Normalization:** Enforces trailing slashes (`/kvs` → `/kvs/`, `/cbse` → `/cbse/`, `/biharboard` → `/biharboard/`, and all portal subpaths), plus `/bseb/*`, `/bihar/*`, `/bihar-board/*` aliases -> `/biharboard/*`.
+- **Cloudflare Subdomain Routing (`*.digishaala.in`):** Alongside board subpaths (`/kvs/`, `/cbse/`, `/biharboard/`), custom subdomains (`kvs.digishaala.in`, `cbse.digishaala.in`, `biharboard.digishaala.in` / `bseb.digishaala.in`) can be bound as custom domains in Cloudflare Pages with single-redirect rules mapping each subdomain root `/` -> `https://digishaala.in/<board>/$1`.
 - **Status `302` Legacy Root Aliases:** Redirects `/student`, `/teacher`, `/principal` to `/kvs/student/`, `/kvs/teacher/`, `/kvs/principal/`.
 
 ### Security & Freshness Headers ([`_headers`](../_headers))
