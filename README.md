@@ -188,7 +188,8 @@ Digishaala/
 │   ├── ARCHITECTURE.md             # Technical architecture, routing, & data schemas
 │   ├── PORTAL-CATALOG.md           # Every portal, section, tab, CPD & DCAIS catalog
 │   ├── OPERATIONS-RUNBOOK.md       # SOPs for CPD updates, Cert imports, & deploys
-│   └── DigiShaala_Need_of_Digital_India.pptx  # 7-slide executive Digital India showcase deck
+│   ├── DigiShaala_Need_of_Digital_India.pptx  # 6-slide Digital India showcase deck
+│   └── DigiShaala_Need_of_Digital_India.pdf   # PDF copy of the 6-slide showcase deck
 ├── scripts/                        # Repository engineering & QA automation
 │   ├── verify_portal.py            # Offline HTML/JS/asset/JSON/mirror verifier
 │   ├── build_certificates.py       # Excel -> cpd-certificates-data.js compiler
@@ -258,7 +259,7 @@ Everything a maintainer or contributor needs is built directly into [`scripts/`]
 | [**`docs/ARCHITECTURE.md`**](docs/ARCHITECTURE.md) | System architecture, single-file self-containment rationale, data module specs, Cloudflare routing/headers, and mirror sync map. |
 | [**`docs/PORTAL-CATALOG.md`**](docs/PORTAL-CATALOG.md) | Complete reference of all portals, tabs, CPD `01–10` + `CPD-L` syllabi, `222` DCAIS curriculum modules, exams, and downloads. |
 | [**`docs/OPERATIONS-RUNBOOK.md`**](docs/OPERATIONS-RUNBOOK.md) | Step-by-step maintainer playbooks for adding CPD modules, importing Excel certificate batches, QA verification, and releasing. |
-| [**`docs/DigiShaala_Need_of_Digital_India.pptx`**](docs/DigiShaala_Need_of_Digital_India.pptx) | 7-slide executive presentation showcasing DigiShaala's adoption telemetry (`258.55k` weekly requests) and role in Digital India. |
+| [**`docs/DigiShaala_Need_of_Digital_India.pptx`**](docs/DigiShaala_Need_of_Digital_India.pptx) | 6-slide student-friendly presentation ([PDF copy](docs/DigiShaala_Need_of_Digital_India.pdf)) showcasing DigiShaala's `8.77k` weekly visitors, `258.55k` requests, and role in Digital India. |
 | [**`CONTRIBUTING.md`**](CONTRIBUTING.md) | Standards for editing portals, keeping synced mirrors consistent, Windows binary `.gitattributes` hygiene, and PR workflow. |
 | [**`CHANGELOG.md`**](CHANGELOG.md) | Release and milestone history across every major platform capability. |
 | [**`SECURITY.md`**](SECURITY.md) | Security headers, data privacy boundaries, and vulnerability reporting policy. |
