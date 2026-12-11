@@ -11,6 +11,7 @@
 *.xls binary
 *.docx binary
 *.doc binary
+*.pptx binary
 *.zip binary
 *.woff binary
 *.woff2 binary

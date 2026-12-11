@@ -88,7 +88,7 @@ flowchart LR
 
 | Public Route (`digishaala.in`) | Portal Name | Target Audience | Key Capabilities & Modules | Entry File |
 |---|---|---|---|---|
-| **`/`** | **DigiShaala Master Gateway** | All Visitors | Interactive board selector (**KVS** & **CBSE**), direct student/teacher/principal chips, NEP 2020 showcase | [`index.html`](index.html) |
+| **`/`** | **DigiShaala Master Gateway** | All Visitors | Interactive board selector (**KVS**, **CBSE** & **Bihar Board**), direct student/teacher/principal chips, NEP 2020 showcase | [`index.html`](index.html) |
 | **`/kvs/`** | **KVS Digital Learning Hub** | KVS Community | Branded KVS gateway connecting Student Studio, Educator Hub, and Principal Dashboard | [`kvs/index.html`](kvs/index.html) |
 | **`/kvs/student/`** | **KVS Student Creative Studio** | KVS Students (Grades 6–8+) | 12-Month Creative Activities, 3-Step Visual Workflow, DCAIS Interactive E-Modules, Mid-Term Exam, Autumn Bootcamp, How-To Videos, Badges | [`kvs/student/index.html`](kvs/student/index.html) |
 | **`/kvs/teacher/`** | **KVS Educator Hub** | KVS Teachers | **Sections A–G + CERTS**: Access Hub, **CPD 01–10 (`CPD-07` Live)**, **CPD Leadership (`CPD-L`)**, DCAIS Resources, Classroom Worksheets (Gr 6–8), 15 Regional Exam Forms & Answer Key, Autumn Bootcamp, **11,614 Teacher CPD Certificates** | [`kvs/teacher/index.html`](kvs/teacher/index.html) |
@@ -147,17 +147,24 @@ flowchart TB
         CT["Teacher CBSE (/cbse/teacher/)<br/>Self-contained CPD 01-10 + DCAIS"]
     end
 
+    subgraph BSEB["Bihar School Examination Board (/biharboard/)"]
+        BH["Hub (/biharboard/)"]
+        BS["Student BSEB (/biharboard/student/)<br/>Self-contained AIM + Bootcamp (Non-DCAIS)"]
+        BT["Teacher BSEB (/biharboard/teacher/)<br/>Self-contained CPD 01-10 + Hub"]
+    end
+
     subgraph Shared["Shared & Synced Static Layer"]
         Assets["assets/ & downloads/<br/>43 CPD PDFs · 130 PNG/JPG · 17 XLSX/DOCX<br/>cpd-certificates-data.js (1.07 MB)"]
         Ext["External Integrations<br/>Adobe Express · Google Drive/Forms · YouTube · Articulate 360"]
     end
 
     User --> Edge --> GW
-    GW --> KH & CH
+    GW --> KH & CH & BH
     KH --> KS & KT & KP
     CH --> CS & CT
-    KT & KP & CS & CT --> Assets
-    KS & KT & CS & CT --> Ext
+    BH --> BS & BT
+    KT & KP & CS & CT & BS & BT --> Assets
+    KS & KT & CS & CT & BS & BT --> Ext
 ```
 
 ### Core Engineering Design Principles
@@ -176,11 +183,12 @@ Digishaala/
 │   ├── workflows/ci.yml            # Automated HTML/JS syntax, JSON, & link QA
 │   ├── ISSUE_TEMPLATE/             # Structured forms for CPD, Certs, & Bugs
 │   └── PULL_REQUEST_TEMPLATE.md
-├── docs/                           # Deep documentation suite
+├── docs/                           # Deep documentation suite & impact deck
 │   ├── EVOLUTION.md                # Full timeline from 1 Adobe site to DigiShaala
 │   ├── ARCHITECTURE.md             # Technical architecture, routing, & data schemas
 │   ├── PORTAL-CATALOG.md           # Every portal, section, tab, CPD & DCAIS catalog
-│   └── OPERATIONS-RUNBOOK.md       # SOPs for CPD updates, Cert imports, & deploys
+│   ├── OPERATIONS-RUNBOOK.md       # SOPs for CPD updates, Cert imports, & deploys
+│   └── DigiShaala_Need_of_Digital_India.pptx  # 7-slide executive Digital India showcase deck
 ├── scripts/                        # Repository engineering & QA automation
 │   ├── verify_portal.py            # Offline HTML/JS/asset/JSON/mirror verifier
 │   ├── build_certificates.py       # Excel -> cpd-certificates-data.js compiler
@@ -189,6 +197,7 @@ Digishaala/
 ├── downloads/                      # Shared XLSX/DOCX official templates & reports
 ├── kvs/                            # KVS Hub, Student, Teacher, & Principal portals
 ├── cbse/                           # CBSE Hub, Student, & Teacher portals
+├── biharboard/                     # Bihar Board (BSEB) Hub, Student, & Teacher portals
 ├── css/, js/, data/                # Original Adobe Spectrum v1 gateway architecture
 ├── index.html & 404.html           # DigiShaala Master Gateway & branded 404
 ├── _redirects & _headers           # Cloudflare Pages routing & security headers
@@ -249,6 +258,7 @@ Everything a maintainer or contributor needs is built directly into [`scripts/`]
 | [**`docs/ARCHITECTURE.md`**](docs/ARCHITECTURE.md) | System architecture, single-file self-containment rationale, data module specs, Cloudflare routing/headers, and mirror sync map. |
 | [**`docs/PORTAL-CATALOG.md`**](docs/PORTAL-CATALOG.md) | Complete reference of all portals, tabs, CPD `01–10` + `CPD-L` syllabi, `222` DCAIS curriculum modules, exams, and downloads. |
 | [**`docs/OPERATIONS-RUNBOOK.md`**](docs/OPERATIONS-RUNBOOK.md) | Step-by-step maintainer playbooks for adding CPD modules, importing Excel certificate batches, QA verification, and releasing. |
+| [**`docs/DigiShaala_Need_of_Digital_India.pptx`**](docs/DigiShaala_Need_of_Digital_India.pptx) | 7-slide executive presentation showcasing DigiShaala's adoption telemetry (`258.55k` weekly requests) and role in Digital India. |
 | [**`CONTRIBUTING.md`**](CONTRIBUTING.md) | Standards for editing portals, keeping synced mirrors consistent, Windows binary `.gitattributes` hygiene, and PR workflow. |
 | [**`CHANGELOG.md`**](CHANGELOG.md) | Release and milestone history across every major platform capability. |
 | [**`SECURITY.md`**](SECURITY.md) | Security headers, data privacy boundaries, and vulnerability reporting policy. |
@@ -257,7 +267,7 @@ Everything a maintainer or contributor needs is built directly into [`scripts/`]
 
 <div align="center">
 
-Built for educators and students under **NEP 2020** • Powered by **Adobe Express for Education** × **KVS** × **CBSE**  
+Built for educators and students under **NEP 2020** • Powered by **Adobe Express for Education** × **KVS** × **CBSE** × **Bihar Board**  
 **[digishaala.in](https://digishaala.in/)**
 
 </div>
