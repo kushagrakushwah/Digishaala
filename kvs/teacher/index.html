@@ -2093,7 +2093,13 @@ var CPD_MODULES = [
     week1LabelHi: 'असाइनमेंट जमा करें',
     week2Assignment: 'assets/CPD_Series_2_2026_4_Sessions.pdf',
     week2LabelEn: 'Syllabus PDF ↗',
-    week2LabelHi: 'पाठ्यक्रम PDF ↗'
+    week2LabelHi: 'पाठ्यक्रम PDF ↗',
+    pptPdfLink: 'assets/cpd/CPD-07.pdf',
+    pptDownloadName: 'CPD-07_Presentation.pdf',
+    pptViewLabelEn: 'View PPT (PDF) ↗',
+    pptViewLabelHi: 'PPT देखें (PDF) ↗',
+    pptDlLabelEn: 'Download PPT ⬇',
+    pptDlLabelHi: 'PPT डाउनलोड ⬇'
   },
   {
     code: 'CPD-08',
@@ -2333,16 +2339,25 @@ function renderCpdSectionHtml() {
             (m.week2Assignment.endsWith('.pdf') ? '📄 ' : '📋 ') + (isHi ? (m.week2LabelHi || 'असाइनमेंट 2 ↗') : (m.week2LabelEn || 'Assignment 2 ↗')) +
           '</a>' +
         '</div>' +
-        '<div style="display:grid;grid-template-columns:' + (videoDownloadUrl ? '1fr 1fr' : '1fr') + ';gap:8px;">' +
-          '<a href="' + pdfGuideHref + '" download="' + m.code + '_Module_Guide.pdf" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#ECFDF5;border:1.5px solid #A7F3D0;color:#047857;border-radius:var(--radius-sm);text-decoration:none;">' +
-            '⬇ ' + (isHi ? 'मॉड्यूल गाइड PDF' : 'Download ' + m.code + ' PDF ⬇') +
-          '</a>' +
-          (videoDownloadUrl
-            ? '<a href="' + videoDownloadUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#EFF6FF;border:1.5px solid #BFDBFE;color:#1D4ED8;border-radius:var(--radius-sm);text-decoration:none;">' +
-                '⬇ ' + (isHi ? 'वीडियो डाउनलोड' : 'Download Video ⬇') +
-              '</a>'
-            : '') +
-        '</div>' +
+        (m.pptPdfLink
+          ? '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">' +
+              '<a href="' + m.pptPdfLink + '" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#FEF3C7;border:1.5px solid #FCD34D;color:#92400E;border-radius:var(--radius-sm);text-decoration:none;">' +
+                '📊 ' + (isHi ? m.pptViewLabelHi : m.pptViewLabelEn) +
+              '</a>' +
+              '<a href="' + m.pptPdfLink + '" download="' + m.pptDownloadName + '" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#ECFDF5;border:1.5px solid #A7F3D0;color:#047857;border-radius:var(--radius-sm);text-decoration:none;">' +
+                '⬇ ' + (isHi ? m.pptDlLabelHi : m.pptDlLabelEn) +
+              '</a>' +
+            '</div>'
+          : '<div style="display:grid;grid-template-columns:' + (videoDownloadUrl ? '1fr 1fr' : '1fr') + ';gap:8px;">' +
+              '<a href="' + pdfGuideHref + '" download="' + m.code + '_Module_Guide.pdf" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#ECFDF5;border:1.5px solid #A7F3D0;color:#047857;border-radius:var(--radius-sm);text-decoration:none;">' +
+                '⬇ ' + (isHi ? 'मॉड्यूल गाइड PDF' : 'Download ' + m.code + ' PDF ⬇') +
+              '</a>' +
+              (videoDownloadUrl
+                ? '<a href="' + videoDownloadUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#EFF6FF;border:1.5px solid #BFDBFE;color:#1D4ED8;border-radius:var(--radius-sm);text-decoration:none;">' +
+                    '⬇ ' + (isHi ? 'वीडियो डाउनलोड' : 'Download Video ⬇') +
+                  '</a>'
+                : '') +
+            '</div>') +
 
 
         '<button id="btn-' + cpdDetailId + '" class="tile-toggle-btn" onclick="toggleTileDetails(\'' + cpdDetailId + '\')">' +
