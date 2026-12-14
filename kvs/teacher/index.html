@@ -2058,8 +2058,8 @@ var CPD_MODULES = [
     code: 'CPD-07',
     series: 'Series 2',
     lessonNum: 'Lesson-7',
-    chapter: 'Lesson 7',
-    chapterHi: 'पाठ 7',
+    chapter: 'Level B | Chapter-7',
+    chapterHi: 'लेवल B | अध्याय-7',
     titleEn: 'AI Foundations for Teachers: Responsible and Creative Use of Generative AI with Adobe Express',
     titleHi: 'शिक्षकों के लिए AI आधार: Adobe Express के साथ जनरेटिव AI का जिम्मेदार एवं रचनात्मक उपयोग',
     duration: '1.0 hr',
@@ -2096,15 +2096,15 @@ var CPD_MODULES = [
     pptDownloadName: 'CPD-07_Presentation.pdf',
     pptViewLabelEn: 'View PPT (PDF) ↗',
     pptViewLabelHi: 'PPT देखें (PDF) ↗',
-    pptDlLabelEn: 'Download PDF ⬇',
-    pptDlLabelHi: 'PDF डाउनलोड ⬇',
+    pptDlLabelEn: 'Download CPD-07 PDF ⬇',
+    pptDlLabelHi: 'CPD-07 PDF डाउनलोड ⬇',
     pptViewerLink: 'assets/cpd/cpd7-viewer.html#slide-20',
     pptViewerLabelEn: 'Watch Video (Slide 20) ↗',
     pptViewerLabelHi: 'वीडियो देखें (स्लाइड 20) ↗',
     pptPptxLink: 'assets/cpd/CPD-07-Presentation.pptx',
     pptPptxDownloadName: 'CPD-07_Lesson_7_Presentation.pptx',
-    pptPptxLabelEn: 'Download PPTX (With Video) ⬇',
-    pptPptxLabelHi: 'PPTX डाउनलोड (वीडियो सहित) ⬇'
+    pptPptxLabelEn: 'Download PPTX ⬇',
+    pptPptxLabelHi: 'PPTX डाउनलोड ⬇'
   },
   {
     code: 'CPD-08',
@@ -2302,7 +2302,7 @@ function renderCpdSectionHtml() {
     var desc = isHi ? m.descHi : m.descEn;
     var chapter = isHi ? m.chapterHi : m.chapter;
     var outcomes = isHi ? m.outcomesHi : m.outcomesEn;
-    var isSeries2 = (m.series === 'Series 2');
+    var isSeries2 = (m.series === 'Series 2' && m.code !== 'CPD-07');
     var cpdDetailId = 'cpd-detail-' + idx;
     var driveMatch = (m.recordingLink || '').match(/https:\/\/drive\.google\.com\/file\/d\/([^\/\?]+)/);
     var videoDownloadUrl = driveMatch ? ('https://drive.google.com/uc?export=download&id=' + driveMatch[1]) : '';
@@ -2314,12 +2314,11 @@ function renderCpdSectionHtml() {
           '<div style="flex-wrap:wrap;display:flex;align-items:center;gap:6px;">' +
             '<span style="font-size:.74rem;font-weight:800;color:var(--ink-2);background:var(--surface-3);padding:3px 10px;border-radius:999px;border:1px solid var(--border);white-space:nowrap;">' + m.code + '</span>' +
             (isSeries2 ? '<span style="font-size:.70rem;font-weight:800;color:#4F46E5;background:#EEF2FF;padding:2px 8px;border-radius:999px;border:1px solid #C7D2FE;white-space:nowrap;">' + (isHi ? 'सीरीज 2' : 'Series 2') + '</span>' : '') +
-            (m.code === 'CPD-07' ? '<span style="font-size:.68rem;font-weight:900;color:#047857;background:#ECFDF5;padding:2px 8px;border-radius:999px;border:1px solid #A7F3D0;white-space:nowrap;">✓ ' + (isHi ? 'कोर्स लाइव' : 'Course Live') + '</span>' : '') +
           '</div>' +
           '<span style="font-size:.74rem;font-weight:800;color:' + (isSeries2 ? '#4F46E5' : 'var(--red)') + ';background:' + (isSeries2 ? '#EEF2FF' : 'var(--red-bg)') + ';padding:3px 10px;border-radius:999px;border:1px solid ' + (isSeries2 ? '#C7D2FE' : 'var(--red-border)') + ';white-space:nowrap;flex-shrink:0;">' + chapter + '</span>' +
         '</div>' +
 
-        (m.timeframeEn ? '<div style="display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:700;color:#047857;background:#ECFDF5;border:1px solid #A7F3D0;padding:2px 8px;border-radius:6px;margin-bottom:8px;">' +
+        ((m.timeframeEn && isSeries2) ? '<div style="display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:700;color:#047857;background:#ECFDF5;border:1px solid #A7F3D0;padding:2px 8px;border-radius:6px;margin-bottom:8px;">' +
           '📅 ' + (isHi ? m.timeframeHi : m.timeframeEn) + ' • ' + (isHi ? m.durationHi : m.duration) +
         '</div>' : '') +
 
@@ -2345,26 +2344,16 @@ function renderCpdSectionHtml() {
           '</a>' +
         '</div>' +
         (m.pptPdfLink
-          ? '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">' +
-              '<a href="' + m.pptPdfLink + '" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#FEF3C7;border:1.5px solid #FCD34D;color:#92400E;border-radius:var(--radius-sm);text-decoration:none;">' +
-                '📊 ' + (isHi ? m.pptViewLabelHi : m.pptViewLabelEn) +
-              '</a>' +
+          ? '<div style="display:grid;grid-template-columns:' + (m.pptPptxLink ? '1fr 1fr' : '1fr') + ';gap:8px;">' +
               '<a href="' + m.pptPdfLink + '" download="' + m.pptDownloadName + '" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#ECFDF5;border:1.5px solid #A7F3D0;color:#047857;border-radius:var(--radius-sm);text-decoration:none;">' +
                 '⬇ ' + (isHi ? m.pptDlLabelHi : m.pptDlLabelEn) +
               '</a>' +
-            '</div>' +
-            (m.pptViewerLink
-              ? '<div style="display:grid;grid-template-columns:' + (m.pptPptxLink ? '1fr 1fr' : '1fr') + ';gap:8px;">' +
-                  '<a href="' + m.pptViewerLink + '" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#F3E8FF;border:1.5px solid #D8B4FE;color:#6B21A8;border-radius:var(--radius-sm);text-decoration:none;">' +
-                    '🎬 ' + (isHi ? m.pptViewerLabelHi : m.pptViewerLabelEn) +
-                  '</a>' +
-                  (m.pptPptxLink
-                    ? '<a href="' + m.pptPptxLink + '" download="' + (m.pptPptxDownloadName || 'CPD-07-Presentation.pptx') + '" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#EFF6FF;border:1.5px solid #BFDBFE;color:#1D4ED8;border-radius:var(--radius-sm);text-decoration:none;">' +
-                        '📥 ' + (isHi ? m.pptPptxLabelHi : m.pptPptxLabelEn) +
-                      '</a>'
-                    : '') +
-                '</div>'
-              : '')
+              (m.pptPptxLink
+                ? '<a href="' + m.pptPptxLink + '" download="' + (m.pptPptxDownloadName || 'CPD-07-Presentation.pptx') + '" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#EFF6FF;border:1.5px solid #BFDBFE;color:#1D4ED8;border-radius:var(--radius-sm);text-decoration:none;">' +
+                    '⬇ ' + (isHi ? m.pptPptxLabelHi : m.pptPptxLabelEn) +
+                  '</a>'
+                : '') +
+            '</div>'
           : '<div style="display:grid;grid-template-columns:' + (videoDownloadUrl ? '1fr 1fr' : '1fr') + ';gap:8px;">' +
               '<a href="' + pdfGuideHref + '" download="' + m.code + '_Module_Guide.pdf" class="btn btn-ghost" style="min-height:36px;height:auto;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;padding:6px 8px;line-height:1.2;white-space:normal;word-break:break-word;text-align:center;background:#ECFDF5;border:1.5px solid #A7F3D0;color:#047857;border-radius:var(--radius-sm);text-decoration:none;">' +
                 '⬇ ' + (isHi ? 'मॉड्यूल गाइड PDF' : 'Download ' + m.code + ' PDF ⬇') +
