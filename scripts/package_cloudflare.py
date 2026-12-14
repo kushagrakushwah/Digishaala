@@ -14,7 +14,9 @@ Also verifies Cloudflare Pages' 25 MiB per-file limit and runs `testzip()`.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
+import re
 import sys
 import zipfile
 
@@ -36,6 +38,35 @@ EXCLUDE_FILES = {
     "CONTRIBUTING.md",
     "SECURITY.md",
 }
+
+
+def sha256_file(path: str) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+_REWRITE_DUP_RE = re.compile(
+    r"^(?:kvs|cbse|biharboard)/(?:teacher|student)/(assets|downloads)/(.+)$"
+)
+
+
+def is_redundant_mirror(rel_path: str, abs_path: str, root_hashes: dict[str, str]) -> bool:
+    """Skip board-local assets/downloads copies identical to root /assets or /downloads
+    because Cloudflare _redirects serves them with HTTP 200 from one shared cache entry."""
+    m = _REWRITE_DUP_RE.match(rel_path)
+    if not m:
+        return False
+    # Only teacher/downloads is rewritten in _redirects; assets covers both teacher & student.
+    bucket, splat = m.group(1), m.group(2)
+    if bucket == "downloads" and "/student/" in rel_path:
+        return False
+    canonical = f"{bucket}/{splat}"
+    if canonical not in root_hashes:
+        return False
+    return sha256_file(abs_path) == root_hashes[canonical]
 
 
 def should_include(rel_path: str) -> bool:
@@ -62,9 +93,23 @@ def main() -> int:
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
 
     count = 0
+    deduped = 0
+    deduped_bytes = 0
     total_raw = 0
     largest = ("", 0)
     oversized = []
+
+    # Pre-hash canonical root /assets and /downloads files for safe deduplication
+    root_hashes: dict[str, str] = {}
+    for bucket in ("assets", "downloads"):
+        bdir = os.path.join(REPO_ROOT, bucket)
+        if not os.path.isdir(bdir):
+            continue
+        for cur_root, _, filenames in os.walk(bdir):
+            for fn in filenames:
+                fp = os.path.join(cur_root, fn)
+                rp = os.path.relpath(fp, REPO_ROOT).replace("\\", "/")
+                root_hashes[rp] = sha256_file(fp)
 
     with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
         for cur_root, dirnames, filenames in os.walk(REPO_ROOT):
@@ -75,6 +120,10 @@ def main() -> int:
                 if not should_include(rel_p):
                     continue
                 size = os.path.getsize(abs_p)
+                if is_redundant_mirror(rel_p, abs_p, root_hashes):
+                    deduped += 1
+                    deduped_bytes += size
+                    continue
                 if size > MAX_CF_FILE_BYTES:
                     oversized.append((rel_p, size))
                 if size > largest[1]:
@@ -100,7 +149,7 @@ def main() -> int:
     raw_mb = total_raw / (1024 * 1024)
     max_mb = largest[1] / (1024 * 1024)
     print(f"Packaged cleanly: {out_path}")
-    print(f"  Runtime files : {count}")
+    print(f"  Runtime files : {count} (deduplicated {deduped} redundant copies, saved {deduped_bytes/(1024*1024):.2f} MB)")
     print(f"  Uncompressed  : {raw_mb:.2f} MB")
     print(f"  Zip size      : {zip_mb:.2f} MB")
     print(f"  Largest file  : {largest[0]} ({max_mb:.2f} MB / 25.00 MiB CF limit)")
