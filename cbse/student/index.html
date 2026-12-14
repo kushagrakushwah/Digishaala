@@ -777,7 +777,7 @@ footer p+p{margin-top:5px}
         <span class="flow-arr">→</span>
         <div class="flow-step" data-flow-section="3" onclick="selectAimGrade(null); openSection('3');" role="button" tabindex="0" title="Go to Section 2: DCAIS Curriculum &amp; Weekly Modules"><span class="flow-n">2</span> <span id="flow2">DCAIS Activities</span></div>
         <span class="flow-arr">→</span>
-        <div class="flow-step" data-flow-section="4" onclick="openSection('4');" role="button" tabindex="0" title="Go to Section 3: DCAIS Mid-Term Examination"><span class="flow-n">3</span> <span id="flow3">Mid-Term Exam</span></div>
+        <div class="flow-step" data-flow-section="4" onclick="openSection('4');" role="button" tabindex="0" title="Go to Section 3: Mid-Term Exam"><span class="flow-n">3</span> <span id="flow3">Mid-Term Exam</span></div>
         <span class="flow-arr">→</span>
         <div class="flow-step" data-flow-section="bootcamp" onclick="openSection('bootcamp');" role="button" tabindex="0" title="Go to Section 4: CBSE Digital Innovation Bootcamp"><span class="flow-n">4</span> <span id="flowBootcamp">Autumn Bootcamp</span></div>
       </div>
@@ -910,21 +910,21 @@ footer p+p{margin-top:5px}
         </div>
       </div>
 
-      <!-- Card 3: DCAIS Mid-Term Examination -->
+      <!-- Card 3: Mid-Term Exam -->
       <div class="tile-card" data-section="4" onclick="openSection('4');">
         <div class="tile-img-wrap">
-          <img class="tile-img" src="assets/guidebook/dcais_exam_assessment.png" alt="Mid-Term Examination" crossorigin="anonymous">
+          <img class="tile-img" src="assets/guidebook/dcais_exam_assessment.png" alt="Mid-Term Exam" crossorigin="anonymous">
           <div class="tile-img-ov">📝</div>
         </div>
         <div class="tile-body">
           <div>
             <div class="tile-tag" id="s4-tag">Section 3 &bull; Mid-Term Exam</div>
-            <h2 class="tile-title" id="s4-title">DCAIS Examination Guidelines</h2>
-            <p class="tile-desc" id="s4-desc">Official regional examination forms and instructions for 16 CBSE Regional Offices. Open your regional link to review.</p>
+            <h2 class="tile-title" id="s4-title">Mid-Term Exam</h2>
+            <p class="tile-desc" id="s4-desc">Mid-Term Exam instructions and assessment portal for CBSE students. Exam form link will be updated soon.</p>
           </div>
           <div class="tile-footer">
-            <span class="tile-hint" id="s4-hint">16 CBSE Regions &bull; Exam Portal</span>
-            <span class="tile-btn" id="s4-btn">Open Guidelines →</span>
+            <span class="tile-hint" id="s4-hint">Mid-Term Exam &bull; Link Soon</span>
+            <span class="tile-btn" id="s4-btn">Open Exam →</span>
           </div>
         </div>
       </div>
@@ -1668,10 +1668,10 @@ var LANG = {
     s3hint: '16 Weekly Modules + E-Module • Grades 6-8',
     s3btn: 'Open →',
     s4tag: 'Section 3 • Mid-Term Exam',
-    s4title: 'DCAIS Examination Guidelines',
-    s4desc: 'Official regional examination forms for 16 CBSE Regional Offices. Open test link mid term and submit your exam.',
-    s4hint: '16 CBSE Regional Offices • Sem-1 Exam',
-    s4btn: 'Open Guidelines →',
+    s4title: 'Mid-Term Exam',
+    s4desc: 'Mid-Term Exam instructions and assessment portal for CBSE students. Exam form link will be updated soon.',
+    s4hint: 'Mid-Term Exam • Link Soon',
+    s4btn: 'Open Exam →',
     s5tag: 'Section 5',
     s5title: 'How-To Videos',
     s5desc: 'Short videos that show you exactly how to use Adobe Express tools. Easy to follow!',
@@ -1722,10 +1722,10 @@ var LANG = {
     s3hint: '16 साप्ताहिक मॉड्यूल + ई-मॉड्यूल • कक्षा 6-8',
     s3btn: 'खोलो →',
     s4tag: 'सेक्शन 3 • मिड-टर्म परीक्षा',
-    s4title: 'DCAIS मिड-टर्म परीक्षा',
-    s4desc: '16 CBSE संभागों के लिए आधिकारिक क्षेत्रीय परीक्षा फॉर्म। मिड-टर्म टेस्ट लिंक खोलें और परीक्षा सबमिट करें।',
-    s4hint: '16 CBSE संभाग • Sem-1 परीक्षा',
-    s4btn: 'खोलो →',
+    s4title: 'मिड-टर्म परीक्षा',
+    s4desc: 'CBSE छात्रों के लिए मिड-टर्म परीक्षा निर्देश और पोर्टल। परीक्षा फॉर्म लिंक जल्द अपडेट किया जाएगा।',
+    s4hint: 'मिड-टर्म परीक्षा • लिंक जल्द',
+    s4btn: 'परीक्षा खोलें →',
     s5tag: 'सेक्शन 5',
     s5title: 'कैसे करें वीडियो',
     s5desc: 'छोटे वीडियो जो दिखाते हैं Adobe Express के टूल्स कैसे इस्तेमाल करें।',
@@ -2230,7 +2230,6 @@ function submitStudentProject(e) {
   if (e && e.preventDefault) e.preventDefault();
   var name = document.getElementById('csm-student-name').value.trim();
   var school = document.getElementById('csm-school-name').value.trim();
-  var region = document.getElementById('csm-region').value;
   var link = document.getElementById('csm-link').value.trim();
   var act = document.getElementById('csm-act-name').value.trim();
   var grade = document.getElementById('csm-grade').value.trim();
@@ -2246,7 +2245,6 @@ function submitStudentProject(e) {
     subs.push({
       name: name,
       school: school,
-      region: region,
       link: link,
       activity: act,
       grade: grade,
@@ -2281,31 +2279,9 @@ function createSubmissionModal() {
           '<label style="display:block;font-size:0.78rem;font-weight:800;color:var(--ink-2);margin-bottom:5px;text-transform:uppercase;">' + (isHi ? 'गतिविधि का नाम' : 'Activity Name') + '</label>' +
           '<input type="text" id="csm-act-name" readonly style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:0.86rem;background:#F8F9FA;font-weight:700;color:var(--navy);">' +
         '</div>' +
-        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">' +
-          '<div>' +
-            '<label style="display:block;font-size:0.78rem;font-weight:800;color:var(--ink-2);margin-bottom:5px;text-transform:uppercase;">' + (isHi ? 'कक्षा / ग्रेड' : 'Grade / Class') + '</label>' +
-            '<input type="text" id="csm-grade" readonly style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:0.86rem;background:#F8F9FA;font-weight:700;">' +
-          '</div>' +
-          '<div>' +
-            '<label style="display:block;font-size:0.78rem;font-weight:800;color:var(--ink-2);margin-bottom:5px;text-transform:uppercase;">' + (isHi ? 'CBSE क्षेत्र (Region)' : 'CBSE Region') + '</label>' +
-            '<select id="csm-region" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:0.86rem;background:#FFF;font-weight:600;">' +
-              '<option value="Delhi">Delhi East / West</option>' +
-              '<option value="Chennai">Chennai</option>' +
-              '<option value="Bengaluru">Bengaluru</option>' +
-              '<option value="Chandigarh">Chandigarh</option>' +
-              '<option value="Ajmer">Ajmer</option>' +
-              '<option value="Prayagraj">Prayagraj (Allahabad)</option>' +
-              '<option value="Patna">Patna</option>' +
-              '<option value="Bhubaneswar">Bhubaneswar</option>' +
-              '<option value="Thiruvananthapuram">Thiruvananthapuram</option>' +
-              '<option value="Dehradun">Dehradun</option>' +
-              '<option value="Pune">Pune</option>' +
-              '<option value="Bhopal">Bhopal</option>' +
-              '<option value="Noida">Noida</option>' +
-              '<option value="Panchkula">Panchkula</option>' +
-              '<option value="Guwahati">Guwahati</option>' +
-            '</select>' +
-          '</div>' +
+        '<div>' +
+          '<label style="display:block;font-size:0.78rem;font-weight:800;color:var(--ink-2);margin-bottom:5px;text-transform:uppercase;">' + (isHi ? 'कक्षा / ग्रेड' : 'Grade / Class') + '</label>' +
+          '<input type="text" id="csm-grade" readonly style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:0.86rem;background:#F8F9FA;font-weight:700;">' +
         '</div>' +
         '<div>' +
           '<label style="display:block;font-size:0.78rem;font-weight:800;color:var(--ink-2);margin-bottom:5px;text-transform:uppercase;">' + (isHi ? 'विद्यार्थी का पूरा नाम *' : 'Student Full Name *') + '</label>' +
@@ -3144,26 +3120,8 @@ function renderDcaisSection() {
 }
 window.renderDcaisSection = renderDcaisSection;
 
-/* ===== DCAIS STUDENT MID-TERM EXAM DATA & CONTROLLER ===== */
-var studentExamRegionQuery = '';
-
-var CBSE_REGIONS = [
-  { id: 'lucknow', nameEn: 'Lucknow Region', nameHi: 'लखनऊ संभाग', stateEn: 'Uttar Pradesh', stateHi: 'उत्तर प्रदेश', link: 'https://forms.gle/YUsd4e3qnG5ggWAy9', icon: '🏛️' },
-  { id: 'dehradun', nameEn: 'Dehradun Region', nameHi: 'देहरादून संभाग', stateEn: 'Uttarakhand', stateHi: 'उत्तराखंड', link: 'https://forms.gle/67YhLy9erkwYd5Ds9', icon: '🌲' },
-  { id: 'gurugram', nameEn: 'Gurugram Region', nameHi: 'गुरुग्राम संभाग', stateEn: 'Haryana', stateHi: 'हरियाणा', link: 'https://forms.gle/JKXq25oTzXgVSyrA6', icon: '🏙️' },
-  { id: 'hyderabad', nameEn: 'Hyderabad Region', nameHi: 'हैदराबाद संभाग', stateEn: 'Telangana', stateHi: 'तेलंगाना', link: 'https://forms.gle/1YiY3SXTLYzEkCim9', icon: '🏰' },
-  { id: 'bangalore', nameEn: 'Bangalore Region', nameHi: 'बैंगलोर संभाग', stateEn: 'Karnataka', stateHi: 'कर्नाटक', link: 'https://forms.gle/wvhQQNHTZCbcpQPN8', icon: '💻' },
-  { id: 'chennai', nameEn: 'Chennai Region', nameHi: 'चेन्नई संभाग', stateEn: 'Tamil Nadu', stateHi: 'तमिलनाडु', link: 'https://forms.gle/YbMkP3cvYbEqd1Vz8', icon: '🌊' },
-  { id: 'ranchi', nameEn: 'Ranchi Region', nameHi: 'रांची संभाग', stateEn: 'Jharkhand', stateHi: 'झारखंड', link: 'https://forms.gle/HqLzSqLeEnNBEXS29', icon: '🌿' },
-  { id: 'bhopal', nameEn: 'Bhopal Region', nameHi: 'भोपाल संभाग', stateEn: 'Madhya Pradesh', stateHi: 'मध्य प्रदेश', link: 'https://forms.gle/nfzQq9WvX14VKY2k9', icon: '🏞️' },
-  { id: 'agra', nameEn: 'Agra Region', nameHi: 'आगरा संभाग', stateEn: 'Uttar Pradesh', stateHi: 'उत्तर प्रदेश', link: 'https://forms.gle/s2rF2Ntgt4pQtAYFA', icon: '🕌' },
-  { id: 'jaipur', nameEn: 'Jaipur Region', nameHi: 'जयपुर संभाग', stateEn: 'Rajasthan', stateHi: 'राजस्थान', link: 'https://forms.gle/Pcp5CRgeugWozw5k8', icon: '👑' },
-  { id: 'chandigarh', nameEn: 'Chandigarh Region', nameHi: 'चंडीगढ़ संभाग', stateEn: 'Punjab & Haryana', stateHi: 'पंजाब और हरियाणा', link: 'https://forms.gle/oT2ovd4rVTjQM8ws6', icon: '🌹' },
-  { id: 'ahmedabad', nameEn: 'Ahmedabad Region', nameHi: 'अहमदाबाद संभाग', stateEn: 'Gujarat', stateHi: 'गुजरात', link: 'https://forms.gle/gUD55hCdAw9QZjDR9', icon: '🏛️' },
-  { id: 'mumbai', nameEn: 'Mumbai Region', nameHi: 'मुंबई संभाग', stateEn: 'Maharashtra', stateHi: 'महाराष्ट्र', link: 'https://forms.gle/7yehW2to55n9xTs56', icon: '🌊' },
-  { id: 'raipur', nameEn: 'Raipur Region', nameHi: 'रायपुर संभाग', stateEn: 'Chhattisgarh', stateHi: 'छत्तीसगढ़', link: 'https://forms.gle/wmCVtMQLVnXLM76WA', icon: '🌾' },
-  { id: 'kolkata', nameEn: 'Kolkata Region', nameHi: 'कोलकाता संभाग', stateEn: 'West Bengal', stateHi: 'पश्चिम बंगाल', link: 'https://forms.gle/Ujz7DVWUVEdnBceA6', icon: '🌉' }
-];
+/* ===== MID-TERM EXAM DATA & CONTROLLER ===== */
+var CBSE_MID_TERM_EXAM_LINK = ''; // Updated when official CBSE Mid-Term Exam link is provided
 
 function showToast(msg) {
   var old = document.querySelector('.exam-toast');
@@ -3177,15 +3135,16 @@ function showToast(msg) {
   }, 3200);
 }
 
-function copyExamLink(url, regionName) {
+function copyExamLink(url, label) {
   var isHi = (currentLang === 'hi');
+  var name = label || (isHi ? 'मिड-टर्म परीक्षा' : 'Mid-Term Exam');
   if (!url || url === '#' || url.trim() === '') {
-    showToast(isHi ? (regionName + ' का टेस्ट लिंक जल्द उपलब्ध कराया जाएगा!') : ('Test link for ' + regionName + ' will be available soon!'));
+    showToast(isHi ? (name + ' का लिंक जल्द उपलब्ध कराया जाएगा!') : (name + ' link will be available soon!'));
     return;
   }
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(url).then(function() {
-      showToast(isHi ? (regionName + ' का मिड-टर्म टेस्ट लिंक कॉपी हो गया!') : ('Copied mid-term test link for ' + regionName + '!'));
+      showToast(isHi ? (name + ' का लिंक कॉपी हो गया!') : ('Copied link for ' + name + '!'));
     }).catch(function() {
       showToast(isHi ? 'लिंक: ' + url : 'Link: ' + url);
     });
@@ -3194,76 +3153,27 @@ function copyExamLink(url, regionName) {
   }
 }
 
-function filterStudentExamRegions(q) {
-  studentExamRegionQuery = q;
-  var isHi = (currentLang === 'hi');
-  var query = studentExamRegionQuery.toLowerCase().trim();
-  var grid = document.getElementById('studentExamRegionGrid');
-  if (!grid) return;
-
-  var filtered = CBSE_REGIONS.filter(function(r) {
-    if (!query) return true;
-    return r.nameEn.toLowerCase().indexOf(query) !== -1 ||
-           r.nameHi.toLowerCase().indexOf(query) !== -1 ||
-           r.stateEn.toLowerCase().indexOf(query) !== -1 ||
-           r.stateHi.toLowerCase().indexOf(query) !== -1;
-  });
-
-  if (filtered.length === 0) {
-    grid.innerHTML = '<div style="grid-column:1/-1;background:var(--surface-2);border-radius:var(--radius);padding:32px;text-align:center;color:var(--ink-3);">' +
-      '<h4>' + (isHi ? 'कोई संभाग नहीं मिला' : 'No matching regions found') + '</h4>' +
-    '</div>';
-    return;
-  }
-
-  grid.innerHTML = filtered.map(function(r) {
-    var name = isHi ? r.nameHi : r.nameEn;
-    var state = isHi ? r.stateHi : r.stateEn;
-    var copyBtnLabel = isHi ? 'मिड-टर्म टेस्ट लिंक कॉपी करें 📋' : 'Copy test link mid term 📋';
-    var openBtnLabel = isHi ? 'मिड-टर्म टेस्ट लिंक खोलें ↗' : 'Open test link mid term ↗';
-    var hasLink = (r.link && r.link !== '#' && r.link.trim() !== '');
-    var openBtnHtml = hasLink ?
-      '<a href="' + r.link + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="justify-content:center;font-size:.8rem;padding:9px 16px;">' + openBtnLabel + '</a>' :
-      '<button type="button" onclick="showToast(&quot;' + (isHi ? name + ' का टेस्ट लिंक जल्द उपलब्ध कराया जाएगा!' : 'Test link for ' + name + ' will be available soon!') + '&quot;)" class="btn btn-primary" style="justify-content:center;font-size:.8rem;padding:9px 16px;opacity:0.88;">' + openBtnLabel + '</button>';
-    var linkBadge = hasLink ? '' :
-      '<span style="background:#FEF3C7;color:#92400E;font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle;">' + (isHi ? 'लिंक जल्द' : 'Link Soon') + '</span>';
-
-    return '<div class="exam-region-card">' +
-      '<div>' +
-        '<div class="exam-region-head">' +
-          '<div class="exam-region-icon">' + r.icon + '</div>' +
-          '<div>' +
-            '<h3 class="exam-region-title">' + name + linkBadge + '</h3>' +
-            '<div class="exam-region-sub">📍 ' + state + '</div>' +
-          '</div>' +
-        '</div>' +
-        '<p style="font-size:.8rem;color:var(--ink-2);line-height:1.45;margin-bottom:12px;">' +
-          (isHi ? 'सेमेस्टर-1 DCAIS परीक्षा के लिए आधिकारिक CBSE क्षेत्रीय लिंक।' : 'Official CBSE Regional examination form for DCAIS Semester-1 assessment.') +
-        '</p>' +
-      '</div>' +
-      '<div class="exam-region-actions">' +
-        openBtnHtml +
-        '<button type="button" onclick="copyExamLink(&quot;' + (r.link || '') + '&quot;, &quot;' + name + '&quot;)" class="btn btn-ghost" style="justify-content:center;font-size:.78rem;padding:8px 14px;background:#FFF;border:1.5px solid var(--border);color:var(--ink);">' + copyBtnLabel + '</button>' +
-      '</div>' +
-    '</div>';
-  }).join('');
-}
+function filterStudentExamRegions() {}
 
 function renderStudentExamSection() {
   var isHi = (currentLang === 'hi');
+  var hasLink = Boolean(CBSE_MID_TERM_EXAM_LINK && CBSE_MID_TERM_EXAM_LINK !== '#' && CBSE_MID_TERM_EXAM_LINK.trim() !== '');
+  var examTitle = isHi ? 'मिड-टर्म परीक्षा' : 'Mid-Term Exam';
+  var copyBtnLabel = isHi ? 'लिंक कॉपी करें 📋' : 'Copy Link 📋';
+  var openBtnLabel = isHi ? 'मिड-टर्म परीक्षा लिंक खोलें ↗' : 'Open Mid-Term Exam Link ↗';
 
   var metaBanner =
     '<div class="exam-meta-banner">' +
       '<div>' +
-        '<div class="exam-meta-title">📝 ' + (isHi ? 'CBSE DCAIS मिड-टर्म परीक्षा (सेमेस्टर-1)' : 'CBSE DCAIS Mid-Term Examination (Semester-1)') + '</div>' +
+        '<div class="exam-meta-title">📝 ' + examTitle + '</div>' +
         '<p style="font-size:.84rem;color:var(--ink-2);margin-top:4px;">' +
-          (isHi ? 'अपने संभाग का चयन करें, "मिड-टर्म टेस्ट लिंक खोलें" पर क्लिक करके अपनी परीक्षा दें या लिंक कॉपी करें।' : 'Find your CBSE region, click "Open test link mid term ↗" to take your exam, or copy the test link.') +
+          (isHi ? 'CBSE छात्रों के लिए एकीकृत मिड-टर्म परीक्षा पोर्टल।' : 'Unified Mid-Term Exam portal for CBSE students.') +
         '</p>' +
       '</div>' +
       '<div class="exam-meta-badges">' +
-        '<span class="exam-pill">16 CBSE Regional Offices</span>' +
-        '<span class="exam-pill">Semester-1 Exam</span>' +
-        '<span class="exam-pill">Google Forms</span>' +
+        '<span class="exam-pill">' + (isHi ? 'मिड-टर्म परीक्षा' : 'Mid-Term Exam') + '</span>' +
+        '<span class="exam-pill">CBSE</span>' +
+        '<span class="exam-pill">' + (hasLink ? 'Google Form' : (isHi ? 'लिंक जल्द' : 'Link Coming Soon')) + '</span>' +
       '</div>' +
     '</div>';
 
@@ -3271,56 +3181,42 @@ function renderStudentExamSection() {
     '<div class="exam-guidelines-box">' +
       '<div class="exam-guidelines-title">📋 ' + (isHi ? 'छात्र परीक्षा निर्देश एवं दिशानिर्देश' : 'Student Examination Guidelines & Instructions') + '</div>' +
       '<ul class="exam-guidelines-list">' +
-        '<li><span>1️⃣</span> <span>' + (isHi ? 'नीचे दी गई सूची से अपने संभाग (Region) का आधिकारिक टेस्ट लिंक चुनें।' : 'Select your official regional test link from the list below.') + '</span></li>' +
+        '<li><span>1️⃣</span> <span>' + (isHi ? 'नीचे दिए गए मिड-टर्म परीक्षा फॉर्म लिंक को खोलें (लिंक जारी होते ही सक्रिय हो जाएगा)।' : 'Open the Mid-Term Exam form link below once it is published.') + '</span></li>' +
         '<li><span>2️⃣</span> <span>' + (isHi ? 'फॉर्म खुलने पर अपना पूरा नाम, कक्षा/वर्ग, रोल नंबर और सीबीएसई संबद्ध विद्यालय का नाम सही भरें।' : 'Enter your Full Name, Class/Section, Roll Number, and CBSE School Name accurately.') + '</span></li>' +
         '<li><span>3️⃣</span> <span>' + (isHi ? 'सभी वस्तुनिष्ठ (MCQ) प्रश्नों को ध्यानपूर्वक हल करें और अपने रचनात्मक प्रोजेक्ट लिंक जोड़ें।' : 'Carefully attempt all MCQ questions and attach your creative project links.') + '</span></li>' +
         '<li><span>4️⃣</span> <span>' + (isHi ? 'निर्धारित समय सीमा समाप्त होने से पहले "Submit" बटन दबाकर अपनी परीक्षा पूर्ण करें।' : 'Submit the form before the examination timer expires to register your marks.') + '</span></li>' +
       '</ul>' +
     '</div>';
 
-  var searchBar =
-    '<div class="exam-search-bar">' +
-      '<div class="exam-search-box">' +
-        '<input type="text" placeholder="' + (isHi ? 'संभाग या राज्य खोजें (जैसे Lucknow, Mumbai, Ahmedabad)...' : 'Search region or state (e.g. Lucknow, Mumbai, Ahmedabad)...') + '" value="' + studentExamRegionQuery + '" oninput="filterStudentExamRegions(this.value)">' +
-      '</div>' +
-      '<div style="font-size:.78rem;font-weight:700;color:var(--ink-3);">' +
-        (isHi ? 'कुल संभाग: ' + CBSE_REGIONS.length : 'Total Regions: ' + CBSE_REGIONS.length + ' Active') +
-      '</div>' +
-    '</div>';
+  var openBtnHtml = hasLink ?
+    '<a href="' + CBSE_MID_TERM_EXAM_LINK + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="justify-content:center;font-size:.86rem;padding:11px 20px;">' + openBtnLabel + '</a>' :
+    '<button type="button" onclick="showToast(&quot;' + (isHi ? 'मिड-टर्म परीक्षा लिंक जल्द उपलब्ध कराया जाएगा!' : 'Mid-Term Exam link will be added soon!') + '&quot;)" class="btn btn-primary" style="justify-content:center;font-size:.86rem;padding:11px 20px;opacity:0.88;">' + openBtnLabel + '</button>';
 
-  var cardsHtml = CBSE_REGIONS.map(function(r) {
-    var name = isHi ? r.nameHi : r.nameEn;
-    var state = isHi ? r.stateHi : r.stateEn;
-    var copyBtnLabel = isHi ? 'मिड-टर्म टेस्ट लिंक कॉपी करें 📋' : 'Copy test link mid term 📋';
-    var openBtnLabel = isHi ? 'मिड-टर्म टेस्ट लिंक खोलें ↗' : 'Open test link mid term ↗';
-    var hasLink = (r.link && r.link !== '#' && r.link.trim() !== '');
-    var openBtnHtml = hasLink ?
-      '<a href="' + r.link + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="justify-content:center;font-size:.8rem;padding:9px 16px;">' + openBtnLabel + '</a>' :
-      '<button type="button" onclick="showToast(&quot;' + (isHi ? name + ' का टेस्ट लिंक जल्द उपलब्ध कराया जाएगा!' : 'Test link for ' + name + ' will be available soon!') + '&quot;)" class="btn btn-primary" style="justify-content:center;font-size:.8rem;padding:9px 16px;opacity:0.88;">' + openBtnLabel + '</button>';
-    var linkBadge = hasLink ? '' :
-      '<span style="background:#FEF3C7;color:#92400E;font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle;">' + (isHi ? 'लिंक जल्द' : 'Link Soon') + '</span>';
-
-    return '<div class="exam-region-card">' +
-      '<div>' +
-        '<div class="exam-region-head">' +
-          '<div class="exam-region-icon">' + r.icon + '</div>' +
-          '<div>' +
-            '<h3 class="exam-region-title">' + name + linkBadge + '</h3>' +
-            '<div class="exam-region-sub">📍 ' + state + '</div>' +
+  var cardHtml =
+    '<div style="max-width:540px;margin:18px auto 0;">' +
+      '<div class="exam-region-card">' +
+        '<div>' +
+          '<div class="exam-region-head">' +
+            '<div class="exam-region-icon">📝</div>' +
+            '<div>' +
+              '<h3 class="exam-region-title">' + examTitle + (hasLink ? '' : ' <span style="background:#FEF3C7;color:#92400E;font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:999px;vertical-align:middle;">' + (isHi ? 'लिंक जल्द' : 'Link Soon') + '</span>') + '</h3>' +
+              '<div class="exam-region-sub">CBSE &bull; Assessment Form</div>' +
+            '</div>' +
           '</div>' +
+          '<p style="font-size:.84rem;color:var(--ink-2);line-height:1.5;margin-bottom:12px;">' +
+            (hasLink
+              ? (isHi ? 'अपनी मिड-टर्म परीक्षा देने के लिए नीचे दिए गए लिंक पर क्लिक करें।' : 'Click the button below to open and submit your Mid-Term Exam.')
+              : (isHi ? 'आधिकारिक CBSE मिड-टर्म परीक्षा फॉर्म का लिंक जल्द ही यहाँ उपलब्ध कराया जाएगा।' : 'The official CBSE Mid-Term Exam form link will be added here shortly.')) +
+          '</p>' +
         '</div>' +
-        '<p style="font-size:.8rem;color:var(--ink-2);line-height:1.45;margin-bottom:12px;">' +
-          (isHi ? 'सेमेस्टर-1 DCAIS परीक्षा के लिए आधिकारिक CBSE क्षेत्रीय लिंक।' : 'Official CBSE Regional examination form for DCAIS Semester-1 assessment.') +
-        '</p>' +
-      '</div>' +
-      '<div class="exam-region-actions">' +
-        openBtnHtml +
-        '<button type="button" onclick="copyExamLink(&quot;' + (r.link || '') + '&quot;, &quot;' + name + '&quot;)" class="btn btn-ghost" style="justify-content:center;font-size:.78rem;padding:8px 14px;background:#FFF;border:1.5px solid var(--border);color:var(--ink);">' + copyBtnLabel + '</button>' +
+        '<div class="exam-region-actions">' +
+          openBtnHtml +
+          '<button type="button" onclick="copyExamLink(&quot;' + CBSE_MID_TERM_EXAM_LINK + '&quot;, &quot;' + examTitle + '&quot;)" class="btn btn-ghost" style="justify-content:center;font-size:.8rem;padding:9px 14px;background:#FFF;border:1.5px solid var(--border);color:var(--ink);">' + copyBtnLabel + '</button>' +
+        '</div>' +
       '</div>' +
     '</div>';
-  }).join('');
 
-  return metaBanner + guidelinesBox + searchBar + '<div class="exam-region-grid" id="studentExamRegionGrid">' + cardsHtml + '</div>';
+  return metaBanner + guidelinesBox + cardHtml;
 }
 
 
@@ -3545,10 +3441,10 @@ var STUDENT_SECTIONS_DATA = {
     num: '📝',
     tagEn: 'Section 3 • Mid-Term Exam',
     tagHi: 'सेक्शन 3 • मिड-टर्म परीक्षा',
-    titleEn: 'DCAIS Mid-Term Examination (Sem-1)',
-    titleHi: 'DCAIS मिड-टर्म परीक्षा (सेमेस्टर-1)',
-    descEn: 'Official CBSE Regional Mid-Term Examination Google Forms for Semester-1. Find your region, open the test link, and complete your assessment.',
-    descHi: 'सेमेस्टर-1 के लिए आधिकारिक CBSE क्षेत्रीय मिड-टर्म परीक्षा गूगल फॉर्म। अपना संभाग खोजें, टेस्ट लिंक खोलें और परीक्षा पूरी करें।',
+    titleEn: 'Mid-Term Exam',
+    titleHi: 'मिड-टर्म परीक्षा',
+    descEn: 'CBSE Mid-Term Exam assessment portal. The official exam form link will be updated here soon.',
+    descHi: 'CBSE मिड-टर्म परीक्षा पोर्टल। आधिकारिक परीक्षा फॉर्म लिंक जल्द यहाँ अपडेट किया जाएगा।',
     render: function(lang) { return renderStudentExamSection(); }
   },
   'bootcamp': {
