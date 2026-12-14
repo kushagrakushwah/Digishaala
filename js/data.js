@@ -584,7 +584,7 @@ window.ADOBE_DATA = {
         "skills": ["Poster Design", "Creative Expression", "Visual Storytelling"],
         "duration": "45 mins",
         "tutorialLink": "https://youtu.be/eRA7DjSb5gs?si=TJkotAxLC9WsvJON",
-        "activityLink": "https://adobe.ly/Mychildhoodmemory",
+        "activityLink": "https://express.adobe.com/publishedV2/urn:aaid:sc:AP:da64be8d-8cb0-5a46-bcee-37c595d05d33?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other",
         "activityLinkNewSchools": "https://new.express.adobe.com/design/template/urn:aaid:sc:VA6C2:e1cb7d5d-5c61-5064-bfb1-a1d1e94b693e",
         "submissionLink": "https://forms.gle/gHbX1TfefpdyNE4B6"},
       {
