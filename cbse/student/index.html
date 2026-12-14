@@ -920,10 +920,10 @@ footer p+p{margin-top:5px}
           <div>
             <div class="tile-tag" id="s4-tag">Section 3 &bull; Mid-Term Exam</div>
             <h2 class="tile-title" id="s4-title">Mid-Term Exam</h2>
-            <p class="tile-desc" id="s4-desc">Mid-Term Exam instructions and assessment portal for CBSE students. Exam form link will be updated soon.</p>
+            <p class="tile-desc" id="s4-desc">Mid-Term Exam portal and instructions for CBSE students. Open the exam form link and submit your assessment.</p>
           </div>
           <div class="tile-footer">
-            <span class="tile-hint" id="s4-hint">Mid-Term Exam &bull; Link Soon</span>
+            <span class="tile-hint" id="s4-hint">Mid-Term Exam &bull; Google Form</span>
             <span class="tile-btn" id="s4-btn">Open Exam →</span>
           </div>
         </div>
@@ -1669,8 +1669,8 @@ var LANG = {
     s3btn: 'Open →',
     s4tag: 'Section 3 • Mid-Term Exam',
     s4title: 'Mid-Term Exam',
-    s4desc: 'Mid-Term Exam instructions and assessment portal for CBSE students. Exam form link will be updated soon.',
-    s4hint: 'Mid-Term Exam • Link Soon',
+    s4desc: 'Mid-Term Exam portal and instructions for CBSE students. Open the exam form link and submit your assessment.',
+    s4hint: 'Mid-Term Exam • Google Form',
     s4btn: 'Open Exam →',
     s5tag: 'Section 5',
     s5title: 'How-To Videos',
@@ -1723,8 +1723,8 @@ var LANG = {
     s3btn: 'खोलो →',
     s4tag: 'सेक्शन 3 • मिड-टर्म परीक्षा',
     s4title: 'मिड-टर्म परीक्षा',
-    s4desc: 'CBSE छात्रों के लिए मिड-टर्म परीक्षा निर्देश और पोर्टल। परीक्षा फॉर्म लिंक जल्द अपडेट किया जाएगा।',
-    s4hint: 'मिड-टर्म परीक्षा • लिंक जल्द',
+    s4desc: 'CBSE छात्रों के लिए मिड-टर्म परीक्षा पोर्टल और निर्देश। परीक्षा फॉर्म लिंक खोलें और अपनी परीक्षा जमा करें।',
+    s4hint: 'मिड-टर्म परीक्षा • गूगल फॉर्म',
     s4btn: 'परीक्षा खोलें →',
     s5tag: 'सेक्शन 5',
     s5title: 'कैसे करें वीडियो',
@@ -3121,7 +3121,7 @@ function renderDcaisSection() {
 window.renderDcaisSection = renderDcaisSection;
 
 /* ===== MID-TERM EXAM DATA & CONTROLLER ===== */
-var CBSE_MID_TERM_EXAM_LINK = ''; // Updated when official CBSE Mid-Term Exam link is provided
+var CBSE_MID_TERM_EXAM_LINK = 'https://forms.gle/pb1W3m9DMACbgkpBA';
 
 function showToast(msg) {
   var old = document.querySelector('.exam-toast');
@@ -3181,7 +3181,7 @@ function renderStudentExamSection() {
     '<div class="exam-guidelines-box">' +
       '<div class="exam-guidelines-title">📋 ' + (isHi ? 'छात्र परीक्षा निर्देश एवं दिशानिर्देश' : 'Student Examination Guidelines & Instructions') + '</div>' +
       '<ul class="exam-guidelines-list">' +
-        '<li><span>1️⃣</span> <span>' + (isHi ? 'नीचे दिए गए मिड-टर्म परीक्षा फॉर्म लिंक को खोलें (लिंक जारी होते ही सक्रिय हो जाएगा)।' : 'Open the Mid-Term Exam form link below once it is published.') + '</span></li>' +
+        '<li><span>1️⃣</span> <span>' + (isHi ? 'नीचे दिए गए मिड-टर्म परीक्षा फॉर्म लिंक को खोलें।' : 'Open the Mid-Term Exam form link below.') + '</span></li>' +
         '<li><span>2️⃣</span> <span>' + (isHi ? 'फॉर्म खुलने पर अपना पूरा नाम, कक्षा/वर्ग, रोल नंबर और सीबीएसई संबद्ध विद्यालय का नाम सही भरें।' : 'Enter your Full Name, Class/Section, Roll Number, and CBSE School Name accurately.') + '</span></li>' +
         '<li><span>3️⃣</span> <span>' + (isHi ? 'सभी वस्तुनिष्ठ (MCQ) प्रश्नों को ध्यानपूर्वक हल करें और अपने रचनात्मक प्रोजेक्ट लिंक जोड़ें।' : 'Carefully attempt all MCQ questions and attach your creative project links.') + '</span></li>' +
         '<li><span>4️⃣</span> <span>' + (isHi ? 'निर्धारित समय सीमा समाप्त होने से पहले "Submit" बटन दबाकर अपनी परीक्षा पूर्ण करें।' : 'Submit the form before the examination timer expires to register your marks.') + '</span></li>' +
@@ -3443,8 +3443,8 @@ var STUDENT_SECTIONS_DATA = {
     tagHi: 'सेक्शन 3 • मिड-टर्म परीक्षा',
     titleEn: 'Mid-Term Exam',
     titleHi: 'मिड-टर्म परीक्षा',
-    descEn: 'CBSE Mid-Term Exam assessment portal. The official exam form link will be updated here soon.',
-    descHi: 'CBSE मिड-टर्म परीक्षा पोर्टल। आधिकारिक परीक्षा फॉर्म लिंक जल्द यहाँ अपडेट किया जाएगा।',
+    descEn: 'CBSE Mid-Term Exam assessment portal. Open the official Google Form link below to take and submit your exam.',
+    descHi: 'CBSE मिड-टर्म परीक्षा पोर्टल। अपनी परीक्षा देने और सबमिट करने के लिए नीचे दिया गया आधिकारिक गूगल फॉर्म लिंक खोलें।',
     render: function(lang) { return renderStudentExamSection(); }
   },
   'bootcamp': {
