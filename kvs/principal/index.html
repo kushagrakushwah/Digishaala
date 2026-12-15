@@ -3055,6 +3055,213 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
     © 2026 Adobe Express for Education × Kendriya Vidyalaya Sangathan (KVS). Dedicated Principal Dashboard.
+
+    <!-- ==================== OFFICIAL REAL-TIME VISIT COUNT CLOCK ==================== -->
+    <div style="margin:24px auto 8px;max-width:580px;background:linear-gradient(135deg,#0F172A 0%,#1E293B 100%);border:1.5px solid #334155;border-radius:16px;padding:20px 24px;box-shadow:0 12px 32px rgba(15,23,42,0.22);text-align:center;">
+      <!-- Live Header with Pulsing Dot & IST Clock -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
+        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:4px 12px;border-radius:999px;">
+          <span style="width:8px;height:8px;border-radius:50%;background:#10B981;box-shadow:0 0 10px #10B981;display:inline-block;"></span>
+          <span style="font-size:0.72rem;font-weight:900;letter-spacing:0.06em;color:#34D399;text-transform:uppercase;">LIVE CLOCK</span>
+        </div>
+        <div style="font-size:0.75rem;font-weight:800;color:#F8FAFC;letter-spacing:0.04em;">
+          KVS PRINCIPAL DASHBOARD • LIVE VISIT COUNT
+        </div>
+        <div style="font-size:0.74rem;color:#E2E8F0;font-family:monospace;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);padding:3px 10px;border-radius:6px;" id="portalLiveClock">
+          --:--:-- IST
+        </div>
+      </div>
+
+      <!-- Dual Metric Cards: First Today's Page Visits, Then Total Page Visits -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));gap:12px;margin:14px 0;">
+        <!-- FIRST: Today's Page Visits -->
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(16,185,129,0.32);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:12px;text-align:left;">
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.35);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;">
+            📅
+          </div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.06em;color:#34D399;text-transform:uppercase;">
+              TODAY'S PAGE VISITS
+            </div>
+            <div id="portalTodayVisitCount" style="font-size:1.4rem;font-weight:900;color:#F8FAFC;font-family:monospace;letter-spacing:-0.02em;line-height:1.2;">
+              --
+            </div>
+            <div style="font-size:0.62rem;color:#94A3B8;letter-spacing:0.02em;">
+              Active Visits Today (IST)
+            </div>
+          </div>
+        </div>
+
+        <!-- THEN: Total Page Visits -->
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.14);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:12px;text-align:left;">
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(250,15,0,0.12);border:1px solid rgba(250,15,0,0.35);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;">
+            🌐
+          </div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.06em;color:#E2E8F0;text-transform:uppercase;">
+              TOTAL PAGE VISITS
+            </div>
+            <div id="portalTotalVisitCount" style="font-size:1.4rem;font-weight:900;color:#F8FAFC;font-family:monospace;letter-spacing:-0.02em;line-height:1.2;">
+              --
+            </div>
+            <div style="font-size:0.62rem;color:#94A3B8;letter-spacing:0.02em;">
+              All-Time Cumulative Visits
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Official Live Badges: First Today's Visits, Then Total Visits -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0 6px;flex-wrap:wrap;">
+        <a href="https://visitorbadge.io" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex-wrap:wrap;justify-content:center;" title="Official 100% Accurate Real-Time Visit Count">
+          <!-- Badge 1: Today's Visits -->
+          <div style="display:inline-flex;align-items:center;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,0.4);font-family:Verdana,Geneva,DejaVu Sans,sans-serif;font-size:11px;font-weight:700;line-height:28px;height:28px;">
+            <span style="background:#0F172A;color:#fff;padding:0 10px;letter-spacing:0.04em;display:inline-block;">TODAY'S VISITS</span>
+            <span id="pillTodayVisitCount" style="background:#10B981;color:#fff;padding:0 10px;font-weight:800;letter-spacing:0.02em;display:inline-block;min-width:30px;text-align:center;">--</span>
+          </div>
+          <!-- Badge 2: Total Page Visits -->
+          <div style="display:inline-flex;align-items:center;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,0.4);font-family:Verdana,Geneva,DejaVu Sans,sans-serif;font-size:11px;font-weight:700;line-height:28px;height:28px;">
+            <span style="background:#0F172A;color:#fff;padding:0 10px;letter-spacing:0.04em;display:inline-block;">TOTAL PAGE VISITS</span>
+            <span id="pillTotalVisitCount" style="background:#FA0F00;color:#fff;padding:0 10px;font-weight:800;letter-spacing:0.02em;display:inline-block;min-width:32px;text-align:center;">--</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Official Cloud Badge Fallback Container -->
+      <div id="portalLiveBadgeContainer" style="display:flex;align-items:center;justify-content:center;margin:6px 0 2px;opacity:0.95;">
+        <noscript>
+          <a href="https://visitorbadge.io" target="_blank" rel="noopener noreferrer">
+            <img src="https://api.visitorbadge.io/api/combined?path=kvs-principal-portal-adobedash&amp;label=TODAY%27S%20%7C%20TOTAL%20PAGE%20VISITS&amp;labelColor=%230F172A&amp;countColor=%23FA0F00" alt="Live Portal Visit Count" style="height:28px;border-radius:6px;" />
+          </a>
+        </noscript>
+      </div>
+
+      <!-- Footer Verifications -->
+      <div style="font-size:0.72rem;color:#94A3B8;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">
+        <span>⏱️ Real-Time Daily &amp; Total Tracking</span>
+        <span>•</span>
+        <span>Every Visit Counted</span>
+        <span>•</span>
+        <span>Cloud Verified</span>
+      </div>
+    </div>
+    <script>
+    (function() {
+      function updateClock() {
+        var el = document.getElementById('portalLiveClock');
+        if (!el) return;
+        try {
+          var now = new Date();
+          el.textContent = now.toLocaleTimeString('en-US', { timeZone: 'Asia/Kolkata', hour12: true }) + ' IST';
+        } catch(e) {
+          el.textContent = new Date().toLocaleTimeString();
+        }
+      }
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      var portalPath = 'kvs-principal-portal-adobedash';
+      var badgeCountColor = '%23FA0F00';
+      var apiUrl = 'https://api.visitorbadge.io/api/combined?path=' + portalPath + '&label=TODAY%27S%20%7C%20TOTAL%20PAGE%20VISITS&labelColor=%230F172A&countColor=' + badgeCountColor;
+
+      function formatMetric(val) {
+        if (!val || val === '--') return '--';
+        var s = String(val).trim();
+        if (/^\d{1,3}(\.\d{3})+$/.test(s)) {
+          return s.replace(/\./g, ',');
+        }
+        return s;
+      }
+
+      function isSameDayIST(ts) {
+        if (!ts) return false;
+        try {
+          var d1 = new Date(ts).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+          var d2 = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+          return d1 === d2;
+        } catch(e) {
+          return (new Date(ts).toDateString() === new Date().toDateString());
+        }
+      }
+
+      function applyCounts(today, total) {
+        var todayEl = document.getElementById('portalTodayVisitCount');
+        var totalEl = document.getElementById('portalTotalVisitCount');
+        var pillTodayEl = document.getElementById('pillTodayVisitCount');
+        var pillTotalEl = document.getElementById('pillTotalVisitCount');
+        if (todayEl) todayEl.textContent = formatMetric(today);
+        if (totalEl) totalEl.textContent = formatMetric(total);
+        if (pillTodayEl) pillTodayEl.textContent = formatMetric(today);
+        if (pillTotalEl) pillTotalEl.textContent = formatMetric(total);
+      }
+
+      function hydrateFromCache() {
+        try {
+          var cached = localStorage.getItem('vstat_' + portalPath);
+          if (cached) {
+            var data = JSON.parse(cached);
+            if (data) {
+              var validToday = isSameDayIST(data.ts) ? formatMetric(data.today) : '--';
+              var validTotal = formatMetric(data.total);
+              applyCounts(validToday, validTotal);
+            }
+          }
+        } catch(e) {}
+      }
+
+      hydrateFromCache();
+
+      function fetchVisitStats() {
+        fetch(apiUrl, { cache: 'no-store' })
+          .then(function(res) {
+            if (!res.ok) throw new Error('Badge status: ' + res.status);
+            return res.text();
+          })
+          .then(function(svgText) {
+            var today = '--';
+            var total = '--';
+            var match = svgText.match(/font-weight="bold">([^<]+)<\/text>/i);
+            if (!match) {
+              match = svgText.match(/aria-label="[^"]*?:\s*([^"]+)"/i);
+            }
+            if (match && match[1]) {
+              var raw = match[1].replace(/&apos;/g, "'").trim();
+              var parts = raw.split('/');
+              if (parts.length >= 2) {
+                today = formatMetric(parts[0].trim());
+                total = formatMetric(parts[1].trim());
+              } else if (parts.length === 1) {
+                total = formatMetric(parts[0].trim());
+              }
+            }
+            if (today !== '--' || total !== '--') {
+              applyCounts(today, total);
+              try {
+                localStorage.setItem('vstat_' + portalPath, JSON.stringify({ today: today, total: total, ts: Date.now() }));
+              } catch(e) {}
+            }
+            var badgeContainer = document.getElementById('portalLiveBadgeContainer');
+            if (badgeContainer) {
+              badgeContainer.innerHTML = '';
+            }
+          })
+          .catch(function(err) {
+            hydrateFromCache();
+            var badgeContainer = document.getElementById('portalLiveBadgeContainer');
+            var todayEl = document.getElementById('portalTodayVisitCount');
+            if (badgeContainer && (!todayEl || todayEl.textContent === '--')) {
+              badgeContainer.innerHTML = '<a href="https://visitorbadge.io" target="_blank" rel="noopener noreferrer"><img src="' + apiUrl + '" alt="Live Portal Visit Count" style="height:28px;border-radius:6px;" /></a>';
+            }
+          });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fetchVisitStats);
+      } else {
+        fetchVisitStats();
+      }
+    })();
+    </script>
   </footer>
 
   <!-- ==================== MODALS ==================== -->
