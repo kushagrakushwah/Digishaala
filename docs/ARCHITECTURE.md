@@ -72,7 +72,7 @@ Generated from official `Semi_Annual_Report.xlsx` telemetry:
 - `NATIONAL_METRICS`: Aggregate totals (`totalTeachers: 37820`, `totalSchools: 1202`, `totalRegions: 25`, `cpdAttended: 36492`, `cpdCertified: 13622`, `dcaisSchools: 822`, `bootcampStudents: 1747`).
 - `CPD_MODULES`: 6 Series 1 modules (`CPD 1`–`CPD 6`) with attended, certified, and conversion rate breakdowns.
 - `TEACHER_CATEGORIES` (`PRT`, `TGT`, `PGT`, `HM`) & `TEACHER_SUBJECTS` (9 academic subject buckets).
-- `DCAIS_STAGES` (`M1` through `M4`: 449 → 277 → 159 → 49 schools) + `DCAIS_SUMMARY` (16 summary entries) + `DCAIS_SCHOOLS` / `DCAIS_KV_DETAILS` (822 schools).
+- `DCAIS_STAGES` (`M1` through `M4`: 500 → 367 → 247 → 156 schools) + `DCAIS_SUMMARY` (16 summary entries) + `DCAIS_SCHOOLS` / `DCAIS_KV_DETAILS` (822 schools).
 - `REGIONS`: All 25 KVS Regions nationwide.
 - `SCHOOLS`: Keyed dictionary of **1,206** Kendriya Vidyalayas containing per-school KPIs and embedded `roster` arrays totaling **37,820 teacher rows**.
 

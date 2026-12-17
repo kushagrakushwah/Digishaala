@@ -24,7 +24,7 @@ Every metric in the portal is computed and validated against the official nation
 - **25 KVS Regions:** Agra, Ahmedabad, Bengaluru, Bhopal, Bhubaneswar, Chandigarh, Chennai, Dehradun, Delhi, Ernakulam, Gurugram, Guwahati, Hyderabad, Jabalpur, Jaipur, Jammu, Kolkata, Lucknow, Mumbai, Patna, Raipur, Ranchi, Silchar, Tinsukia, Varanasi
 - **10,451 Accredited CPD Certificates** dispatched across Modules 1 to 6
 - **7,840 Active Workshop Attendance Records**
-- **822 Schools in DCAIS Digital Innovation** (M1: 449, M2: 277, M3: 159, M4: 49)
+- **822 Schools in DCAIS Digital Innovation** (M1: 500, M2: 367, M3: 247, M4: 156)
 - **1,747 Summer Bootcamp Students** across Grades 6 to 12
 
 ---

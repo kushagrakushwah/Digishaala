@@ -2897,9 +2897,11 @@
               <tr>
                 <th>Region <span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);display:block;">(Click to view KV codes)</span></th>
                 <th>Module 1<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Present / Absent</span></th>
-                <th>Module 2<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Present / Absent / Planned</span></th>
-                <th>Module 3<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Present / Absent / Planned</span></th>
+                <th>Module 2<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Present / Absent</span></th>
+                <th>Module 3<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Present / Absent</span></th>
                 <th>Module 4<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Present / Absent / Planned</span></th>
+                <th>All Modules<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Attended / Not Attended</span></th>
+                <th>Total KVs<br><span style="font-size:0.7rem;font-weight:normal;color:var(--slate-500);">Cohort Schools</span></th>
               </tr>
             </thead>
             <tbody id="tableDcaisSummaryBody"></tbody>
@@ -3317,6 +3319,8 @@
         <button class="btn-action-small red-nudge" style="padding:7px 16px;" onclick="closeArtifactModal()">Done Viewing</button>
       </div>
     </div>
+  </div>
+
   <!-- DCAIS Regional Detailed Attendance Modal -->
   <div id="regionDcaisModal" class="modal-overlay" onclick="closeRegionDcaisModal()" style="display:none;">
     <div class="modal-dialog dcais-detail-dialog" onclick="event.stopPropagation()">
@@ -3346,24 +3350,24 @@
       <!-- KPI Summary Cards Row -->
       <div class="dcais-kpi-row" id="dcaisModalKpiRow">
         <div class="dcais-kpi-card">
-          <span class="dcais-kpi-num" id="kpiModalTotalKVs">38</span>
+          <span class="dcais-kpi-num" id="kpiModalTotalKVs">38 KVs</span>
           <span class="dcais-kpi-lbl">Total KV Codes</span>
         </div>
         <div class="dcais-kpi-card">
-          <span class="dcais-kpi-num" id="kpiModalM1">20 <span class="sub">/ 18</span></span>
+          <span class="dcais-kpi-num" id="kpiModalM1">22 <span class="sub">/ 16 absent</span></span>
           <span class="dcais-kpi-lbl">Mod 1: Present / Absent</span>
         </div>
         <div class="dcais-kpi-card">
-          <span class="dcais-kpi-num" id="kpiModalM2">16 <span class="sub">/ 22</span></span>
+          <span class="dcais-kpi-num" id="kpiModalM2">20 <span class="sub">/ 18 absent</span></span>
           <span class="dcais-kpi-lbl">Mod 2: Present / Absent</span>
         </div>
         <div class="dcais-kpi-card">
-          <span class="dcais-kpi-num" id="kpiModalM3">8 <span class="sub">/ 30</span></span>
+          <span class="dcais-kpi-num" id="kpiModalM3">14 <span class="sub">/ 24 absent</span></span>
           <span class="dcais-kpi-lbl">Mod 3: Present / Absent</span>
         </div>
         <div class="dcais-kpi-card">
-          <span class="dcais-kpi-num" id="kpiModalM4">0 <span class="sub">/ 38 planned</span></span>
-          <span class="dcais-kpi-lbl">Mod 4: Present / Planned</span>
+          <span class="dcais-kpi-num" id="kpiModalM4">12 <span class="sub">/ 26 absent</span></span>
+          <span class="dcais-kpi-lbl" id="kpiModalM4Label">Mod 4: Present / Absent</span>
         </div>
       </div>
 
@@ -3383,7 +3387,9 @@
             <option value="M2_NO">Module 2: Absent</option>
             <option value="M2_PLAN">Module 2: Planned</option>
             <option value="M3_YES">Module 3: Attended (Present)</option>
+            <option value="M3_NO">Module 3: Absent</option>
             <option value="M4_YES">Module 4: Completed (Present)</option>
+            <option value="M4_NO">Module 4: Absent</option>
             <option value="M4_PLAN">Module 4: Yet to be Planned</option>
           </select>
 

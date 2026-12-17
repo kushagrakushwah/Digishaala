@@ -73,30 +73,30 @@ const KVS_DATA = {
     {
       "id": "M1",
       "name": "Orientation & Design Thinking",
-      "present": 449,
+      "present": 500,
       "total": 822,
-      "pct": "54.6"
+      "pct": "60.8"
     },
     {
       "id": "M2",
       "name": "Creative Curriculum Integration",
-      "present": 277,
+      "present": 367,
       "total": 822,
-      "pct": "33.7"
+      "pct": "44.6"
     },
     {
       "id": "M3",
       "name": "Student Project Implementation",
-      "present": 159,
+      "present": 247,
       "total": 822,
-      "pct": "19.3"
+      "pct": "30.0"
     },
     {
       "id": "M4",
       "name": "Gallery Publishing & Showcase",
-      "present": 49,
+      "present": 156,
       "total": 822,
-      "pct": "6.0"
+      "pct": "19.0"
     }
   ],
   "REGIONS": [
@@ -107,10 +107,10 @@ const KVS_DATA = {
       "cpdAttended": 109,
       "cpdCertified": 176,
       "bootcampCount": 176,
-      "m1Schools": 20,
-      "m2Schools": 16,
-      "m3Schools": 8,
-      "m4Schools": 0,
+      "m1Schools": 23,
+      "m2Schools": 20,
+      "m3Schools": 14,
+      "m4Schools": 12,
       "kvs": [
         {
           "code": 1431,
@@ -118,7 +118,7 @@ const KVS_DATA = {
           "teachers": 238,
           "attended": 7,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 2
         },
@@ -128,7 +128,7 @@ const KVS_DATA = {
           "teachers": 113,
           "attended": 1,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 32
         },
@@ -148,7 +148,7 @@ const KVS_DATA = {
           "teachers": 93,
           "attended": 3,
           "certified": 19,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -188,7 +188,7 @@ const KVS_DATA = {
           "teachers": 87,
           "attended": 0,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -218,7 +218,7 @@ const KVS_DATA = {
           "teachers": 83,
           "attended": 1,
           "certified": 3,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -278,7 +278,7 @@ const KVS_DATA = {
           "teachers": 66,
           "attended": 8,
           "certified": 4,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -288,7 +288,7 @@ const KVS_DATA = {
           "teachers": 66,
           "attended": 0,
           "certified": 1,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 5
         },
@@ -298,7 +298,7 @@ const KVS_DATA = {
           "teachers": 64,
           "attended": 0,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -308,7 +308,7 @@ const KVS_DATA = {
           "teachers": 61,
           "attended": 4,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -348,7 +348,7 @@ const KVS_DATA = {
           "teachers": 50,
           "attended": 35,
           "certified": 36,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -378,7 +378,7 @@ const KVS_DATA = {
           "teachers": 45,
           "attended": 0,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -398,7 +398,7 @@ const KVS_DATA = {
           "teachers": 38,
           "attended": 0,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -418,7 +418,7 @@ const KVS_DATA = {
           "teachers": 36,
           "attended": 0,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -448,7 +448,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 1,
           "certified": 3,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -458,7 +458,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 0,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -468,7 +468,7 @@ const KVS_DATA = {
           "teachers": 33,
           "attended": 3,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -541,9 +541,9 @@ const KVS_DATA = {
       "cpdAttended": 341,
       "cpdCertified": 583,
       "bootcampCount": 30,
-      "m1Schools": 22,
-      "m2Schools": 0,
-      "m3Schools": 0,
+      "m1Schools": 25,
+      "m2Schools": 7,
+      "m3Schools": 13,
       "m4Schools": 0,
       "kvs": [
         {
@@ -562,7 +562,7 @@ const KVS_DATA = {
           "teachers": 88,
           "attended": 0,
           "certified": 2,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -572,7 +572,7 @@ const KVS_DATA = {
           "teachers": 80,
           "attended": 36,
           "certified": 74,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 2
         },
@@ -742,7 +742,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 13,
           "certified": 2,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -752,7 +752,7 @@ const KVS_DATA = {
           "teachers": 40,
           "attended": 15,
           "certified": 7,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -782,7 +782,7 @@ const KVS_DATA = {
           "teachers": 38,
           "attended": 1,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -802,7 +802,7 @@ const KVS_DATA = {
           "teachers": 38,
           "attended": 8,
           "certified": 13,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -862,7 +862,7 @@ const KVS_DATA = {
           "teachers": 33,
           "attended": 27,
           "certified": 40,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -872,7 +872,7 @@ const KVS_DATA = {
           "teachers": 33,
           "attended": 0,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 1
         },
@@ -912,7 +912,7 @@ const KVS_DATA = {
           "teachers": 26,
           "attended": 1,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -922,7 +922,7 @@ const KVS_DATA = {
           "teachers": 26,
           "attended": 2,
           "certified": 3,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -942,7 +942,7 @@ const KVS_DATA = {
           "teachers": 24,
           "attended": 2,
           "certified": 8,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A (Advanced)",
           "bootcamp": 7
         },
@@ -972,7 +972,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 3,
           "certified": 7,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -982,7 +982,7 @@ const KVS_DATA = {
           "teachers": 22,
           "attended": 1,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -992,7 +992,7 @@ const KVS_DATA = {
           "teachers": 22,
           "attended": 2,
           "certified": 7,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -1002,7 +1002,7 @@ const KVS_DATA = {
           "teachers": 21,
           "attended": 4,
           "certified": 4,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1065,10 +1065,10 @@ const KVS_DATA = {
       "cpdAttended": 256,
       "cpdCertified": 611,
       "bootcampCount": 331,
-      "m1Schools": 18,
-      "m2Schools": 16,
-      "m3Schools": 12,
-      "m4Schools": 0,
+      "m1Schools": 49,
+      "m2Schools": 20,
+      "m3Schools": 15,
+      "m4Schools": 9,
       "kvs": [
         {
           "code": 1045,
@@ -1076,7 +1076,7 @@ const KVS_DATA = {
           "teachers": 103,
           "attended": 12,
           "certified": 23,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A+ (Exemplary)",
           "bootcamp": 33
         },
@@ -1086,7 +1086,7 @@ const KVS_DATA = {
           "teachers": 98,
           "attended": 6,
           "certified": 8,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 54
         },
@@ -1116,7 +1116,7 @@ const KVS_DATA = {
           "teachers": 82,
           "attended": 10,
           "certified": 4,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 5
         },
@@ -1126,7 +1126,7 @@ const KVS_DATA = {
           "teachers": 82,
           "attended": 2,
           "certified": 26,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -1136,7 +1136,7 @@ const KVS_DATA = {
           "teachers": 78,
           "attended": 28,
           "certified": 39,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 15
         },
@@ -1186,7 +1186,7 @@ const KVS_DATA = {
           "teachers": 63,
           "attended": 4,
           "certified": 7,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A (Advanced)",
           "bootcamp": 1
         },
@@ -1206,7 +1206,7 @@ const KVS_DATA = {
           "teachers": 59,
           "attended": 14,
           "certified": 18,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 72
         },
@@ -1246,7 +1246,7 @@ const KVS_DATA = {
           "teachers": 51,
           "attended": 8,
           "certified": 3,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 16
         },
@@ -1276,7 +1276,7 @@ const KVS_DATA = {
           "teachers": 48,
           "attended": 0,
           "certified": 63,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -1286,7 +1286,7 @@ const KVS_DATA = {
           "teachers": 47,
           "attended": 1,
           "certified": 9,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 3
         },
@@ -1296,7 +1296,7 @@ const KVS_DATA = {
           "teachers": 46,
           "attended": 22,
           "certified": 39,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 6
         },
@@ -1306,7 +1306,7 @@ const KVS_DATA = {
           "teachers": 46,
           "attended": 1,
           "certified": 9,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 6
         },
@@ -1326,7 +1326,7 @@ const KVS_DATA = {
           "teachers": 45,
           "attended": 3,
           "certified": 4,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1336,7 +1336,7 @@ const KVS_DATA = {
           "teachers": 43,
           "attended": 2,
           "certified": 5,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -1346,7 +1346,7 @@ const KVS_DATA = {
           "teachers": 40,
           "attended": 3,
           "certified": 4,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1356,7 +1356,7 @@ const KVS_DATA = {
           "teachers": 38,
           "attended": 3,
           "certified": 2,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1376,7 +1376,7 @@ const KVS_DATA = {
           "teachers": 36,
           "attended": 3,
           "certified": 57,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -1396,7 +1396,7 @@ const KVS_DATA = {
           "teachers": 35,
           "attended": 3,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1406,7 +1406,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 1,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1416,7 +1416,7 @@ const KVS_DATA = {
           "teachers": 30,
           "attended": 10,
           "certified": 11,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -1436,7 +1436,7 @@ const KVS_DATA = {
           "teachers": 29,
           "attended": 6,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1466,7 +1466,7 @@ const KVS_DATA = {
           "teachers": 26,
           "attended": 2,
           "certified": 21,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 1
         },
@@ -1496,7 +1496,7 @@ const KVS_DATA = {
           "teachers": 22,
           "attended": 0,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -1506,7 +1506,7 @@ const KVS_DATA = {
           "teachers": 20,
           "attended": 1,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -1516,7 +1516,7 @@ const KVS_DATA = {
           "teachers": 19,
           "attended": 0,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1526,7 +1526,7 @@ const KVS_DATA = {
           "teachers": 19,
           "attended": 1,
           "certified": 6,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -1536,7 +1536,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 10,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1556,7 +1556,7 @@ const KVS_DATA = {
           "teachers": 17,
           "attended": 0,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -1566,7 +1566,7 @@ const KVS_DATA = {
           "teachers": 17,
           "attended": 0,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -1576,7 +1576,7 @@ const KVS_DATA = {
           "teachers": 12,
           "attended": 0,
           "certified": 3,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -1586,7 +1586,7 @@ const KVS_DATA = {
           "teachers": 3,
           "attended": 3,
           "certified": 6,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -1596,7 +1596,7 @@ const KVS_DATA = {
           "teachers": 2,
           "attended": 0,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -1630,9 +1630,9 @@ const KVS_DATA = {
       "cpdCertified": 108,
       "bootcampCount": 21,
       "m1Schools": 60,
-      "m2Schools": 39,
-      "m3Schools": 8,
-      "m4Schools": 0,
+      "m2Schools": 44,
+      "m3Schools": 18,
+      "m4Schools": 9,
       "kvs": [
         {
           "code": 1110,
@@ -1680,7 +1680,7 @@ const KVS_DATA = {
           "teachers": 68,
           "attended": 25,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 2
         },
@@ -1720,7 +1720,7 @@ const KVS_DATA = {
           "teachers": 60,
           "attended": 25,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -1740,7 +1740,7 @@ const KVS_DATA = {
           "teachers": 53,
           "attended": 49,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1800,7 +1800,7 @@ const KVS_DATA = {
           "teachers": 44,
           "attended": 5,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1810,7 +1810,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 12,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1830,7 +1830,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 21,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -1850,7 +1850,7 @@ const KVS_DATA = {
           "teachers": 41,
           "attended": 18,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1890,7 +1890,7 @@ const KVS_DATA = {
           "teachers": 40,
           "attended": 7,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1920,7 +1920,7 @@ const KVS_DATA = {
           "teachers": 39,
           "attended": 9,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -1960,7 +1960,7 @@ const KVS_DATA = {
           "teachers": 36,
           "attended": 7,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -2000,7 +2000,7 @@ const KVS_DATA = {
           "teachers": 35,
           "attended": 24,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -2020,7 +2020,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 39,
           "certified": 2,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -2040,7 +2040,7 @@ const KVS_DATA = {
           "teachers": 32,
           "attended": 13,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -2080,7 +2080,7 @@ const KVS_DATA = {
           "teachers": 30,
           "attended": 6,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -2100,7 +2100,7 @@ const KVS_DATA = {
           "teachers": 29,
           "attended": 26,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -2110,7 +2110,7 @@ const KVS_DATA = {
           "teachers": 28,
           "attended": 37,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -2140,7 +2140,7 @@ const KVS_DATA = {
           "teachers": 24,
           "attended": 24,
           "certified": 1,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -2200,7 +2200,7 @@ const KVS_DATA = {
           "teachers": 21,
           "attended": 1,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -2210,7 +2210,7 @@ const KVS_DATA = {
           "teachers": 20,
           "attended": 1,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -2280,7 +2280,7 @@ const KVS_DATA = {
           "teachers": 1,
           "attended": 0,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         }
@@ -3007,10 +3007,10 @@ const KVS_DATA = {
       "cpdAttended": 478,
       "cpdCertified": 508,
       "bootcampCount": 98,
-      "m1Schools": 30,
-      "m2Schools": 33,
-      "m3Schools": 38,
-      "m4Schools": 27,
+      "m1Schools": 35,
+      "m2Schools": 51,
+      "m3Schools": 39,
+      "m4Schools": 41,
       "kvs": [
         {
           "code": 1691,
@@ -3088,7 +3088,7 @@ const KVS_DATA = {
           "teachers": 69,
           "attended": 4,
           "certified": 55,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 1
         },
@@ -3098,7 +3098,7 @@ const KVS_DATA = {
           "teachers": 68,
           "attended": 7,
           "certified": 7,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -3158,7 +3158,7 @@ const KVS_DATA = {
           "teachers": 62,
           "attended": 6,
           "certified": 4,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 2
         },
@@ -3188,7 +3188,7 @@ const KVS_DATA = {
           "teachers": 56,
           "attended": 3,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 6
         },
@@ -3208,7 +3208,7 @@ const KVS_DATA = {
           "teachers": 54,
           "attended": 64,
           "certified": 33,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 14
         },
@@ -3258,7 +3258,7 @@ const KVS_DATA = {
           "teachers": 51,
           "attended": 20,
           "certified": 17,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -3338,7 +3338,7 @@ const KVS_DATA = {
           "teachers": 47,
           "attended": 0,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -3348,7 +3348,7 @@ const KVS_DATA = {
           "teachers": 47,
           "attended": 4,
           "certified": 4,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -3358,7 +3358,7 @@ const KVS_DATA = {
           "teachers": 45,
           "attended": 1,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 8
         },
@@ -3368,7 +3368,7 @@ const KVS_DATA = {
           "teachers": 43,
           "attended": 2,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 28
         },
@@ -3378,7 +3378,7 @@ const KVS_DATA = {
           "teachers": 37,
           "attended": 16,
           "certified": 49,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 2
         },
@@ -3398,7 +3398,7 @@ const KVS_DATA = {
           "teachers": 36,
           "attended": 1,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -3408,7 +3408,7 @@ const KVS_DATA = {
           "teachers": 35,
           "attended": 0,
           "certified": 1,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -3438,7 +3438,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 1,
           "certified": 2,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -3548,7 +3548,7 @@ const KVS_DATA = {
           "teachers": 21,
           "attended": 1,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -3558,7 +3558,7 @@ const KVS_DATA = {
           "teachers": 19,
           "attended": 1,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -3578,7 +3578,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 31,
           "certified": 36,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -3601,10 +3601,10 @@ const KVS_DATA = {
       "cpdAttended": 282,
       "cpdCertified": 677,
       "bootcampCount": 314,
-      "m1Schools": 23,
-      "m2Schools": 8,
-      "m3Schools": 2,
-      "m4Schools": 0,
+      "m1Schools": 24,
+      "m2Schools": 12,
+      "m3Schools": 4,
+      "m4Schools": 4,
       "kvs": [
         {
           "code": 1776,
@@ -3612,7 +3612,7 @@ const KVS_DATA = {
           "teachers": 154,
           "attended": 6,
           "certified": 15,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 10
         },
@@ -3632,7 +3632,7 @@ const KVS_DATA = {
           "teachers": 97,
           "attended": 16,
           "certified": 45,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -3672,7 +3672,7 @@ const KVS_DATA = {
           "teachers": 84,
           "attended": 1,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 5
         },
@@ -3752,7 +3752,7 @@ const KVS_DATA = {
           "teachers": 75,
           "attended": 4,
           "certified": 8,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -3822,7 +3822,7 @@ const KVS_DATA = {
           "teachers": 61,
           "attended": 7,
           "certified": 4,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 10
         },
@@ -3842,7 +3842,7 @@ const KVS_DATA = {
           "teachers": 59,
           "attended": 13,
           "certified": 18,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -4032,7 +4032,7 @@ const KVS_DATA = {
           "teachers": 26,
           "attended": 6,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -4042,7 +4042,7 @@ const KVS_DATA = {
           "teachers": 24,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -4135,10 +4135,10 @@ const KVS_DATA = {
       "cpdAttended": 430,
       "cpdCertified": 180,
       "bootcampCount": 22,
-      "m1Schools": 39,
+      "m1Schools": 40,
       "m2Schools": 29,
-      "m3Schools": 32,
-      "m4Schools": 9,
+      "m3Schools": 34,
+      "m4Schools": 15,
       "kvs": [
         {
           "code": 1373,
@@ -4146,7 +4146,7 @@ const KVS_DATA = {
           "teachers": 102,
           "attended": 11,
           "certified": 5,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -4356,7 +4356,7 @@ const KVS_DATA = {
           "teachers": 47,
           "attended": 23,
           "certified": 9,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -4386,7 +4386,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 22,
           "certified": 9,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -4406,7 +4406,7 @@ const KVS_DATA = {
           "teachers": 40,
           "attended": 1,
           "certified": 10,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -4556,7 +4556,7 @@ const KVS_DATA = {
           "teachers": 27,
           "attended": 1,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -4636,7 +4636,7 @@ const KVS_DATA = {
           "teachers": 9,
           "attended": 0,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         }
@@ -5157,10 +5157,10 @@ const KVS_DATA = {
       "cpdAttended": 185,
       "cpdCertified": 531,
       "bootcampCount": 36,
-      "m1Schools": 37,
+      "m1Schools": 38,
       "m2Schools": 27,
-      "m3Schools": 7,
-      "m4Schools": 0,
+      "m3Schools": 14,
+      "m4Schools": 15,
       "kvs": [
         {
           "code": 1418,
@@ -5178,7 +5178,7 @@ const KVS_DATA = {
           "teachers": 107,
           "attended": 1,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -5218,7 +5218,7 @@ const KVS_DATA = {
           "teachers": 69,
           "attended": 0,
           "certified": 5,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -5238,7 +5238,7 @@ const KVS_DATA = {
           "teachers": 62,
           "attended": 8,
           "certified": 46,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5248,7 +5248,7 @@ const KVS_DATA = {
           "teachers": 62,
           "attended": 11,
           "certified": 17,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5328,7 +5328,7 @@ const KVS_DATA = {
           "teachers": 49,
           "attended": 0,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -5338,7 +5338,7 @@ const KVS_DATA = {
           "teachers": 49,
           "attended": 6,
           "certified": 12,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5388,7 +5388,7 @@ const KVS_DATA = {
           "teachers": 48,
           "attended": 0,
           "certified": 2,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -5458,7 +5458,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 0,
           "certified": 1,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 1
         },
@@ -5478,7 +5478,7 @@ const KVS_DATA = {
           "teachers": 41,
           "attended": 2,
           "certified": 2,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -5488,7 +5488,7 @@ const KVS_DATA = {
           "teachers": 40,
           "attended": 16,
           "certified": 17,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5498,7 +5498,7 @@ const KVS_DATA = {
           "teachers": 39,
           "attended": 4,
           "certified": 14,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5508,7 +5508,7 @@ const KVS_DATA = {
           "teachers": 39,
           "attended": 10,
           "certified": 10,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5518,7 +5518,7 @@ const KVS_DATA = {
           "teachers": 39,
           "attended": 0,
           "certified": 2,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -5588,7 +5588,7 @@ const KVS_DATA = {
           "teachers": 32,
           "attended": 0,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -5618,7 +5618,7 @@ const KVS_DATA = {
           "teachers": 31,
           "attended": 0,
           "certified": 19,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -5678,7 +5678,7 @@ const KVS_DATA = {
           "teachers": 27,
           "attended": 0,
           "certified": 3,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -5698,7 +5698,7 @@ const KVS_DATA = {
           "teachers": 24,
           "attended": 1,
           "certified": 1,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -5708,7 +5708,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 0,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -5718,7 +5718,7 @@ const KVS_DATA = {
           "teachers": 22,
           "attended": 1,
           "certified": 6,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -5758,7 +5758,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 1,
           "certified": 2,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6225,10 +6225,10 @@ const KVS_DATA = {
       "cpdAttended": 474,
       "cpdCertified": 241,
       "bootcampCount": 70,
-      "m1Schools": 49,
-      "m2Schools": 44,
-      "m3Schools": 16,
-      "m4Schools": 0,
+      "m1Schools": 52,
+      "m2Schools": 47,
+      "m3Schools": 21,
+      "m4Schools": 14,
       "kvs": [
         {
           "code": 1522,
@@ -6296,7 +6296,7 @@ const KVS_DATA = {
           "teachers": 75,
           "attended": 28,
           "certified": 8,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -6406,7 +6406,7 @@ const KVS_DATA = {
           "teachers": 63,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -6426,7 +6426,7 @@ const KVS_DATA = {
           "teachers": 61,
           "attended": 27,
           "certified": 5,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -6446,7 +6446,7 @@ const KVS_DATA = {
           "teachers": 60,
           "attended": 1,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -6496,7 +6496,7 @@ const KVS_DATA = {
           "teachers": 54,
           "attended": 58,
           "certified": 33,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -6536,7 +6536,7 @@ const KVS_DATA = {
           "teachers": 50,
           "attended": 10,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6586,7 +6586,7 @@ const KVS_DATA = {
           "teachers": 46,
           "attended": 15,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6626,7 +6626,7 @@ const KVS_DATA = {
           "teachers": 44,
           "attended": 11,
           "certified": 4,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6656,7 +6656,7 @@ const KVS_DATA = {
           "teachers": 41,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -6686,7 +6686,7 @@ const KVS_DATA = {
           "teachers": 37,
           "attended": 21,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6726,7 +6726,7 @@ const KVS_DATA = {
           "teachers": 36,
           "attended": 19,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6746,7 +6746,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 3,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6796,7 +6796,7 @@ const KVS_DATA = {
           "teachers": 28,
           "attended": 1,
           "certified": 4,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6836,7 +6836,7 @@ const KVS_DATA = {
           "teachers": 21,
           "attended": 0,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -6846,7 +6846,7 @@ const KVS_DATA = {
           "teachers": 20,
           "attended": 10,
           "certified": 0,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -6866,7 +6866,7 @@ const KVS_DATA = {
           "teachers": 19,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -6876,7 +6876,7 @@ const KVS_DATA = {
           "teachers": 17,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -6906,7 +6906,7 @@ const KVS_DATA = {
           "teachers": 12,
           "attended": 1,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -7193,10 +7193,10 @@ const KVS_DATA = {
       "cpdAttended": 628,
       "cpdCertified": 828,
       "bootcampCount": 20,
-      "m1Schools": 33,
-      "m2Schools": 27,
-      "m3Schools": 3,
-      "m4Schools": 0,
+      "m1Schools": 36,
+      "m2Schools": 28,
+      "m3Schools": 8,
+      "m4Schools": 6,
       "kvs": [
         {
           "code": 1612,
@@ -7304,7 +7304,7 @@ const KVS_DATA = {
           "teachers": 57,
           "attended": 29,
           "certified": 35,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -7334,7 +7334,7 @@ const KVS_DATA = {
           "teachers": 51,
           "attended": 5,
           "certified": 10,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -7344,7 +7344,7 @@ const KVS_DATA = {
           "teachers": 49,
           "attended": 14,
           "certified": 1,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -7384,7 +7384,7 @@ const KVS_DATA = {
           "teachers": 45,
           "attended": 28,
           "certified": 13,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -7484,7 +7484,7 @@ const KVS_DATA = {
           "teachers": 40,
           "attended": 5,
           "certified": 3,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -7634,7 +7634,7 @@ const KVS_DATA = {
           "teachers": 32,
           "attended": 5,
           "certified": 6,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -7734,7 +7734,7 @@ const KVS_DATA = {
           "teachers": 27,
           "attended": 2,
           "certified": 16,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -7844,7 +7844,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 0,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -7854,7 +7854,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 4,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -7904,7 +7904,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 1,
           "certified": 2,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -8372,8 +8372,8 @@ const KVS_DATA = {
       "cpdCertified": 298,
       "bootcampCount": 80,
       "m1Schools": 32,
-      "m2Schools": 0,
-      "m3Schools": 0,
+      "m2Schools": 22,
+      "m3Schools": 19,
       "m4Schools": 0,
       "kvs": [
         {
@@ -8392,7 +8392,7 @@ const KVS_DATA = {
           "teachers": 69,
           "attended": 0,
           "certified": 5,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -8412,7 +8412,7 @@ const KVS_DATA = {
           "teachers": 64,
           "attended": 4,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -8462,7 +8462,7 @@ const KVS_DATA = {
           "teachers": 60,
           "attended": 0,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 2
         },
@@ -8472,7 +8472,7 @@ const KVS_DATA = {
           "teachers": 59,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8482,7 +8482,7 @@ const KVS_DATA = {
           "teachers": 57,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8492,7 +8492,7 @@ const KVS_DATA = {
           "teachers": 57,
           "attended": 0,
           "certified": 22,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -8502,7 +8502,7 @@ const KVS_DATA = {
           "teachers": 55,
           "attended": 5,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "B (Active)",
           "bootcamp": 14
         },
@@ -8512,7 +8512,7 @@ const KVS_DATA = {
           "teachers": 54,
           "attended": 0,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 7
         },
@@ -8522,7 +8522,7 @@ const KVS_DATA = {
           "teachers": 54,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8542,7 +8542,7 @@ const KVS_DATA = {
           "teachers": 48,
           "attended": 0,
           "certified": 33,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -8552,7 +8552,7 @@ const KVS_DATA = {
           "teachers": 47,
           "attended": 8,
           "certified": 15,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -8572,7 +8572,7 @@ const KVS_DATA = {
           "teachers": 46,
           "attended": 1,
           "certified": 1,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8612,7 +8612,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 0,
           "certified": 3,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 6
         },
@@ -8662,7 +8662,7 @@ const KVS_DATA = {
           "teachers": 39,
           "attended": 1,
           "certified": 4,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -8682,7 +8682,7 @@ const KVS_DATA = {
           "teachers": 35,
           "attended": 6,
           "certified": 12,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 5
         },
@@ -8702,7 +8702,7 @@ const KVS_DATA = {
           "teachers": 32,
           "attended": 11,
           "certified": 13,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -8712,7 +8712,7 @@ const KVS_DATA = {
           "teachers": 32,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8752,7 +8752,7 @@ const KVS_DATA = {
           "teachers": 29,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8812,7 +8812,7 @@ const KVS_DATA = {
           "teachers": 27,
           "attended": 0,
           "certified": 6,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -8822,7 +8822,7 @@ const KVS_DATA = {
           "teachers": 27,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8862,7 +8862,7 @@ const KVS_DATA = {
           "teachers": 24,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8872,7 +8872,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 0,
           "certified": 3,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -8912,7 +8912,7 @@ const KVS_DATA = {
           "teachers": 21,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -8952,7 +8952,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 6,
           "certified": 4,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -8962,7 +8962,7 @@ const KVS_DATA = {
           "teachers": 17,
           "attended": 0,
           "certified": 0,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -9035,10 +9035,10 @@ const KVS_DATA = {
       "cpdAttended": 562,
       "cpdCertified": 177,
       "bootcampCount": 16,
-      "m1Schools": 28,
-      "m2Schools": 22,
-      "m3Schools": 25,
-      "m4Schools": 13,
+      "m1Schools": 30,
+      "m2Schools": 30,
+      "m3Schools": 26,
+      "m4Schools": 23,
       "kvs": [
         {
           "code": 1732,
@@ -9096,7 +9096,7 @@ const KVS_DATA = {
           "teachers": 94,
           "attended": 0,
           "certified": 0,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -9116,7 +9116,7 @@ const KVS_DATA = {
           "teachers": 87,
           "attended": 1,
           "certified": 8,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -9136,7 +9136,7 @@ const KVS_DATA = {
           "teachers": 81,
           "attended": 42,
           "certified": 24,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -9186,7 +9186,7 @@ const KVS_DATA = {
           "teachers": 69,
           "attended": 22,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -9246,7 +9246,7 @@ const KVS_DATA = {
           "teachers": 60,
           "attended": 3,
           "certified": 1,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -9306,7 +9306,7 @@ const KVS_DATA = {
           "teachers": 49,
           "attended": 23,
           "certified": 2,
-          "stage": "Enrolled",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -9346,7 +9346,7 @@ const KVS_DATA = {
           "teachers": 44,
           "attended": 3,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 1
         },
@@ -9366,7 +9366,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 2,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -9386,7 +9386,7 @@ const KVS_DATA = {
           "teachers": 25,
           "attended": 6,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -9456,7 +9456,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 24,
           "certified": 4,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -9476,7 +9476,7 @@ const KVS_DATA = {
           "teachers": 16,
           "attended": 7,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -9486,7 +9486,7 @@ const KVS_DATA = {
           "teachers": 13,
           "attended": 3,
           "certified": 0,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -9529,9 +9529,9 @@ const KVS_DATA = {
       "cpdAttended": 217,
       "cpdCertified": 358,
       "bootcampCount": 298,
-      "m1Schools": 12,
-      "m2Schools": 0,
-      "m3Schools": 0,
+      "m1Schools": 13,
+      "m2Schools": 10,
+      "m3Schools": 8,
       "m4Schools": 0,
       "kvs": [
         {
@@ -9580,7 +9580,7 @@ const KVS_DATA = {
           "teachers": 88,
           "attended": 21,
           "certified": 28,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -9590,7 +9590,7 @@ const KVS_DATA = {
           "teachers": 86,
           "attended": 2,
           "certified": 4,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 3
         },
@@ -9690,7 +9690,7 @@ const KVS_DATA = {
           "teachers": 75,
           "attended": 3,
           "certified": 4,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -9700,7 +9700,7 @@ const KVS_DATA = {
           "teachers": 72,
           "attended": 37,
           "certified": 8,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -9710,7 +9710,7 @@ const KVS_DATA = {
           "teachers": 72,
           "attended": 0,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M1: Design Thinking",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -9750,7 +9750,7 @@ const KVS_DATA = {
           "teachers": 68,
           "attended": 16,
           "certified": 19,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -9780,7 +9780,7 @@ const KVS_DATA = {
           "teachers": 66,
           "attended": 0,
           "certified": 5,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -9840,7 +9840,7 @@ const KVS_DATA = {
           "teachers": 59,
           "attended": 0,
           "certified": 1,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "C (Initiating)",
           "bootcamp": 0
         },
@@ -9850,7 +9850,7 @@ const KVS_DATA = {
           "teachers": 58,
           "attended": 5,
           "certified": 16,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -9870,7 +9870,7 @@ const KVS_DATA = {
           "teachers": 57,
           "attended": 29,
           "certified": 29,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -9880,7 +9880,7 @@ const KVS_DATA = {
           "teachers": 56,
           "attended": 3,
           "certified": 5,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -10040,7 +10040,7 @@ const KVS_DATA = {
           "teachers": 39,
           "attended": 1,
           "certified": 3,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -10060,7 +10060,7 @@ const KVS_DATA = {
           "teachers": 38,
           "attended": 0,
           "certified": 2,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -10070,7 +10070,7 @@ const KVS_DATA = {
           "teachers": 38,
           "attended": 0,
           "certified": 3,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -10170,7 +10170,7 @@ const KVS_DATA = {
           "teachers": 14,
           "attended": 0,
           "certified": 3,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -10707,9 +10707,9 @@ const KVS_DATA = {
       "cpdAttended": 110,
       "cpdCertified": 456,
       "bootcampCount": 4,
-      "m1Schools": 8,
-      "m2Schools": 0,
-      "m3Schools": 0,
+      "m1Schools": 9,
+      "m2Schools": 5,
+      "m3Schools": 6,
       "m4Schools": 0,
       "kvs": [
         {
@@ -10738,7 +10738,7 @@ const KVS_DATA = {
           "teachers": 71,
           "attended": 9,
           "certified": 8,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -10768,7 +10768,7 @@ const KVS_DATA = {
           "teachers": 59,
           "attended": 5,
           "certified": 10,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -10778,7 +10778,7 @@ const KVS_DATA = {
           "teachers": 59,
           "attended": 1,
           "certified": 5,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -10808,7 +10808,7 @@ const KVS_DATA = {
           "teachers": 56,
           "attended": 2,
           "certified": 17,
-          "stage": "Enrolled",
+          "stage": "M2: Curriculum Active",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -10938,7 +10938,7 @@ const KVS_DATA = {
           "teachers": 34,
           "attended": 1,
           "certified": 8,
-          "stage": "M1: Design Thinking",
+          "stage": "M2: Curriculum Active",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -10968,7 +10968,7 @@ const KVS_DATA = {
           "teachers": 32,
           "attended": 0,
           "certified": 3,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -11008,7 +11008,7 @@ const KVS_DATA = {
           "teachers": 29,
           "attended": 1,
           "certified": 10,
-          "stage": "M1: Design Thinking",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11038,7 +11038,7 @@ const KVS_DATA = {
           "teachers": 25,
           "attended": 2,
           "certified": 7,
-          "stage": "Enrolled",
+          "stage": "M3: Student Projects",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -11093,8 +11093,8 @@ const KVS_DATA = {
       "bootcampCount": 0,
       "m1Schools": 36,
       "m2Schools": 15,
-      "m3Schools": 7,
-      "m4Schools": 0,
+      "m3Schools": 8,
+      "m4Schools": 8,
       "kvs": [
         {
           "code": 1184,
@@ -11132,7 +11132,7 @@ const KVS_DATA = {
           "teachers": 65,
           "attended": 10,
           "certified": 36,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11192,7 +11192,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 7,
           "certified": 22,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11202,7 +11202,7 @@ const KVS_DATA = {
           "teachers": 42,
           "attended": 20,
           "certified": 70,
-          "stage": "M2: Curriculum Active",
+          "stage": "M3: Student Projects",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11282,7 +11282,7 @@ const KVS_DATA = {
           "teachers": 33,
           "attended": 23,
           "certified": 23,
-          "stage": "M2: Curriculum Active",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11302,7 +11302,7 @@ const KVS_DATA = {
           "teachers": 29,
           "attended": 1,
           "certified": 8,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A (Advanced)",
           "bootcamp": 0
         },
@@ -11342,7 +11342,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 28,
           "certified": 46,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11362,7 +11362,7 @@ const KVS_DATA = {
           "teachers": 23,
           "attended": 15,
           "certified": 50,
-          "stage": "M1: Design Thinking",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11412,7 +11412,7 @@ const KVS_DATA = {
           "teachers": 20,
           "attended": 2,
           "certified": 14,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "A+ (Exemplary)",
           "bootcamp": 0
         },
@@ -11442,7 +11442,7 @@ const KVS_DATA = {
           "teachers": 18,
           "attended": 5,
           "certified": 2,
-          "stage": "M3: Student Projects",
+          "stage": "M4: Gallery Showcase",
           "rating": "B (Active)",
           "bootcamp": 0
         },
@@ -12643,81 +12643,81 @@ const KVS_DATA = {
   ],
   "SCHOOLS": {
     "2513": {
-  "code": 2513,
-  "name": "DEHRADUN (REGIONAL)",
-  "region": "Dehradun",
-  "totalTeachers": 30,
-  "dcais": {
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  "bootcamp": [],
-  "attendedCount": 0,
-  "certifiedCount": 0,
-  "bootcampCount": 0,
-  "dcaisStage": "Enrolled",
-  "rating": "C (Initiating)",
-  "roster": []
-},
+      "code": 2513,
+      "name": "DEHRADUN (REGIONAL)",
+      "region": "Dehradun",
+      "totalTeachers": 30,
+      "dcais": {
+        "m1": "No",
+        "m2": "No",
+        "m3": "No",
+        "m4": "No"
+      },
+      "bootcamp": [],
+      "attendedCount": 0,
+      "certifiedCount": 0,
+      "bootcampCount": 0,
+      "dcaisStage": "Enrolled",
+      "rating": "C (Initiating)",
+      "roster": []
+    },
     "2492": {
-  "code": 2492,
-  "name": "BAIRUGANIPALLE",
-  "region": "Hyderabad",
-  "totalTeachers": 28,
-  "dcais": {
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  "bootcamp": [],
-  "attendedCount": 0,
-  "certifiedCount": 0,
-  "bootcampCount": 0,
-  "dcaisStage": "Enrolled",
-  "rating": "C (Initiating)",
-  "roster": []
-},
+      "code": 2492,
+      "name": "BAIRUGANIPALLE",
+      "region": "Hyderabad",
+      "totalTeachers": 28,
+      "dcais": {
+        "m1": "No",
+        "m2": "No",
+        "m3": "No",
+        "m4": "No"
+      },
+      "bootcamp": [],
+      "attendedCount": 0,
+      "certifiedCount": 0,
+      "bootcampCount": 0,
+      "dcaisStage": "Enrolled",
+      "rating": "C (Initiating)",
+      "roster": []
+    },
     "1109": {
-  "code": 1109,
-  "name": "HOSHANGABAD",
-  "region": "Bhopal",
-  "totalTeachers": 38,
-  "dcais": {
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  "bootcamp": [],
-  "attendedCount": 1,
-  "certifiedCount": 0,
-  "bootcampCount": 0,
-  "dcaisStage": "M2: Curriculum Active",
-  "rating": "B (Active)",
-  "roster": []
-},
+      "code": 1109,
+      "name": "HOSHANGABAD",
+      "region": "Bhopal",
+      "totalTeachers": 38,
+      "dcais": {
+        "m1": "Yes",
+        "m2": "Yes",
+        "m3": "Yes",
+        "m4": "No"
+      },
+      "bootcamp": [],
+      "attendedCount": 1,
+      "certifiedCount": 0,
+      "bootcampCount": 0,
+      "dcaisStage": "M3: Student Projects",
+      "rating": "B (Active)",
+      "roster": []
+    },
     "1093": {
-  "code": 1093,
-  "name": "NO. 2 BHOPAL",
-  "region": "Bhopal",
-  "totalTeachers": 42,
-  "dcais": {
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  "bootcamp": [],
-  "attendedCount": 1,
-  "certifiedCount": 0,
-  "bootcampCount": 0,
-  "dcaisStage": "M1: Orientation",
-  "rating": "B (Active)",
-  "roster": []
-},
+      "code": 1093,
+      "name": "NO. 2 BHOPAL",
+      "region": "Bhopal",
+      "totalTeachers": 42,
+      "dcais": {
+        "m1": "Yes",
+        "m2": "No",
+        "m3": "No",
+        "m4": "No"
+      },
+      "bootcamp": [],
+      "attendedCount": 1,
+      "certifiedCount": 0,
+      "bootcampCount": 0,
+      "dcaisStage": "M1: Design Thinking",
+      "rating": "B (Active)",
+      "roster": []
+    },
     "1001": {
       "code": 1001,
       "name": "AHMEDABAD SAC",
@@ -12725,8 +12725,8 @@ const KVS_DATA = {
       "totalTeachers": 52,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -13265,8 +13265,8 @@ const KVS_DATA = {
       "totalTeachers": 106,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -14360,15 +14360,15 @@ const KVS_DATA = {
       "totalTeachers": 61,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 61,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -14990,8 +14990,8 @@ const KVS_DATA = {
       "totalTeachers": 123,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -16240,8 +16240,8 @@ const KVS_DATA = {
       "totalTeachers": 32,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -16580,8 +16580,8 @@ const KVS_DATA = {
       "totalTeachers": 18,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -16780,8 +16780,8 @@ const KVS_DATA = {
       "totalTeachers": 93,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -17787,8 +17787,8 @@ const KVS_DATA = {
       "totalTeachers": 147,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -17810,7 +17810,7 @@ const KVS_DATA = {
       "attendedCount": 147,
       "certifiedCount": 93,
       "bootcampCount": 2,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -19292,8 +19292,8 @@ const KVS_DATA = {
       "totalTeachers": 52,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -19896,8 +19896,8 @@ const KVS_DATA = {
       "totalTeachers": 25,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -19954,7 +19954,7 @@ const KVS_DATA = {
       "attendedCount": 25,
       "certifiedCount": 11,
       "bootcampCount": 7,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -20216,8 +20216,8 @@ const KVS_DATA = {
       "totalTeachers": 31,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -20546,15 +20546,15 @@ const KVS_DATA = {
       "totalTeachers": 20,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 20,
       "certifiedCount": 9,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -20765,9 +20765,9 @@ const KVS_DATA = {
       "region": "Ahmedabad",
       "totalTeachers": 19,
       "dcais": {
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m1": "Yes",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -20782,7 +20782,7 @@ const KVS_DATA = {
       "attendedCount": 19,
       "certifiedCount": 1,
       "bootcampCount": 1,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -20984,15 +20984,15 @@ const KVS_DATA = {
       "totalTeachers": 34,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 34,
       "certifiedCount": 9,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -21344,8 +21344,8 @@ const KVS_DATA = {
       "totalTeachers": 43,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -21794,8 +21794,8 @@ const KVS_DATA = {
       "totalTeachers": 30,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -22114,8 +22114,8 @@ const KVS_DATA = {
       "totalTeachers": 20,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -22334,8 +22334,8 @@ const KVS_DATA = {
       "totalTeachers": 22,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -22574,15 +22574,15 @@ const KVS_DATA = {
       "totalTeachers": 7,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 7,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -22663,16 +22663,16 @@ const KVS_DATA = {
       "region": "Ahmedabad",
       "totalTeachers": 15,
       "dcais": {
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m1": "Yes",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 15,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -22834,8 +22834,8 @@ const KVS_DATA = {
       "totalTeachers": 54,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -23394,8 +23394,8 @@ const KVS_DATA = {
       "totalTeachers": 27,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -23684,8 +23684,8 @@ const KVS_DATA = {
       "totalTeachers": 72,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -24424,8 +24424,8 @@ const KVS_DATA = {
       "totalTeachers": 57,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -25022,8 +25022,8 @@ const KVS_DATA = {
       "totalTeachers": 18,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -25222,8 +25222,8 @@ const KVS_DATA = {
       "totalTeachers": 23,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -25472,8 +25472,8 @@ const KVS_DATA = {
       "totalTeachers": 27,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -25762,8 +25762,8 @@ const KVS_DATA = {
       "totalTeachers": 36,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -26142,8 +26142,8 @@ const KVS_DATA = {
       "totalTeachers": 42,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -26582,8 +26582,8 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -26772,8 +26772,8 @@ const KVS_DATA = {
       "totalTeachers": 33,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -27122,15 +27122,15 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 38,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -27522,15 +27522,15 @@ const KVS_DATA = {
       "totalTeachers": 109,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 109,
       "certifiedCount": 90,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -27714,7 +27714,7 @@ const KVS_DATA = {
           "d": "07-08-2025"
         },
         {
-          "n": "\u0930\u093e\u092e \u0928\u093f\u0935\u093e\u0938 \u092e\u093e\u0932\u0940",
+          "n": "राम निवास माली",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -28632,8 +28632,8 @@ const KVS_DATA = {
       "totalTeachers": 35,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -29002,15 +29002,15 @@ const KVS_DATA = {
       "totalTeachers": 46,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 46,
       "certifiedCount": 13,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -29482,8 +29482,8 @@ const KVS_DATA = {
       "totalTeachers": 40,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -29902,8 +29902,8 @@ const KVS_DATA = {
       "totalTeachers": 129,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -31212,8 +31212,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -31262,8 +31262,8 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -31394,7 +31394,7 @@ const KVS_DATA = {
           "d": "07-08-2025"
         },
         {
-          "n": "\u0936\u094d\u0930\u0940 \u0938\u0941\u0930\u0947\u0936 \u091a\u0902\u0926 \u0936\u0930\u094d\u092e\u093e",
+          "n": "श्री सुरेश चंद शर्मा",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -31522,15 +31522,15 @@ const KVS_DATA = {
       "totalTeachers": 18,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 18,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "B (Active)",
       "roster": [
         {
@@ -31722,15 +31722,15 @@ const KVS_DATA = {
       "totalTeachers": 20,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 20,
       "certifiedCount": 7,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -31942,15 +31942,15 @@ const KVS_DATA = {
       "totalTeachers": 20,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 20,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -32162,8 +32162,8 @@ const KVS_DATA = {
       "totalTeachers": 47,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -32653,8 +32653,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -32696,7 +32696,7 @@ const KVS_DATA = {
       "attendedCount": 44,
       "certifiedCount": 8,
       "bootcampCount": 5,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -33147,10 +33147,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 65,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -33388,7 +33388,7 @@ const KVS_DATA = {
       "attendedCount": 65,
       "certifiedCount": 30,
       "bootcampCount": 33,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -34049,10 +34049,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 18,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -34171,7 +34171,7 @@ const KVS_DATA = {
       "attendedCount": 18,
       "certifiedCount": 5,
       "bootcampCount": 16,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -34362,10 +34362,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 50,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -34876,7 +34876,7 @@ const KVS_DATA = {
       "attendedCount": 50,
       "certifiedCount": 25,
       "bootcampCount": 72,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -35390,7 +35390,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 55,
@@ -35880,7 +35880,7 @@ const KVS_DATA = {
           "d": "20-01-2026"
         },
         {
-          "n": "\u0916\u0947\u092e \u091a\u0928\u094d\u0926",
+          "n": "खेम चन्द",
           "e": "",
           "c": "TGT",
           "s": "HIndi & Sanskrit",
@@ -35960,7 +35960,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -36345,7 +36345,7 @@ const KVS_DATA = {
       "attendedCount": 79,
       "certifiedCount": 9,
       "bootcampCount": 54,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -37146,10 +37146,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 91,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -38547,9 +38547,9 @@ const KVS_DATA = {
       "totalTeachers": 91,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -38661,7 +38661,7 @@ const KVS_DATA = {
       "attendedCount": 91,
       "certifiedCount": 58,
       "bootcampCount": 15,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -39584,8 +39584,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -39634,7 +39634,7 @@ const KVS_DATA = {
       "attendedCount": 78,
       "certifiedCount": 64,
       "bootcampCount": 6,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -40428,7 +40428,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -41151,7 +41151,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -41648,10 +41648,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 50,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -41679,7 +41679,7 @@ const KVS_DATA = {
       "attendedCount": 50,
       "certifiedCount": 12,
       "bootcampCount": 3,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -42193,7 +42193,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -42664,7 +42664,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 74,
@@ -43424,7 +43424,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -43521,16 +43521,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 11,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 11,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "B (Active)",
       "roster": [
         {
@@ -43651,10 +43651,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 23,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -43668,7 +43668,7 @@ const KVS_DATA = {
       "attendedCount": 23,
       "certifiedCount": 11,
       "bootcampCount": 1,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -43909,10 +43909,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 56,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 56,
@@ -44492,7 +44492,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 48,
@@ -45869,16 +45869,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 38,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 38,
       "certifiedCount": 8,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -46270,8 +46270,8 @@ const KVS_DATA = {
       "totalTeachers": 49,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -46780,15 +46780,15 @@ const KVS_DATA = {
       "totalTeachers": 46,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 46,
       "certifiedCount": 24,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -47260,8 +47260,8 @@ const KVS_DATA = {
       "totalTeachers": 10,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -47380,15 +47380,15 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 38,
       "certifiedCount": 8,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -47780,15 +47780,15 @@ const KVS_DATA = {
       "totalTeachers": 67,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 67,
       "certifiedCount": 28,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -48469,16 +48469,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 40,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
       "certifiedCount": 20,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -48889,10 +48889,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 23,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 23,
@@ -49142,7 +49142,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -49169,16 +49169,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 76,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 76,
       "certifiedCount": 71,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -49949,10 +49949,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 50,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 50,
@@ -50292,7 +50292,7 @@ const KVS_DATA = {
           "d": "07-04-2025"
         },
         {
-          "n": "\u092f\u0936\u0935\u0902\u0924 \u0915\u0941\u092e\u093e\u0930 \u0915\u0947\u0936\u0930\u0940",
+          "n": "यशवंत कुमार केशरी",
           "e": "",
           "c": "PGT",
           "s": "Hindi",
@@ -50469,10 +50469,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 106,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 106,
@@ -51742,13 +51742,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 18,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -51939,16 +51939,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 32,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 32,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -52280,15 +52280,15 @@ const KVS_DATA = {
       "totalTeachers": 64,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 64,
       "certifiedCount": 29,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -53129,10 +53129,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 34,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -53146,7 +53146,7 @@ const KVS_DATA = {
       "attendedCount": 34,
       "certifiedCount": 21,
       "bootcampCount": 1,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -53500,7 +53500,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -53529,14 +53529,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 50,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -54050,7 +54050,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -54128,8 +54128,8 @@ const KVS_DATA = {
       "totalTeachers": 75,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -54908,7 +54908,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -55098,7 +55098,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 11,
@@ -55228,7 +55228,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 26,
@@ -55508,7 +55508,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -55568,7 +55568,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
@@ -55988,7 +55988,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 24,
@@ -56246,15 +56246,15 @@ const KVS_DATA = {
       "totalTeachers": 134,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 134,
       "certifiedCount": 46,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -57606,8 +57606,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -57648,7 +57648,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 49,
@@ -58098,7 +58098,7 @@ const KVS_DATA = {
           "d": "19-08-2026"
         },
         {
-          "n": "\u0917\u0940\u0917\u093e \u0930\u093e\u092e",
+          "n": "गीगा राम",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -58156,8 +58156,8 @@ const KVS_DATA = {
       "totalTeachers": 30,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -58478,7 +58478,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -58507,8 +58507,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -58529,7 +58529,7 @@ const KVS_DATA = {
       "attendedCount": 21,
       "certifiedCount": 0,
       "bootcampCount": 2,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -58753,7 +58753,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -58821,7 +58821,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 34,
@@ -59181,7 +59181,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 28,
@@ -59480,14 +59480,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 14,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -59641,7 +59641,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 84,
@@ -60501,7 +60501,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -60601,7 +60601,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 138,
@@ -61041,7 +61041,7 @@ const KVS_DATA = {
           "d": "18-11-2025"
         },
         {
-          "n": "Ravindra \u0938\u093f\u0902\u0939 Makkad",
+          "n": "Ravindra सिंह Makkad",
           "e": "",
           "c": "TGT",
           "s": "Maths",
@@ -61311,7 +61311,7 @@ const KVS_DATA = {
           "d": "20-05-2026"
         },
         {
-          "n": "\u0938\u0941\u0928\u0940\u0932 \u0915\u0941\u092e\u093e\u0930",
+          "n": "सुनील कुमार",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -61531,7 +61531,7 @@ const KVS_DATA = {
           "d": "20-05-2026"
         },
         {
-          "n": "\u0938\u0941\u0930\u0947\u0936 \u0915\u0941\u092e\u093e\u0930 \u092a\u091f\u0947\u0932",
+          "n": "सुरेश कुमार पटेल",
           "e": "",
           "c": "PRT",
           "s": "Maths",
@@ -62001,7 +62001,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 33,
@@ -62351,7 +62351,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 5,
@@ -62420,14 +62420,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -62839,8 +62839,8 @@ const KVS_DATA = {
       "totalTeachers": 26,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -63120,14 +63120,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 9,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -63231,7 +63231,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 114,
@@ -64391,7 +64391,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -64491,13 +64491,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 20,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -64711,7 +64711,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -64847,8 +64847,8 @@ const KVS_DATA = {
       "totalTeachers": 13,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -64997,8 +64997,8 @@ const KVS_DATA = {
       "totalTeachers": 73,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -65747,8 +65747,8 @@ const KVS_DATA = {
       "totalTeachers": 36,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -66127,8 +66127,8 @@ const KVS_DATA = {
       "totalTeachers": 51,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -66659,7 +66659,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -66949,7 +66949,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 14,
@@ -67109,7 +67109,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -67337,8 +67337,8 @@ const KVS_DATA = {
       "totalTeachers": 19,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -67547,9 +67547,9 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -67577,8 +67577,8 @@ const KVS_DATA = {
       "totalTeachers": 16,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -68077,9 +68077,9 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -68093,7 +68093,7 @@ const KVS_DATA = {
       "attendedCount": 17,
       "certifiedCount": 5,
       "bootcampCount": 1,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -68277,7 +68277,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -68486,14 +68486,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -68667,7 +68667,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -68697,7 +68697,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -68711,7 +68711,7 @@ const KVS_DATA = {
       "attendedCount": 24,
       "certifiedCount": 1,
       "bootcampCount": 1,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -68965,7 +68965,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 24,
@@ -69225,13 +69225,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -75932,7 +75932,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 99,
@@ -76942,7 +76942,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 37,
@@ -77332,7 +77332,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 23,
@@ -78342,7 +78342,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 146,
@@ -79822,7 +79822,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 34,
@@ -80642,7 +80642,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 53,
@@ -81192,7 +81192,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 18,
@@ -81642,7 +81642,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 84,
@@ -82552,13 +82552,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 61,
       "certifiedCount": 38,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -84652,13 +84652,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 87,
       "certifiedCount": 61,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -85542,7 +85542,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 90,
@@ -86562,13 +86562,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 61,
       "certifiedCount": 40,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -88732,7 +88732,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 18,
@@ -88932,7 +88932,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -89112,7 +89112,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 25,
@@ -89382,7 +89382,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 76,
@@ -90162,7 +90162,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 35,
@@ -90532,7 +90532,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 65,
@@ -91202,7 +91202,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 49,
@@ -91712,7 +91712,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 128,
@@ -93012,7 +93012,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
@@ -93742,13 +93742,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 73,
       "certifiedCount": 57,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -95402,7 +95402,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -95631,14 +95631,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 82,
       "certifiedCount": 65,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -96470,15 +96470,15 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 24,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -96730,15 +96730,15 @@ const KVS_DATA = {
       "totalTeachers": 19,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 19,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -96940,15 +96940,15 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 3,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -96990,15 +96990,15 @@ const KVS_DATA = {
       "totalTeachers": 36,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 36,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -97370,8 +97370,8 @@ const KVS_DATA = {
       "totalTeachers": 6,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -97450,8 +97450,8 @@ const KVS_DATA = {
       "totalTeachers": 57,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -98040,8 +98040,8 @@ const KVS_DATA = {
       "totalTeachers": 11,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -98170,15 +98170,15 @@ const KVS_DATA = {
       "totalTeachers": 60,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 60,
       "certifiedCount": 23,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -98790,8 +98790,8 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -98850,8 +98850,8 @@ const KVS_DATA = {
       "totalTeachers": 9,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -98960,8 +98960,8 @@ const KVS_DATA = {
       "totalTeachers": 7,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -99050,8 +99050,8 @@ const KVS_DATA = {
       "totalTeachers": 44,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -99510,8 +99510,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -99560,8 +99560,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -99600,15 +99600,15 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 4,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -99660,8 +99660,8 @@ const KVS_DATA = {
       "totalTeachers": 147,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -101150,8 +101150,8 @@ const KVS_DATA = {
       "totalTeachers": 29,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -101390,7 +101390,7 @@ const KVS_DATA = {
           "d": "19-11-2025"
         },
         {
-          "n": "Gulab \u091a\u0928\u094d\u0926\u0928 Meena",
+          "n": "Gulab चन्दन Meena",
           "e": "",
           "c": "PGT",
           "s": "Hindi",
@@ -101608,8 +101608,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -102555,8 +102555,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -102635,8 +102635,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -102665,8 +102665,8 @@ const KVS_DATA = {
       "totalTeachers": 14,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -102825,8 +102825,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -102875,8 +102875,8 @@ const KVS_DATA = {
       "totalTeachers": 51,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -103959,8 +103959,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -104413,8 +104413,8 @@ const KVS_DATA = {
       "totalTeachers": 13,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -104563,8 +104563,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -104603,8 +104603,8 @@ const KVS_DATA = {
       "totalTeachers": 39,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -105013,8 +105013,8 @@ const KVS_DATA = {
       "totalTeachers": 33,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -105363,8 +105363,8 @@ const KVS_DATA = {
       "totalTeachers": 16,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -105543,8 +105543,8 @@ const KVS_DATA = {
       "totalTeachers": 40,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -105573,7 +105573,7 @@ const KVS_DATA = {
       "attendedCount": 40,
       "certifiedCount": 5,
       "bootcampCount": 3,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -105985,8 +105985,8 @@ const KVS_DATA = {
       "totalTeachers": 9,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -106094,16 +106094,16 @@ const KVS_DATA = {
       "region": "Mumbai",
       "totalTeachers": 2,
       "dcais": {
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m1": "Yes",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 2,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -106135,15 +106135,15 @@ const KVS_DATA = {
       "totalTeachers": 56,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 56,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -106715,8 +106715,8 @@ const KVS_DATA = {
       "totalTeachers": 9,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -106825,8 +106825,8 @@ const KVS_DATA = {
       "totalTeachers": 15,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -106995,8 +106995,8 @@ const KVS_DATA = {
       "totalTeachers": 15,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -107165,8 +107165,8 @@ const KVS_DATA = {
       "totalTeachers": 22,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -107405,8 +107405,8 @@ const KVS_DATA = {
       "totalTeachers": 21,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -107635,8 +107635,8 @@ const KVS_DATA = {
       "totalTeachers": 31,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -107965,8 +107965,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -107995,8 +107995,8 @@ const KVS_DATA = {
       "totalTeachers": 13,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108145,8 +108145,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108175,8 +108175,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108205,15 +108205,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -108235,8 +108235,8 @@ const KVS_DATA = {
       "totalTeachers": 11,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -108251,7 +108251,7 @@ const KVS_DATA = {
       "attendedCount": 11,
       "certifiedCount": 5,
       "bootcampCount": 1,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -108373,8 +108373,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108403,8 +108403,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108433,8 +108433,8 @@ const KVS_DATA = {
       "totalTeachers": 10,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108553,8 +108553,8 @@ const KVS_DATA = {
       "totalTeachers": 14,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108713,8 +108713,8 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -108773,15 +108773,15 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 4,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -108833,15 +108833,15 @@ const KVS_DATA = {
       "totalTeachers": 43,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 43,
       "certifiedCount": 18,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -109283,8 +109283,8 @@ const KVS_DATA = {
       "totalTeachers": 30,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -109603,15 +109603,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -109633,15 +109633,15 @@ const KVS_DATA = {
       "totalTeachers": 16,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 16,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -109813,8 +109813,8 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -109873,8 +109873,8 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -109933,8 +109933,8 @@ const KVS_DATA = {
       "totalTeachers": 8,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -110041,8 +110041,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -110081,15 +110081,15 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 4,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -110141,8 +110141,8 @@ const KVS_DATA = {
       "totalTeachers": 13,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -110291,8 +110291,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -110321,8 +110321,8 @@ const KVS_DATA = {
       "totalTeachers": 66,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -111001,15 +111001,15 @@ const KVS_DATA = {
       "totalTeachers": 5,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -111071,15 +111071,15 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 38,
       "certifiedCount": 20,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -111471,15 +111471,15 @@ const KVS_DATA = {
       "totalTeachers": 37,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 37,
       "certifiedCount": 15,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -111603,7 +111603,7 @@ const KVS_DATA = {
           "d": "22-04-2025"
         },
         {
-          "n": "\u092e\u0941\u0915\u0940\u0928 \u0916\u093e\u0928",
+          "n": "मुकीन खान",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -111861,15 +111861,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -111891,15 +111891,15 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 38,
       "certifiedCount": 33,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -112291,8 +112291,8 @@ const KVS_DATA = {
       "totalTeachers": 7,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -112381,8 +112381,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -112431,8 +112431,8 @@ const KVS_DATA = {
       "totalTeachers": 10,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -112636,8 +112636,8 @@ const KVS_DATA = {
       "totalTeachers": 5,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -112743,7 +112743,7 @@ const KVS_DATA = {
       "attendedCount": 5,
       "certifiedCount": 3,
       "bootcampCount": 14,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "B (Active)",
       "roster": [
         {
@@ -112805,8 +112805,8 @@ const KVS_DATA = {
       "totalTeachers": 42,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -113316,8 +113316,8 @@ const KVS_DATA = {
       "totalTeachers": 33,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -113339,7 +113339,7 @@ const KVS_DATA = {
       "attendedCount": 33,
       "certifiedCount": 1,
       "bootcampCount": 2,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -113681,8 +113681,8 @@ const KVS_DATA = {
       "totalTeachers": 5,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -113739,7 +113739,7 @@ const KVS_DATA = {
       "attendedCount": 5,
       "certifiedCount": 1,
       "bootcampCount": 7,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -113801,8 +113801,8 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -113852,7 +113852,7 @@ const KVS_DATA = {
       "attendedCount": 24,
       "certifiedCount": 3,
       "bootcampCount": 6,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -114104,8 +114104,8 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -114148,7 +114148,7 @@ const KVS_DATA = {
       "attendedCount": 24,
       "certifiedCount": 13,
       "bootcampCount": 5,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -114400,8 +114400,8 @@ const KVS_DATA = {
       "totalTeachers": 55,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -115097,15 +115097,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -115127,15 +115127,15 @@ const KVS_DATA = {
       "totalTeachers": 7,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 7,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -115217,8 +115217,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -115257,8 +115257,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -115297,8 +115297,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -115327,8 +115327,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -115357,8 +115357,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -115416,8 +115416,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -115448,7 +115448,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 62,
@@ -116088,7 +116088,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 57,
@@ -116676,15 +116676,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -116706,15 +116706,15 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 3,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -116756,8 +116756,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -116786,8 +116786,8 @@ const KVS_DATA = {
       "totalTeachers": 80,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -117606,15 +117606,15 @@ const KVS_DATA = {
       "totalTeachers": 16,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 16,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -117788,7 +117788,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 111,
@@ -118918,13 +118918,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 86,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -119798,13 +119798,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 56,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -120378,7 +120378,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 48,
@@ -120878,7 +120878,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 29,
@@ -121185,16 +121185,16 @@ const KVS_DATA = {
       "region": "Chandigarh",
       "totalTeachers": 11,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 11,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -121318,13 +121318,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 50,
       "certifiedCount": 23,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -121408,7 +121408,7 @@ const KVS_DATA = {
           "d": "04-04-2025"
         },
         {
-          "n": "\u0915\u0947\u0936\u0930\u0940\u0932\u093e\u0932 \u0938\u094d\u0935\u093e\u092e\u0940",
+          "n": "केशरीलाल स्वामी",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -122729,9 +122729,9 @@ const KVS_DATA = {
       "totalTeachers": 19,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -122794,7 +122794,7 @@ const KVS_DATA = {
       "attendedCount": 19,
       "certifiedCount": 1,
       "bootcampCount": 8,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -122996,15 +122996,15 @@ const KVS_DATA = {
       "totalTeachers": 14,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 14,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -123158,7 +123158,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -123361,7 +123361,7 @@ const KVS_DATA = {
       "attendedCount": 34,
       "certifiedCount": 1,
       "bootcampCount": 28,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -123812,8 +123812,8 @@ const KVS_DATA = {
       "region": "Chandigarh",
       "totalTeachers": 65,
       "dcais": {
-        "m1": "No",
-        "m2": "No",
+        "m1": "Yes",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -124185,7 +124185,7 @@ const KVS_DATA = {
           "d": "21-01-2026"
         },
         {
-          "n": "\u0935\u093f\u0935\u0947\u0915 \u0915\u094c\u0902\u0921\u0932",
+          "n": "विवेक कौंडल",
           "e": "",
           "c": "TGT",
           "s": "Others",
@@ -124225,7 +124225,7 @@ const KVS_DATA = {
           "d": "21-01-2026"
         },
         {
-          "n": "\u092a\u0902\u0915\u091c \u0915\u0941\u092e\u093e\u0930",
+          "n": "पंकज कुमार",
           "e": "",
           "c": "TGT",
           "s": "Sports",
@@ -124483,7 +124483,7 @@ const KVS_DATA = {
       "totalTeachers": 12,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -125195,7 +125195,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 44,
@@ -125655,7 +125655,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -126643,13 +126643,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 62,
       "certifiedCount": 17,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -127571,7 +127571,7 @@ const KVS_DATA = {
       "totalTeachers": 92,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "No"
       },
@@ -127678,7 +127678,7 @@ const KVS_DATA = {
       "attendedCount": 92,
       "certifiedCount": 43,
       "bootcampCount": 14,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -128610,7 +128610,7 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "No"
       },
@@ -128633,7 +128633,7 @@ const KVS_DATA = {
       "attendedCount": 38,
       "certifiedCount": 23,
       "bootcampCount": 2,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -129247,7 +129247,7 @@ const KVS_DATA = {
       "totalTeachers": 34,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -129639,7 +129639,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 43,
@@ -130089,7 +130089,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 52,
@@ -130629,13 +130629,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 119,
       "certifiedCount": 31,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -132069,7 +132069,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -132415,7 +132415,7 @@ const KVS_DATA = {
       "totalTeachers": 98,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "No"
       },
@@ -134240,13 +134240,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 55,
       "certifiedCount": 16,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -134810,7 +134810,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 28,
@@ -135110,13 +135110,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 97,
       "certifiedCount": 68,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -136100,13 +136100,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 25,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -136369,14 +136369,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 54,
       "certifiedCount": 22,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -137510,7 +137510,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
@@ -137929,14 +137929,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -138350,13 +138350,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 35,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -138720,13 +138720,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 41,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -139150,7 +139150,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -140114,7 +140114,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -140163,7 +140163,7 @@ const KVS_DATA = {
       "attendedCount": 6,
       "certifiedCount": 0,
       "bootcampCount": 6,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -140234,7 +140234,7 @@ const KVS_DATA = {
       "region": "Chandigarh",
       "totalTeachers": 42,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
         "m4": "Yes"
@@ -140675,7 +140675,7 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "No"
       },
@@ -140867,7 +140867,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 43,
@@ -141317,7 +141317,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 34,
@@ -141674,10 +141674,10 @@ const KVS_DATA = {
       "region": "Gurugram",
       "totalTeachers": 39,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -141691,7 +141691,7 @@ const KVS_DATA = {
       "attendedCount": 39,
       "certifiedCount": 1,
       "bootcampCount": 1,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -142095,7 +142095,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -142285,7 +142285,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 32,
@@ -142625,7 +142625,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 66,
@@ -143305,7 +143305,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 73,
@@ -144055,7 +144055,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -144085,7 +144085,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 46,
@@ -145015,13 +145015,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 35,
       "certifiedCount": 10,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -145385,13 +145385,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -145413,15 +145413,15 @@ const KVS_DATA = {
       "totalTeachers": 63,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 63,
       "certifiedCount": 13,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -146063,7 +146063,7 @@ const KVS_DATA = {
       "totalTeachers": 26,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "Yes"
       },
@@ -146755,13 +146755,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 3,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -147673,9 +147673,9 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -148451,7 +148451,7 @@ const KVS_DATA = {
       "rating": "B (Active)",
       "roster": [
         {
-          "n": "\u200carchana Singh Dangi",
+          "n": "‌archana Singh Dangi",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -149608,7 +149608,7 @@ const KVS_DATA = {
           "d": "10-10-2025"
         },
         {
-          "n": "Poonam \u0909\u0928\u093f\u092f\u093e\u0932",
+          "n": "Poonam उनियाल",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -151508,13 +151508,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 18,
       "certifiedCount": 8,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -152707,7 +152707,7 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
+        "m3": "Yes",
         "m4": "Yes"
       },
       "bootcamp": [],
@@ -152808,7 +152808,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 26,
@@ -153088,7 +153088,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 56,
@@ -153666,15 +153666,15 @@ const KVS_DATA = {
       "totalTeachers": 96,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 96,
       "certifiedCount": 24,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -154648,7 +154648,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 9,
@@ -154928,7 +154928,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -155208,13 +155208,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 29,
       "certifiedCount": 13,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -155685,14 +155685,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 11,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -157184,15 +157184,15 @@ const KVS_DATA = {
       "totalTeachers": 69,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m2": "Yes",
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 69,
       "certifiedCount": 41,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -158006,13 +158006,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 40,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -158423,7 +158423,7 @@ const KVS_DATA = {
       "region": "Dehradun",
       "totalTeachers": 23,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
         "m4": "No"
@@ -158786,7 +158786,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -158836,7 +158836,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -162334,7 +162334,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -162544,7 +162544,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -162923,7 +162923,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -163181,7 +163181,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 99,
@@ -164191,7 +164191,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -164275,10 +164275,10 @@ const KVS_DATA = {
       "region": "Agra",
       "totalTeachers": 35,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -164880,7 +164880,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -165715,8 +165715,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -165737,7 +165737,7 @@ const KVS_DATA = {
       "attendedCount": 73,
       "certifiedCount": 0,
       "bootcampCount": 2,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -167435,8 +167435,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "No",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -167667,7 +167667,7 @@ const KVS_DATA = {
       "attendedCount": 43,
       "certifiedCount": 1,
       "bootcampCount": 32,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -168110,8 +168110,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -168153,7 +168153,7 @@ const KVS_DATA = {
       "attendedCount": 6,
       "certifiedCount": 1,
       "bootcampCount": 5,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -168227,7 +168227,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 74,
@@ -168987,7 +168987,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -169001,7 +169001,7 @@ const KVS_DATA = {
       "attendedCount": 18,
       "certifiedCount": 5,
       "bootcampCount": 1,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -169195,7 +169195,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -169595,7 +169595,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -169695,7 +169695,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 36,
@@ -171535,7 +171535,7 @@ const KVS_DATA = {
           "d": "13/03/2026"
         },
         {
-          "n": "\u092a\u094d\u0930\u0926\u0940\u092a \u0915\u0941\u092e\u093e\u0930",
+          "n": "प्रदीप कुमार",
           "e": "CCABARPETA@GMAIL.COM",
           "c": "PRT",
           "s": "General",
@@ -191024,13 +191024,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 21,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -191254,7 +191254,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -191314,13 +191314,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 14,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -191474,7 +191474,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 22,
@@ -191714,7 +191714,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -191744,7 +191744,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -191844,7 +191844,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -191871,10 +191871,10 @@ const KVS_DATA = {
       "region": "Hyderabad",
       "totalTeachers": 56,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 56,
@@ -192364,7 +192364,7 @@ const KVS_DATA = {
           "d": "09-07-2025"
         },
         {
-          "n": "Khush\u00ed Vaishnav",
+          "n": "Khushí Vaishnav",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -192454,7 +192454,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -193020,7 +193020,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -193200,7 +193200,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -193299,14 +193299,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -193350,13 +193350,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 48,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -193849,14 +193849,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 9,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -193960,7 +193960,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -194708,7 +194708,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 7,
@@ -194798,7 +194798,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 52,
@@ -195018,7 +195018,7 @@ const KVS_DATA = {
           "d": "28-04-2025"
         },
         {
-          "n": "\u0917\u0923\u0947\u0936 \u0930\u093e\u0935",
+          "n": "गणेश राव",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -195338,7 +195338,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -195936,7 +195936,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 30,
@@ -196255,14 +196255,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -196286,7 +196286,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 10,
@@ -196406,7 +196406,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -196478,7 +196478,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 10,
@@ -196598,7 +196598,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 25,
@@ -196865,10 +196865,10 @@ const KVS_DATA = {
       "region": "Hyderabad",
       "totalTeachers": 2,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -196908,13 +196908,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 56,
       "certifiedCount": 26,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -197488,7 +197488,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -197518,7 +197518,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 11,
@@ -197646,15 +197646,15 @@ const KVS_DATA = {
       "totalTeachers": 15,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m2": "Yes",
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 15,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -197818,7 +197818,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -197848,13 +197848,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 2,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -197888,7 +197888,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -197948,7 +197948,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -198338,7 +198338,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 52,
@@ -198878,7 +198878,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 30,
@@ -199198,7 +199198,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 39,
@@ -199605,10 +199605,10 @@ const KVS_DATA = {
       "region": "Hyderabad",
       "totalTeachers": 25,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 25,
@@ -199878,7 +199878,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -200058,7 +200058,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 37,
@@ -200448,7 +200448,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 22,
@@ -200688,7 +200688,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -200896,8 +200896,8 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -201296,8 +201296,8 @@ const KVS_DATA = {
       "totalTeachers": 68,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -201996,8 +201996,8 @@ const KVS_DATA = {
       "totalTeachers": 23,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -202326,8 +202326,8 @@ const KVS_DATA = {
       "totalTeachers": 62,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -202966,8 +202966,8 @@ const KVS_DATA = {
       "totalTeachers": 69,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -203684,8 +203684,8 @@ const KVS_DATA = {
       "totalTeachers": 79,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -204724,15 +204724,15 @@ const KVS_DATA = {
       "totalTeachers": 32,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 32,
       "certifiedCount": 7,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -205174,8 +205174,8 @@ const KVS_DATA = {
       "totalTeachers": 22,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -205644,8 +205644,8 @@ const KVS_DATA = {
       "totalTeachers": 44,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -206894,15 +206894,15 @@ const KVS_DATA = {
       "totalTeachers": 62,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 62,
       "certifiedCount": 14,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -207534,8 +207534,8 @@ const KVS_DATA = {
       "totalTeachers": 43,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -208224,15 +208224,15 @@ const KVS_DATA = {
       "totalTeachers": 56,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 56,
       "certifiedCount": 12,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -209244,15 +209244,15 @@ const KVS_DATA = {
       "totalTeachers": 43,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 43,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -209694,8 +209694,8 @@ const KVS_DATA = {
       "totalTeachers": 49,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -210204,8 +210204,8 @@ const KVS_DATA = {
       "totalTeachers": 60,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -210824,8 +210824,8 @@ const KVS_DATA = {
       "totalTeachers": 21,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -211054,15 +211054,15 @@ const KVS_DATA = {
       "totalTeachers": 36,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 36,
       "certifiedCount": 21,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -211784,8 +211784,8 @@ const KVS_DATA = {
       "totalTeachers": 13,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -212084,8 +212084,8 @@ const KVS_DATA = {
       "totalTeachers": 36,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -212464,8 +212464,8 @@ const KVS_DATA = {
       "totalTeachers": 115,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -213634,8 +213634,8 @@ const KVS_DATA = {
       "totalTeachers": 31,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [
@@ -214538,7 +214538,7 @@ const KVS_DATA = {
           "d": "28-06-2025"
         },
         {
-          "n": "\u0906\u0930\u0924\u0940 \u0938\u093f\u0902\u0939",
+          "n": "आरती सिंह",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -214756,7 +214756,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 21,
@@ -214983,10 +214983,10 @@ const KVS_DATA = {
       "region": "Jaipur",
       "totalTeachers": 68,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 68,
@@ -215686,13 +215686,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 110,
       "certifiedCount": 40,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -216806,7 +216806,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -216884,7 +216884,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 9,
@@ -216924,7 +216924,7 @@ const KVS_DATA = {
           "d": "10-11-2025"
         },
         {
-          "n": "\u092a\u094d\u0930\u093f\u092f\u0902\u0915\u093e \u091c\u0948\u0928",
+          "n": "प्रियंका जैन",
           "e": "",
           "c": "PGT",
           "s": "Hindi",
@@ -216994,7 +216994,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 72,
@@ -217734,13 +217734,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -217804,7 +217804,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -217882,15 +217882,15 @@ const KVS_DATA = {
       "totalTeachers": 12,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 12,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -218024,7 +218024,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -218054,7 +218054,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 38,
@@ -218454,7 +218454,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 66,
@@ -219134,7 +219134,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 33,
@@ -219484,7 +219484,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -220199,7 +220199,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 44,
@@ -220659,7 +220659,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -222054,7 +222054,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -222244,7 +222244,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 63,
@@ -222894,7 +222894,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 14,
@@ -223053,14 +223053,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 62,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -223694,7 +223694,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 143,
@@ -224034,7 +224034,7 @@ const KVS_DATA = {
           "d": "07-11-2025"
         },
         {
-          "n": "\u0905\u0936\u094b\u0915 \u0915\u0941\u092e\u093e\u0930",
+          "n": "अशोक कुमार",
           "e": "",
           "c": "PGT",
           "s": "Hindi",
@@ -225144,7 +225144,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -226106,7 +226106,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -226206,7 +226206,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 54,
@@ -226766,7 +226766,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 35,
@@ -227136,7 +227136,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 21,
@@ -227366,7 +227366,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -227556,7 +227556,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 138,
@@ -228956,7 +228956,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -228996,7 +228996,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 33,
@@ -229345,14 +229345,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 33,
       "certifiedCount": 9,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -229696,13 +229696,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 44,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -230156,7 +230156,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -231199,7 +231199,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -232717,7 +232717,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -232817,7 +232817,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -233203,7 +233203,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 30,
@@ -233523,7 +233523,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -233573,7 +233573,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 50,
@@ -234093,7 +234093,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 50,
@@ -234243,7 +234243,7 @@ const KVS_DATA = {
           "d": "17-11-2025"
         },
         {
-          "n": "\u0936\u094d\u0930\u0940 \u0930\u093e\u092e \u0936\u0930\u094d\u092e\u093e",
+          "n": "श्री राम शर्मा",
           "e": "",
           "c": "PGT",
           "s": "Maths",
@@ -234383,7 +234383,7 @@ const KVS_DATA = {
           "d": "17-11-2025"
         },
         {
-          "n": "\u0915\u092e\u0932 \u0915\u0941\u092e\u093e\u0930 \u0935\u0930\u094d\u092e\u093e",
+          "n": "कमल कुमार वर्मा",
           "e": "",
           "c": "TGT",
           "s": "Arts",
@@ -234613,7 +234613,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -234663,7 +234663,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 39,
@@ -235073,7 +235073,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 46,
@@ -235553,7 +235553,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -235730,16 +235730,16 @@ const KVS_DATA = {
       "region": "Jaipur",
       "totalTeachers": 21,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 21,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -235963,7 +235963,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 172,
@@ -237643,7 +237643,7 @@ const KVS_DATA = {
           "d": "26/12/2025"
         },
         {
-          "n": "\u092a\u094d\u0930\u093e\u0923 \u092a\u0932\u094d\u0932\u0935\u0940 \u0936\u0930\u094d\u092e\u093e",
+          "n": "प्राण पल्लवी शर्मा",
           "e": "pallavimusic5@gmail.com",
           "c": "PRT",
           "s": "General",
@@ -237663,7 +237663,7 @@ const KVS_DATA = {
           "d": "09/02/2026"
         },
         {
-          "n": "\u092a\u094d\u0930\u093e\u0923 \u092a\u0932\u094d\u0932\u0935\u0940",
+          "n": "प्राण पल्लवी",
           "e": "Pallavimusic5@gmail.com",
           "c": "PRT",
           "s": "General",
@@ -237703,7 +237703,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 144,
@@ -239163,7 +239163,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 81,
@@ -239993,7 +239993,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 18,
@@ -240193,13 +240193,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 59,
       "certifiedCount": 12,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -240803,7 +240803,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 74,
@@ -241561,7 +241561,7 @@ const KVS_DATA = {
       "totalTeachers": 28,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "No"
       },
@@ -241871,7 +241871,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -241892,7 +241892,7 @@ const KVS_DATA = {
       "attendedCount": 42,
       "certifiedCount": 7,
       "bootcampCount": 2,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -242958,7 +242958,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 81,
@@ -244507,16 +244507,16 @@ const KVS_DATA = {
       "region": "Chandigarh",
       "totalTeachers": 5,
       "dcais": {
-        "m1": "No",
-        "m2": "No",
+        "m1": "Yes",
+        "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -244850,7 +244850,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -244930,13 +244930,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 46,
       "certifiedCount": 23,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -246030,13 +246030,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 30,
       "certifiedCount": 20,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -246350,7 +246350,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 15,
@@ -246520,7 +246520,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -247100,7 +247100,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 71,
@@ -247830,13 +247830,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 13,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -248690,7 +248690,7 @@ const KVS_DATA = {
       "totalTeachers": 34,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "No"
       },
@@ -248706,7 +248706,7 @@ const KVS_DATA = {
       "attendedCount": 34,
       "certifiedCount": 24,
       "bootcampCount": 1,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -258043,7 +258043,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -258332,7 +258332,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -258704,7 +258704,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -258934,15 +258934,15 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m2": "Yes",
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -268581,7 +268581,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 5,
@@ -270401,7 +270401,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 61,
@@ -271031,7 +271031,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -271045,7 +271045,7 @@ const KVS_DATA = {
       "attendedCount": 30,
       "certifiedCount": 0,
       "bootcampCount": 1,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -272159,13 +272159,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 32,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -272629,13 +272629,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -272699,7 +272699,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -272729,7 +272729,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -272985,7 +272985,7 @@ const KVS_DATA = {
       "totalTeachers": 92,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -274500,15 +274500,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "No",
-        "m3": "No",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -276057,10 +276057,10 @@ const KVS_DATA = {
       "region": "Lucknow",
       "totalTeachers": 5,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -276074,7 +276074,7 @@ const KVS_DATA = {
       "attendedCount": 5,
       "certifiedCount": 1,
       "bootcampCount": 1,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -276516,7 +276516,7 @@ const KVS_DATA = {
       "totalTeachers": 48,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "Yes"
       },
@@ -278903,13 +278903,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -279283,7 +279283,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -279761,13 +279761,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 33,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -280584,7 +280584,7 @@ const KVS_DATA = {
       "totalTeachers": 86,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "No"
       },
@@ -280592,7 +280592,7 @@ const KVS_DATA = {
       "attendedCount": 86,
       "certifiedCount": 27,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -280836,7 +280836,7 @@ const KVS_DATA = {
           "d": "03-04-2025"
         },
         {
-          "n": "\u0906\u0936\u0941\u0924\u094b\u0937 \u092e\u0923\u093f \u0926\u0941\u092c\u0947",
+          "n": "आशुतोष मणि दुबे",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -281464,7 +281464,7 @@ const KVS_DATA = {
       "totalTeachers": 5,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "No"
       },
@@ -281544,13 +281544,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 45,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -282672,7 +282672,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 33,
@@ -283022,7 +283022,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 29,
@@ -283332,7 +283332,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 56,
@@ -283912,7 +283912,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -284160,7 +284160,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -285290,7 +285290,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -286018,7 +286018,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 57,
@@ -286608,7 +286608,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 73,
@@ -287358,7 +287358,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -289000,7 +289000,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 105,
@@ -290070,7 +290070,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 45,
@@ -290540,7 +290540,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 83,
@@ -291388,9 +291388,9 @@ const KVS_DATA = {
       "totalTeachers": 75,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -291467,7 +291467,7 @@ const KVS_DATA = {
       "attendedCount": 75,
       "certifiedCount": 6,
       "bootcampCount": 10,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -292231,7 +292231,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -292869,7 +292869,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -293638,9 +293638,9 @@ const KVS_DATA = {
       "totalTeachers": 82,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -293717,7 +293717,7 @@ const KVS_DATA = {
       "attendedCount": 82,
       "certifiedCount": 26,
       "bootcampCount": 10,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -294551,7 +294551,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -295378,7 +295378,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -296433,10 +296433,10 @@ const KVS_DATA = {
       "region": "Chennai",
       "totalTeachers": 123,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -299775,7 +299775,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 189,
@@ -301685,7 +301685,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 85,
@@ -302555,13 +302555,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 125,
       "certifiedCount": 11,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -303825,7 +303825,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 99,
@@ -304835,7 +304835,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -305045,7 +305045,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 69,
@@ -305785,7 +305785,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 35,
@@ -306743,7 +306743,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 62,
@@ -307381,9 +307381,9 @@ const KVS_DATA = {
       "totalTeachers": 20,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -307425,7 +307425,7 @@ const KVS_DATA = {
       "attendedCount": 20,
       "certifiedCount": 0,
       "bootcampCount": 5,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -307638,14 +307638,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 90,
       "certifiedCount": 51,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -308558,14 +308558,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 22,
       "certifiedCount": 11,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -310059,7 +310059,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -311731,7 +311731,7 @@ const KVS_DATA = {
           "d": "30-04-2025"
         },
         {
-          "n": "Sa\u00f1t Prasad",
+          "n": "Sañt Prasad",
           "e": "",
           "c": "PRT",
           "s": "English",
@@ -328920,7 +328920,7 @@ const KVS_DATA = {
           "d": "27-06-2025"
         },
         {
-          "n": "Vielo-\u00fc Zehol",
+          "n": "Vielo-ü Zehol",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -330060,7 +330060,7 @@ const KVS_DATA = {
           "d": "26-02-2026"
         },
         {
-          "n": "Anisha\u2019s Chhikara",
+          "n": "Anisha’s Chhikara",
           "e": "",
           "c": "PGT",
           "s": "Others",
@@ -330630,7 +330630,7 @@ const KVS_DATA = {
           "d": "17-07-2025"
         },
         {
-          "n": "\u0916\u0941\u092e\u093e\u0930\u093e\u092e",
+          "n": "खुमाराम",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -331250,7 +331250,7 @@ const KVS_DATA = {
           "d": "01-05-2025"
         },
         {
-          "n": "Amarjeet \u0915\u0941\u092e\u093e\u0930",
+          "n": "Amarjeet कुमार",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -331290,7 +331290,7 @@ const KVS_DATA = {
           "d": "01-05-2025"
         },
         {
-          "n": "\u092a\u094d\u0930\u0940\u0924\u093f \u091a\u094c\u0939\u093e\u0928",
+          "n": "प्रीति चौहान",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -332278,7 +332278,7 @@ const KVS_DATA = {
           "d": "30-06-2025"
         },
         {
-          "n": "\u0905\u092e\u093f\u0924 \u0915\u0941\u092e\u093e\u0930",
+          "n": "अमित कुमार",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -334948,7 +334948,7 @@ const KVS_DATA = {
           "d": "14-11-2025"
         },
         {
-          "n": "\u0930\u0947\u0928\u0942",
+          "n": "रेनू",
           "e": "",
           "c": "PGT",
           "s": "Hindi",
@@ -339468,7 +339468,7 @@ const KVS_DATA = {
           "d": "22-04-2025"
         },
         {
-          "n": "\u0936\u093e\u0939\u093f\u0926\u093e \u092c\u093e\u0928\u0941",
+          "n": "शाहिदा बानु",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -345599,7 +345599,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 44,
@@ -346969,7 +346969,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 31,
@@ -347299,7 +347299,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 70,
@@ -347599,7 +347599,7 @@ const KVS_DATA = {
           "d": "18-11-2025"
         },
         {
-          "n": "\u0936\u093f\u0935\u091a\u0930\u0923 \u092e\u0940\u0928\u093e",
+          "n": "शिवचरण मीना",
           "e": "",
           "c": "TGT",
           "s": "Librarian",
@@ -348019,7 +348019,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 26,
@@ -348299,7 +348299,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 12,
@@ -349339,13 +349339,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 31,
       "certifiedCount": 10,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -350159,7 +350159,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -350189,7 +350189,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 13,
@@ -350336,16 +350336,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 32,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 32,
       "certifiedCount": 9,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -350679,13 +350679,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 7,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -351339,7 +351339,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -353269,13 +353269,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 11,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -353399,7 +353399,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -353409,7 +353409,7 @@ const KVS_DATA = {
       "rating": "C (Initiating)",
       "roster": [
         {
-          "n": "\u0936\u094d\u0930\u0940\u0915\u093e\u0902\u0924 \u0915\u0941\u0936\u0935\u093e\u0939\u093e",
+          "n": "श्रीकांत कुशवाहा",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -353449,7 +353449,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 82,
@@ -354289,13 +354289,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 83,
       "certifiedCount": 68,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -355139,7 +355139,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -355589,7 +355589,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -355619,13 +355619,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 19,
       "certifiedCount": 11,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -355829,7 +355829,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -355887,8 +355887,8 @@ const KVS_DATA = {
       "totalTeachers": 22,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -356127,8 +356127,8 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -356527,8 +356527,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -356577,7 +356577,7 @@ const KVS_DATA = {
       "totalTeachers": 28,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -356877,15 +356877,15 @@ const KVS_DATA = {
       "totalTeachers": 29,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 29,
       "certifiedCount": 8,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -357187,8 +357187,8 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -357247,8 +357247,8 @@ const KVS_DATA = {
       "totalTeachers": 21,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -358578,14 +358578,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -358609,7 +358609,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 26,
@@ -358889,7 +358889,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -358969,7 +358969,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 57,
@@ -359559,7 +359559,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 72,
@@ -360459,7 +360459,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 36,
@@ -360837,8 +360837,8 @@ const KVS_DATA = {
       "totalTeachers": 11,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -360969,13 +360969,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 12,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -361349,13 +361349,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -361417,7 +361417,7 @@ const KVS_DATA = {
       "totalTeachers": 23,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -361684,7 +361684,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 34,
@@ -362044,7 +362044,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 33,
@@ -362442,15 +362442,15 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 24,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -362704,7 +362704,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -363092,8 +363092,8 @@ const KVS_DATA = {
       "totalTeachers": 9,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -363201,16 +363201,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 4,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "B (Active)",
       "roster": [
         {
@@ -363261,16 +363261,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 6,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -363664,7 +363664,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -364113,14 +364113,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 103,
       "certifiedCount": 30,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -365164,7 +365164,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -365341,16 +365341,16 @@ const KVS_DATA = {
       "region": "Lucknow",
       "totalTeachers": 1,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -365374,7 +365374,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -366132,15 +366132,15 @@ const KVS_DATA = {
       "totalTeachers": 45,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 45,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -366604,7 +366604,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 73,
@@ -367634,13 +367634,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 25,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -368284,7 +368284,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -368324,7 +368324,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -368534,7 +368534,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 9,
@@ -368864,13 +368864,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 21,
       "certifiedCount": 12,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -369092,8 +369092,8 @@ const KVS_DATA = {
       "totalTeachers": 43,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -369544,13 +369544,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 17,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -369764,7 +369764,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 60,
@@ -370384,7 +370384,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 31,
@@ -371192,7 +371192,7 @@ const KVS_DATA = {
       "totalTeachers": 15,
       "dcais": {
         "m1": "No",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
         "m4": "Yes"
       },
@@ -372254,7 +372254,7 @@ const KVS_DATA = {
           "d": "02-05-2025"
         },
         {
-          "n": "\u0935\u0902\u0926\u0928\u093e \u092e\u093f\u0936\u094d\u0930\u093e",
+          "n": "वंदना मिश्रा",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -372481,16 +372481,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 11,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 11,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "B (Active)",
       "roster": [
         {
@@ -372611,16 +372611,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 3,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "B (Active)",
       "roster": [
         {
@@ -372664,7 +372664,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 91,
@@ -374234,7 +374234,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 23,
@@ -374484,7 +374484,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -374664,7 +374664,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -374873,14 +374873,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 39,
       "certifiedCount": 27,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -374944,7 +374944,7 @@ const KVS_DATA = {
           "d": "19-11-2025"
         },
         {
-          "n": "\u0906\u0926\u0930\u094d\u0936 \u092d\u091f\u0928\u093e\u0917\u0930",
+          "n": "आदर्श भटनागर",
           "e": "",
           "c": "PGT",
           "s": "ICT/PGT CS",
@@ -375282,8 +375282,8 @@ const KVS_DATA = {
       "totalTeachers": 9,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -375392,8 +375392,8 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -375422,8 +375422,8 @@ const KVS_DATA = {
       "totalTeachers": 3,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -375472,15 +375472,15 @@ const KVS_DATA = {
       "totalTeachers": 20,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 20,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "B (Active)",
       "roster": [
         {
@@ -375692,8 +375692,8 @@ const KVS_DATA = {
       "totalTeachers": 26,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -375972,8 +375972,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -376012,8 +376012,8 @@ const KVS_DATA = {
       "totalTeachers": 10,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -376351,16 +376351,16 @@ const KVS_DATA = {
       "region": "Agra",
       "totalTeachers": 34,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -376714,7 +376714,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -376774,13 +376774,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -376904,13 +376904,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 3,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -376954,7 +376954,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 31,
@@ -377284,7 +377284,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -377472,8 +377472,8 @@ const KVS_DATA = {
       "totalTeachers": 12,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -377612,8 +377612,8 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -378012,8 +378012,8 @@ const KVS_DATA = {
       "totalTeachers": 31,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -378342,8 +378342,8 @@ const KVS_DATA = {
       "totalTeachers": 10,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -378462,15 +378462,15 @@ const KVS_DATA = {
       "totalTeachers": 23,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 23,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -378713,14 +378713,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 24,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -378974,7 +378974,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 25,
@@ -379244,7 +379244,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 7,
@@ -379334,13 +379334,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 7,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -379424,7 +379424,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -379992,15 +379992,15 @@ const KVS_DATA = {
       "totalTeachers": 4,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 4,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -380054,7 +380054,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 28,
@@ -380134,7 +380134,7 @@ const KVS_DATA = {
           "d": "12-09-2025"
         },
         {
-          "n": "\u092e\u093f\u0936\u094d\u0930\u0940\u092e\u0932",
+          "n": "मिश्रीमल",
           "e": "",
           "c": "PGT",
           "s": "Hindi",
@@ -384032,7 +384032,7 @@ const KVS_DATA = {
           "d": "24-11-2025"
         },
         {
-          "n": "\u0936\u094d\u0935\u0947\u0924\u093e \u0936\u0936\u093f \u091d\u093e",
+          "n": "श्वेता शशि झा",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -384242,7 +384242,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -384272,7 +384272,7 @@ const KVS_DATA = {
           "d": "26-02-2026"
         },
         {
-          "n": "\u0928\u093f\u0938\u093e\u0930 \u0905\u0939\u092e\u0926",
+          "n": "निसार अहमद",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -384290,15 +384290,15 @@ const KVS_DATA = {
       "totalTeachers": 18,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 18,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -385512,7 +385512,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -385561,7 +385561,7 @@ const KVS_DATA = {
       "attendedCount": 23,
       "certifiedCount": 11,
       "bootcampCount": 6,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -385805,7 +385805,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -385885,7 +385885,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -387007,7 +387007,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -387977,7 +387977,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -388017,13 +388017,13 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 8,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -388257,7 +388257,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 24,
@@ -388567,7 +388567,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 41,
@@ -388997,7 +388997,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 20,
@@ -389215,8 +389215,8 @@ const KVS_DATA = {
       "totalTeachers": 66,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -390854,14 +390854,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -390985,7 +390985,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -391015,7 +391015,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 31,
@@ -391343,7 +391343,7 @@ const KVS_DATA = {
       "totalTeachers": 21,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "Yes"
       },
@@ -391575,13 +391575,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -391602,16 +391602,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 23,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 23,
       "certifiedCount": 5,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "B (Active)",
       "roster": [
         {
@@ -391675,7 +391675,7 @@ const KVS_DATA = {
           "d": "16-09-2025"
         },
         {
-          "n": "\u092b\u0930\u0939\u093e \u0928\u093e\u091c\u093c",
+          "n": "फरहा नाज़",
           "e": "",
           "c": "TGT",
           "s": "Hindi",
@@ -392235,7 +392235,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 89,
@@ -393145,13 +393145,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 18,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -393343,8 +393343,8 @@ const KVS_DATA = {
       "totalTeachers": 75,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -394115,7 +394115,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -394655,7 +394655,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -394715,7 +394715,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -394755,7 +394755,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -394785,7 +394785,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -394844,14 +394844,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "No",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -394925,7 +394925,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -394985,7 +394985,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 13,
@@ -395132,16 +395132,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 4,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -395192,16 +395192,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 10,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 10,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -395313,15 +395313,15 @@ const KVS_DATA = {
       "totalTeachers": 38,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 38,
       "certifiedCount": 36,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -395965,7 +395965,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 69,
@@ -396925,7 +396925,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -396972,16 +396972,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 6,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -397493,15 +397493,15 @@ const KVS_DATA = {
       "totalTeachers": 19,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -397705,7 +397705,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -397763,8 +397763,8 @@ const KVS_DATA = {
       "totalTeachers": 9,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -397973,8 +397973,8 @@ const KVS_DATA = {
       "totalTeachers": 37,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -398362,10 +398362,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 6,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -398975,7 +398975,7 @@ const KVS_DATA = {
           "d": "11-07-2025"
         },
         {
-          "n": "\u0932\u0935\u0932\u0940 \u0915\u0941\u092e\u093e\u0930\u0940",
+          "n": "लवली कुमारी",
           "e": "",
           "c": "PRT",
           "s": "General",
@@ -399295,7 +399295,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -399435,7 +399435,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 22,
@@ -399675,7 +399675,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 18,
@@ -399875,7 +399875,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -401493,7 +401493,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -401632,8 +401632,8 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [
         {
@@ -401647,7 +401647,7 @@ const KVS_DATA = {
       "attendedCount": 13,
       "certifiedCount": 0,
       "bootcampCount": 1,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -401919,15 +401919,15 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -402111,13 +402111,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 18,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -402311,13 +402311,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 27,
       "certifiedCount": 7,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -403450,13 +403450,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 41,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -403880,7 +403880,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 67,
@@ -404568,15 +404568,15 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -404758,15 +404758,15 @@ const KVS_DATA = {
       "totalTeachers": 1,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -404790,7 +404790,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -404830,7 +404830,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -404857,16 +404857,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 17,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -405050,7 +405050,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -405090,7 +405090,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -405118,9 +405118,9 @@ const KVS_DATA = {
       "totalTeachers": 21,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
+        "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -405134,7 +405134,7 @@ const KVS_DATA = {
       "attendedCount": 21,
       "certifiedCount": 3,
       "bootcampCount": 1,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "B (Active)",
       "roster": [
         {
@@ -405358,7 +405358,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 4,
@@ -405418,7 +405418,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -405598,7 +405598,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 57,
@@ -406188,7 +406188,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -406228,7 +406228,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 11,
@@ -406356,8 +406356,8 @@ const KVS_DATA = {
       "totalTeachers": 21,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -406586,8 +406586,8 @@ const KVS_DATA = {
       "totalTeachers": 50,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -407108,7 +407108,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 48,
@@ -407605,16 +407605,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 1,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -407888,7 +407888,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 40,
@@ -408306,8 +408306,8 @@ const KVS_DATA = {
       "totalTeachers": 54,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -408868,7 +408868,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 48,
@@ -409368,7 +409368,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 5,
@@ -409438,13 +409438,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 41,
       "certifiedCount": 9,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -410266,8 +410266,8 @@ const KVS_DATA = {
       "totalTeachers": 55,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -410836,15 +410836,15 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 24,
       "certifiedCount": 8,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -411706,15 +411706,15 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 17,
       "certifiedCount": 7,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "A (Advanced)",
       "roster": [
         {
@@ -411896,15 +411896,15 @@ const KVS_DATA = {
       "totalTeachers": 24,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "Yes",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 24,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -412158,13 +412158,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 31,
       "certifiedCount": 20,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -412486,8 +412486,8 @@ const KVS_DATA = {
       "totalTeachers": 28,
       "dcais": {
         "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -412788,7 +412788,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 23,
@@ -413038,7 +413038,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -413128,7 +413128,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 26,
@@ -413408,7 +413408,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -413435,16 +413435,16 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 10,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 10,
       "certifiedCount": 3,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M1: Design Thinking",
       "rating": "B (Active)",
       "roster": [
         {
@@ -413828,7 +413828,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 2,
@@ -413865,10 +413865,10 @@ const KVS_DATA = {
       "region": "Bengaluru",
       "totalTeachers": 21,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 21,
@@ -414096,8 +414096,8 @@ const KVS_DATA = {
       "totalTeachers": 17,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -414286,15 +414286,15 @@ const KVS_DATA = {
       "totalTeachers": 5,
       "dcais": {
         "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m2": "Yes",
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 5,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -414448,7 +414448,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -414818,7 +414818,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 15,
@@ -414988,7 +414988,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -415353,15 +415353,15 @@ const KVS_DATA = {
       "totalTeachers": 10,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "Yes",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
       "attendedCount": 10,
       "certifiedCount": 4,
       "bootcampCount": 0,
-      "dcaisStage": "Enrolled",
+      "dcaisStage": "M2: Curriculum Active",
       "rating": "B (Active)",
       "roster": [
         {
@@ -416373,8 +416373,8 @@ const KVS_DATA = {
       "totalTeachers": 33,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -417335,7 +417335,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 78,
@@ -418335,7 +418335,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 14,
@@ -418495,13 +418495,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -418524,14 +418524,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
       "certifiedCount": 1,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M3: Student Projects",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -418955,7 +418955,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 7,
@@ -419045,7 +419045,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 15,
@@ -419215,7 +419215,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -419265,7 +419265,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -419515,7 +419515,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 16,
@@ -419695,13 +419695,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 6,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -419773,8 +419773,8 @@ const KVS_DATA = {
       "totalTeachers": 12,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -419914,14 +419914,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 31,
       "certifiedCount": 6,
       "bootcampCount": 0,
-      "dcaisStage": "M1: Design Thinking",
+      "dcaisStage": "M3: Student Projects",
       "rating": "B (Active)",
       "roster": [
         {
@@ -420245,7 +420245,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 0,
@@ -420425,7 +420425,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [
         {
@@ -420657,8 +420657,8 @@ const KVS_DATA = {
       "totalTeachers": 2,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -421069,7 +421069,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "No",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 6,
@@ -421147,8 +421147,8 @@ const KVS_DATA = {
       "totalTeachers": 41,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -421788,13 +421788,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 7,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -421875,10 +421875,10 @@ const KVS_DATA = {
       "region": "Jaipur",
       "totalTeachers": 8,
       "dcais": {
-        "m1": "No",
+        "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 8,
@@ -422813,7 +422813,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 3,
@@ -422863,7 +422863,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 19,
@@ -423073,7 +423073,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 38,
@@ -423473,13 +423473,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 26,
       "certifiedCount": 2,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "B (Active)",
       "roster": [
         {
@@ -423753,7 +423753,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -424560,8 +424560,8 @@ const KVS_DATA = {
       "region": "Chandigarh",
       "totalTeachers": 16,
       "dcais": {
-        "m1": "No",
-        "m2": "No",
+        "m1": "Yes",
+        "m2": "Yes",
         "m3": "Yes",
         "m4": "No"
       },
@@ -424743,7 +424743,7 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 1,
@@ -424773,7 +424773,7 @@ const KVS_DATA = {
         "m1": "No",
         "m2": "No",
         "m3": "No",
-        "m4": "Yet to be Planned"
+        "m4": "No"
       },
       "bootcamp": [],
       "attendedCount": 17,
@@ -425402,14 +425402,14 @@ const KVS_DATA = {
       "dcais": {
         "m1": "Yes",
         "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
+        "m3": "Yes",
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 14,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M2: Curriculum Active",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -425561,8 +425561,8 @@ const KVS_DATA = {
       "totalTeachers": 6,
       "dcais": {
         "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
+        "m2": "No",
+        "m3": "No",
         "m4": "Yet to be Planned"
       },
       "bootcamp": [],
@@ -425833,13 +425833,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 35,
       "certifiedCount": 32,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "A+ (Exemplary)",
       "roster": [
         {
@@ -426483,13 +426483,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "Yet to be Planned"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 1,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -426753,13 +426753,13 @@ const KVS_DATA = {
         "m1": "Yes",
         "m2": "Yes",
         "m3": "Yes",
-        "m4": "No"
+        "m4": "Yes"
       },
       "bootcamp": [],
       "attendedCount": 0,
       "certifiedCount": 0,
       "bootcampCount": 0,
-      "dcaisStage": "M3: Student Projects",
+      "dcaisStage": "M4: Gallery Showcase",
       "rating": "C (Initiating)",
       "roster": [
         {
@@ -427368,199 +427368,241 @@ const KVS_DATA = {
   "DCAIS_SUMMARY": [
     {
       "region": "Agra",
-      "m1_present": 20,
-      "m1_absent": 18,
-      "m2_present": 16,
-      "m2_absent": 22,
+      "m1_present": 22,
+      "m1_absent": 16,
+      "m2_present": 20,
+      "m2_absent": 18,
       "m2_planned": 0,
-      "m3_present": 8,
-      "m3_absent": 30,
+      "m3_present": 14,
+      "m3_absent": 24,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 38
+      "m4_present": 12,
+      "m4_absent": 26,
+      "m4_planned": 0,
+      "all_present": 68,
+      "all_absent": 84,
+      "teachers": 38
     },
     {
       "region": "Ahmedabad",
-      "m1_present": 22,
-      "m1_absent": 27,
-      "m2_present": 0,
-      "m2_absent": 0,
-      "m2_planned": 49,
-      "m3_present": 0,
-      "m3_absent": 0,
-      "m3_planned": 49,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 49
-    },
-    {
-      "region": "Bangalore",
-      "m1_present": 19,
-      "m1_absent": 33,
-      "m2_present": 16,
-      "m2_absent": 36,
+      "m1_present": 24,
+      "m1_absent": 25,
+      "m2_present": 7,
+      "m2_absent": 42,
       "m2_planned": 0,
-      "m3_present": 12,
-      "m3_absent": 40,
+      "m3_present": 13,
+      "m3_absent": 36,
       "m3_planned": 0,
       "m4_present": 0,
       "m4_absent": 0,
-      "m4_planned": 52
+      "m4_planned": 49,
+      "all_present": 44,
+      "all_absent": 103,
+      "teachers": 49
+    },
+    {
+      "region": "Bangalore",
+      "m1_present": 49,
+      "m1_absent": 3,
+      "m2_present": 20,
+      "m2_absent": 32,
+      "m2_planned": 0,
+      "m3_present": 15,
+      "m3_absent": 37,
+      "m3_planned": 0,
+      "m4_present": 9,
+      "m4_absent": 43,
+      "m4_planned": 0,
+      "all_present": 93,
+      "all_absent": 115,
+      "teachers": 52
     },
     {
       "region": "Bhopal",
       "m1_present": 61,
       "m1_absent": 2,
-      "m2_present": 40,
-      "m2_absent": 23,
+      "m2_present": 44,
+      "m2_absent": 19,
       "m2_planned": 0,
-      "m3_present": 7,
-      "m3_absent": 56,
+      "m3_present": 17,
+      "m3_absent": 46,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 63
+      "m4_present": 9,
+      "m4_absent": 54,
+      "m4_planned": 0,
+      "all_present": 131,
+      "all_absent": 121,
+      "teachers": 63
     },
     {
       "region": "Chandigarh",
-      "m1_present": 30,
-      "m1_absent": 28,
-      "m2_present": 33,
-      "m2_absent": 25,
+      "m1_present": 35,
+      "m1_absent": 23,
+      "m2_present": 51,
+      "m2_absent": 7,
       "m2_planned": 0,
-      "m3_present": 39,
-      "m3_absent": 19,
+      "m3_present": 40,
+      "m3_absent": 18,
       "m3_planned": 0,
-      "m4_present": 27,
-      "m4_absent": 31,
-      "m4_planned": 0
+      "m4_present": 41,
+      "m4_absent": 17,
+      "m4_planned": 0,
+      "all_present": 167,
+      "all_absent": 65,
+      "teachers": 58
     },
     {
       "region": "Chennai",
-      "m1_present": 23,
-      "m1_absent": 28,
-      "m2_present": 8,
-      "m2_absent": 43,
+      "m1_present": 24,
+      "m1_absent": 27,
+      "m2_present": 12,
+      "m2_absent": 39,
       "m2_planned": 0,
-      "m3_present": 2,
-      "m3_absent": 49,
+      "m3_present": 4,
+      "m3_absent": 47,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 51
+      "m4_present": 4,
+      "m4_absent": 47,
+      "m4_planned": 0,
+      "all_present": 44,
+      "all_absent": 160,
+      "teachers": 51
     },
     {
       "region": "Dehradun",
-      "m1_present": 39,
-      "m1_absent": 9,
+      "m1_present": 40,
+      "m1_absent": 8,
       "m2_present": 29,
       "m2_absent": 19,
       "m2_planned": 0,
-      "m3_present": 33,
-      "m3_absent": 15,
+      "m3_present": 34,
+      "m3_absent": 14,
       "m3_planned": 0,
-      "m4_present": 9,
-      "m4_absent": 39,
-      "m4_planned": 0
+      "m4_present": 15,
+      "m4_absent": 33,
+      "m4_planned": 0,
+      "all_present": 118,
+      "all_absent": 74,
+      "teachers": 48
     },
     {
       "region": "Gurugram",
-      "m1_present": 37,
-      "m1_absent": 24,
+      "m1_present": 38,
+      "m1_absent": 23,
       "m2_present": 27,
       "m2_absent": 34,
       "m2_planned": 0,
-      "m3_present": 7,
-      "m3_absent": 54,
+      "m3_present": 14,
+      "m3_absent": 47,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 61
+      "m4_present": 15,
+      "m4_absent": 46,
+      "m4_planned": 0,
+      "all_present": 94,
+      "all_absent": 150,
+      "teachers": 61
     },
     {
       "region": "Hyderabad",
-      "m1_present": 49,
-      "m1_absent": 23,
-      "m2_present": 44,
-      "m2_absent": 28,
+      "m1_present": 52,
+      "m1_absent": 20,
+      "m2_present": 47,
+      "m2_absent": 25,
       "m2_planned": 0,
-      "m3_present": 16,
-      "m3_absent": 56,
+      "m3_present": 21,
+      "m3_absent": 51,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 72
+      "m4_present": 14,
+      "m4_absent": 58,
+      "m4_planned": 0,
+      "all_present": 134,
+      "all_absent": 154,
+      "teachers": 72
     },
     {
       "region": "Jaipur",
-      "m1_present": 33,
-      "m1_absent": 44,
-      "m2_present": 27,
-      "m2_absent": 50,
+      "m1_present": 36,
+      "m1_absent": 41,
+      "m2_present": 28,
+      "m2_absent": 49,
       "m2_planned": 0,
-      "m3_present": 3,
-      "m3_absent": 74,
+      "m3_present": 8,
+      "m3_absent": 69,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 77
+      "m4_present": 6,
+      "m4_absent": 71,
+      "m4_planned": 0,
+      "all_present": 78,
+      "all_absent": 230,
+      "teachers": 77
     },
     {
       "region": "Kolkata",
       "m1_present": 32,
       "m1_absent": 32,
-      "m2_present": 0,
-      "m2_absent": 0,
-      "m2_planned": 64,
-      "m3_present": 0,
-      "m3_absent": 0,
-      "m3_planned": 64,
+      "m2_present": 22,
+      "m2_absent": 42,
+      "m2_planned": 0,
+      "m3_present": 19,
+      "m3_absent": 45,
+      "m3_planned": 0,
       "m4_present": 0,
       "m4_absent": 0,
-      "m4_planned": 64
+      "m4_planned": 64,
+      "all_present": 73,
+      "all_absent": 119,
+      "teachers": 64
     },
     {
       "region": "Lucknow",
-      "m1_present": 28,
-      "m1_absent": 20,
-      "m2_present": 22,
-      "m2_absent": 26,
+      "m1_present": 30,
+      "m1_absent": 18,
+      "m2_present": 30,
+      "m2_absent": 18,
       "m2_planned": 0,
-      "m3_present": 25,
-      "m3_absent": 23,
+      "m3_present": 26,
+      "m3_absent": 22,
       "m3_planned": 0,
-      "m4_present": 13,
-      "m4_absent": 35,
-      "m4_planned": 0
+      "m4_present": 23,
+      "m4_absent": 25,
+      "m4_planned": 0,
+      "all_present": 109,
+      "all_absent": 83,
+      "teachers": 48
     },
     {
       "region": "Mumbai",
-      "m1_present": 12,
-      "m1_absent": 52,
-      "m2_present": 0,
-      "m2_absent": 0,
-      "m2_planned": 64,
-      "m3_present": 0,
-      "m3_absent": 0,
-      "m3_planned": 64,
+      "m1_present": 13,
+      "m1_absent": 51,
+      "m2_present": 10,
+      "m2_absent": 54,
+      "m2_planned": 0,
+      "m3_present": 8,
+      "m3_absent": 56,
+      "m3_planned": 0,
       "m4_present": 0,
       "m4_absent": 0,
-      "m4_planned": 64
+      "m4_planned": 64,
+      "all_present": 31,
+      "all_absent": 161,
+      "teachers": 64
     },
     {
       "region": "Raipur",
       "m1_present": 8,
       "m1_absent": 28,
-      "m2_present": 0,
-      "m2_absent": 0,
-      "m2_planned": 36,
-      "m3_present": 0,
-      "m3_absent": 0,
-      "m3_planned": 36,
+      "m2_present": 5,
+      "m2_absent": 31,
+      "m2_planned": 0,
+      "m3_present": 6,
+      "m3_absent": 30,
+      "m3_planned": 0,
       "m4_present": 0,
       "m4_absent": 0,
-      "m4_planned": 36
+      "m4_planned": 36,
+      "all_present": 19,
+      "all_absent": 89,
+      "teachers": 36
     },
     {
       "region": "Ranchi",
@@ -427569,14827 +427611,14832 @@ const KVS_DATA = {
       "m2_present": 15,
       "m2_absent": 26,
       "m2_planned": 0,
-      "m3_present": 7,
-      "m3_absent": 34,
+      "m3_present": 8,
+      "m3_absent": 33,
       "m3_planned": 0,
-      "m4_present": 0,
-      "m4_absent": 0,
-      "m4_planned": 41
+      "m4_present": 8,
+      "m4_absent": 33,
+      "m4_planned": 0,
+      "all_present": 67,
+      "all_absent": 97,
+      "teachers": 41
     },
     {
       "region": "Total",
-      "m1_present": 449,
-      "m1_absent": 373,
-      "m2_present": 277,
-      "m2_absent": 332,
-      "m2_planned": 213,
-      "m3_present": 159,
-      "m3_absent": 450,
-      "m3_planned": 213,
-      "m4_present": 49,
-      "m4_absent": 105,
-      "m4_planned": 668
+      "m1_present": 500,
+      "m1_absent": 322,
+      "m2_present": 367,
+      "m2_absent": 455,
+      "m2_planned": 0,
+      "m3_present": 247,
+      "m3_absent": 575,
+      "m3_planned": 0,
+      "m4_present": 156,
+      "m4_absent": 453,
+      "m4_planned": 213,
+      "all_present": 1270,
+      "all_absent": 1805,
+      "teachers": 822
     }
   ],
   "DCAIS_SCHOOLS": [
     {
-        "code": 1357,
-        "name": "CHANDINAGAR",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1379,
-        "name": "MEERUT DL",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1380,
-        "name": "MEERUT PL",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1381,
-        "name": "MEERUT SL",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1382,
-        "name": "MORADABAD",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1385,
-        "name": "MUZAFFARNAGAR (SHIFT 1)",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1390,
-        "name": "RAMPUR CRPF",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1395,
-        "name": "SARSAWA AFS",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1400,
-        "name": "BABUGARH CANTT EBS",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1402,
-        "name": "DADRI NTPC",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1421,
-        "name": "HINDAN 1",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1422,
-        "name": "HINDAN 2",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1431,
-        "name": "NOIDA (SHIFT 1)",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1452,
-        "name": "GHAZIABAD (SHIFT 1)",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1453,
-        "name": "GREATER NOIDA",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1455,
-        "name": "MURADNAGAR OF",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1704,
-        "name": "AGRA AFS 1",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1705,
-        "name": "AGRA CANTT 2",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1706,
-        "name": "AGRA CANTT 3",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1707,
-        "name": "ALIGARH",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1716,
-        "name": "BABINA CANTT",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1721,
-        "name": "BULANDSHAHAR (SHIFT 1)",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1726,
-        "name": "HAZRATPUR OEF",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1728,
-        "name": "JHANSI CANTT 1",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1729,
-        "name": "JHANSI CANTT 2",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1730,
-        "name": "JHANSI 3",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1750,
-        "name": "MATHURA MRN",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1751,
-        "name": "MATHURA BAAD",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1752,
-        "name": "MATHURA CANTT",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1756,
-        "name": "TALBEHAT",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2186,
-        "name": "ETAH",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2187,
-        "name": "MAHOBA",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2188,
-        "name": "HATHRAS",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2256,
-        "name": "ETAWAH",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2257,
-        "name": "LALITPUR",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2387,
-        "name": "BAOLI BAGHPAT",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2389,
-        "name": "SURAJPUR CISF",
-        "region": "Agra",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2417,
-        "name": "IDGAH",
-        "region": "Agra",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1001,
-        "name": "AHMEDABAD SAC",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1002,
-        "name": "AHMEDABAD CANTT 2",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1003,
-        "name": "AHMEDABAD SHAHIBAUG 1",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1004,
-        "name": "CHANDKHEDA ONGC",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1005,
-        "name": "SABARMATI",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1006,
-        "name": "ANKLESHWAR ONGC",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1007,
-        "name": "BARODA HARNI ROAD 1",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1008,
-        "name": "BARODA ARMY 2",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1009,
-        "name": "BARODA AFS MAKARPURA 3",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1010,
-        "name": "BARODA ONGC 4",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1011,
-        "name": "BHAVNAGAR PARA",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1012,
-        "name": "BHUJ AFS 1",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1013,
-        "name": "BHUJ CANTT 2",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1014,
-        "name": "CAMBAY ONGC",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1015,
-        "name": "DANTIWADA BSF",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1016,
-        "name": "DHRANGADHRA",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1017,
-        "name": "DIU",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1018,
-        "name": "DWARKA",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1019,
-        "name": "GANDHIDHAM IFFCO",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1020,
-        "name": "GANDHIDHAM RLY COLONY",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1021,
-        "name": "GANDHINAGAR CRPF",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1022,
-        "name": "GANDHINAGAR CANTT",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1023,
-        "name": "GANDHINAGAR 1",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1024,
-        "name": "HIMMATNAGAR",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1025,
-        "name": "JAMNAGAR AFS 1",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1026,
-        "name": "JAMNAGAR INF LINES 2",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1027,
-        "name": "JAMNAGAR 3",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1028,
-        "name": "SAMANA AFS",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1029,
-        "name": "JAMNAGAR INS VALSURA",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1030,
-        "name": "JETPUR",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1031,
-        "name": "JUNAGARH",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1032,
-        "name": "MEHSANA ONGC",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1033,
-        "name": "NALIYA AFS",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1034,
-        "name": "OKHA",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1035,
-        "name": "PORBANDER",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1036,
-        "name": "RAJKOT",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1037,
-        "name": "SILVASSA",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1038,
-        "name": "SURAT ICHCHNATH 1",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1039,
-        "name": "SURAT KRIBHCO 2",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1040,
-        "name": "SURAT ONGC 3",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1041,
-        "name": "VALLABH VIDYANAGAR",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1042,
-        "name": "VIRAMGAM",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1043,
-        "name": "WADSAR AFS",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1102,
-        "name": "1102 DHAR",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2085,
-        "name": "PANCHMAHAL GODHRA",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2194,
-        "name": "DARJEEPURA AFS BARODA",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2195,
-        "name": "DAHOD RAILWAY COLONY",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2371,
-        "name": "PATAN",
-        "region": "Ahmedabad",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2445,
-        "name": "GANDHIDHAM DPA",
-        "region": "Ahmedabad",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1044,
-        "name": "ASC BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1045,
-        "name": "DRDO BANGALORE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1046,
-        "name": "HEBBAL BANGALORE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1047,
-        "name": "IISC BANGALORE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1048,
-        "name": "NAL BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1049,
-        "name": "MALLESHWARAM BANGALORE SH1",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1050,
-        "name": "MEG CENTRE BANGALORE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1051,
-        "name": "AFS JALAHALLI 1 BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1052,
-        "name": "AFS JALAHALLI 2 BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1053,
-        "name": "MG RLY BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1054,
-        "name": "AFS YELAHANKA BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1055,
-        "name": "CRPF YELAHANKA BANGALORE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1056,
-        "name": "WAP YELAHANKA BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1057,
-        "name": "BELGAUM CANTT 2",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1058,
-        "name": "AFS SAMBRA",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1059,
-        "name": "BELLARY",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1060,
-        "name": "BEML NAGAR KOLAR",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1061,
-        "name": "AFS BIDAR",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1062,
-        "name": "VIJAYAPURA",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1065,
-        "name": "NDMC DONIMALAI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1071,
-        "name": "GULBARGA KALABURAGI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1072,
-        "name": "HASSAN",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1073,
-        "name": "HOSPET",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1074,
-        "name": "DHARWAD",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1075,
-        "name": "HUBLI 1",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1076,
-        "name": "HUBLI 2",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1081,
-        "name": "MANGALURU 1",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1082,
-        "name": "MANGALURU 2",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1083,
-        "name": "MYSURU",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1085,
-        "name": "RAICHUR",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1086,
-        "name": "TUMKUR",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2060,
-        "name": "KARWAR",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2064,
-        "name": "KODAGU",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2116,
-        "name": "BELGAUM 3",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2117,
-        "name": "BAGALKOT",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2167,
-        "name": "KOPPAL",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2168,
-        "name": "DAVANGERE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2169,
-        "name": "SHIVAMOGGA",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2246,
-        "name": "KRISHNARAJA PURAM BANGALORE",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2284,
-        "name": "CHAMRAJ NAGAR",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2299,
-        "name": "HAVERI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2300,
-        "name": "MANDYA",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2301,
-        "name": "CHIKODI",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2306,
-        "name": "UDUPI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2314,
-        "name": "HUTTI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2342,
-        "name": "KADRIMIDRI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2354,
-        "name": "CHANNAPATNA",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2377,
-        "name": "GANGAVATHI",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2381,
-        "name": "BRBNMPL MYSURU",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2385,
-        "name": "2385 GAURIBIDANUR",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2418,
-        "name": "YESHWANTHPUR RAILWAY BANGALORE",
-        "region": "Bangalore",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2438,
-        "name": "SADALAGA",
-        "region": "Bangalore",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1087,
-        "name": "1087 AMLA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1088,
-        "name": "1088 BARWAHA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1090,
-        "name": "1090 BHIND",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1091,
-        "name": "1091 BAIRAGARH",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1092,
-        "name": "1092 BHOPAL 1",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1093,
-        "name": "KV NO. 2 BHOPAL",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1094,
-        "name": "1094 BHOPAL 3 SHIFT 1",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1095,
-        "name": "1095 SEHORE",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1096,
-        "name": "1096 BINA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1101,
-        "name": "1101 DEWAS",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1103,
-        "name": "1103 GUNA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1104,
-        "name": "1104 GWALIOR 1 SHIFT 1",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1105,
-        "name": "1105 GWALIOR 2",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1106,
-        "name": "1106 GWALIOR 3",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1107,
-        "name": "1107 GWALIOR 4",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1108,
-        "name": "1108 GWALIOR 5",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1109,
-        "name": "KV BAIRAGARH BHOPAL",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1110,
-        "name": "1110 INDORE 1 SHIFT 1",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1111,
-        "name": "1111 INDORE 2",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1112,
-        "name": "1112 MHOW",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1113,
-        "name": "1113 ITARSI OF",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1114,
-        "name": "1114 ITARSI CPE",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1115,
-        "name": "1115 JHABUA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1117,
-        "name": "1117 KARERA ITBP",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1118,
-        "name": "1118 KHANDWA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1119,
-        "name": "1119 KHARGONE",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1120,
-        "name": "1120 MANDSAUR",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1121,
-        "name": "1121 MORENA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1126,
-        "name": "1126 NARMADANAGAR",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1127,
-        "name": "1127 NEEMUCH 1",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1128,
-        "name": "1128 NEPANAGAR",
-        "region": "Bhopal",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1130,
-        "name": "1130 PACHMARHI",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1133,
-        "name": "1133 RATLAM",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1134,
-        "name": "1134 SARNI",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1135,
-        "name": "1135 SEONIMALWA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1136,
-        "name": "1136 SHIVPURI ITBP",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1137,
-        "name": "1137 UJJAIN",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1138,
-        "name": "1138 VIDISHA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1139,
-        "name": "1139 GAILGUNA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1925,
-        "name": "1925 SHAJAPUR",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2061,
-        "name": "2061 MUNGAOLI",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2093,
-        "name": "2093 BARWANI",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2123,
-        "name": "2123 SHEOPUR",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2146,
-        "name": "2146 DATIA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2199,
-        "name": "2199 BANGRASIA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2200,
-        "name": "2200 RAISEN",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2201,
-        "name": "2201 BETUL",
-        "region": "Bhopal",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2202,
-        "name": "2202 BURHANPUR",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2203,
-        "name": "2203 HARDA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2248,
-        "name": "2248 TIKAMGARH",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2295,
-        "name": "2295 KASRAWAD",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2320,
-        "name": "AMBAH",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2327,
-        "name": "2327 TEKANPUR BSF",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2339,
-        "name": "2339 CHANDERI",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2341,
-        "name": "2341 GANJBASODA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2343,
-        "name": "2343 MULTAI",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2345,
-        "name": "2345 NEEMUCH 2",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2356,
-        "name": "2356 DABRA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2410,
-        "name": "2410 SHAMGARH",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2414,
-        "name": "2414 GWALIOR CRPF",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2416,
-        "name": "2416 AGARMALWA",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2422,
-        "name": "2422 ALIRAJPUR",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2433,
-        "name": "2433 IIT INDORE",
-        "region": "Bhopal",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1289,
-        "name": "Abohar",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1295,
-        "name": "Baddowal Cantt",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1296,
-        "name": "Barnala",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1297,
-        "name": "Bathinda 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1298,
-        "name": "Bathinda 4",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1299,
-        "name": "Bathinda Cantt 5",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1300,
-        "name": "Bathinda 3",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1301,
-        "name": "Chandigarh OCF 29",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1302,
-        "name": "Chandigarh BRD 3",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1303,
-        "name": "Chandigarh Highgrounds",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1304,
-        "name": "Chandigarh 31",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1305,
-        "name": "Chandigarh 47 (Shift 1)",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1308,
-        "name": "Mullanpur",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1309,
-        "name": "Zirakpur",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1310,
-        "name": "Dappar",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1311,
-        "name": "Faridkot",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1312,
-        "name": "Ferozepur Cantt 1",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1313,
-        "name": "Ferozepur Cantt 2",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1314,
-        "name": "Halwara 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1315,
-        "name": "Halwara 2",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1319,
-        "name": "BSF Jalalabad",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1321,
-        "name": "Hussainpur 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1322,
-        "name": "Kapurthala",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1328,
-        "name": "Nabha Cantt",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1335,
-        "name": "Patiala 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1336,
-        "name": "Patiala 2",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1337,
-        "name": "Patiala Cantt 3",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1645,
-        "name": "Adampur 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1646,
-        "name": "Adampur 2",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1650,
-        "name": "Amritsar Cantt 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1652,
-        "name": "Amritsar 3",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1667,
-        "name": "Gurdaspur Tibri Cantt",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1669,
-        "name": "Jalandhar Cantt 1",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1670,
-        "name": "Jalandhar Cantt 2",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1671,
-        "name": "Jalandhar Cantt 3",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1672,
-        "name": "Jalandhar Cantt 4",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1673,
-        "name": "Jalandhar Suranassi",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1686,
-        "name": "LEH",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1687,
-        "name": "Nangal Bhur",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1690,
-        "name": "Pathankot 1",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1691,
-        "name": "Pathankot 2",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1692,
-        "name": "Pathankot 3",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1693,
-        "name": "Pathankot 4",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1696,
-        "name": "BSF Shikar",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2106,
-        "name": "Hussainpur 2",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2161,
-        "name": "CRPF Saraikhas",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 2162,
-        "name": "Bhikiwind",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 2163,
-        "name": "BSF Amarkot",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2212,
-        "name": "Mohali",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 2213,
-        "name": "BSF KMS Wala",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2215,
-        "name": "Ubhawal",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 2216,
-        "name": "Fazilka",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2217,
-        "name": "Fatehgarh Sahib",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2249,
-        "name": "Bhunga",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2281,
-        "name": "Sliet",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2335,
-        "name": "Khanpur",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2437,
-        "name": "IIT Ropar",
-        "region": "Chandigarh",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2447,
-        "name": "Bathinda CUP",
-        "region": "Chandigarh",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1283,
-        "name": "PORT BLAIR 1",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1284,
-        "name": "PORT BLAIR 2",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1759,
-        "name": "ARAKKONAM 1",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1760,
-        "name": "THAKKOLAM ARAKKONAM 2",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1761,
-        "name": "ARUVANKADU",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1762,
-        "name": "OOTY",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1763,
-        "name": "WELLINGTON",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1766,
-        "name": "CHENNAI CLRI",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1767,
-        "name": "CHENNAI ANNANAGAR",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1768,
-        "name": "CHENNAI ASHOKNAGAR",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1769,
-        "name": "CHENNAI AFS AVADI",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1770,
-        "name": "CHENNAI CRPF AVADI",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1771,
-        "name": "CHENNAI HVF AVADI",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1772,
-        "name": "CHENNAI OCF AVADI",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1773,
-        "name": "CHENNAI DGQA",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1774,
-        "name": "CHENNAI GILL NAGAR",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1775,
-        "name": "CHENNAI IIT",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1776,
-        "name": "CHENNAI ISLAND GROUNDS",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1777,
-        "name": "CHENNAI MINAMBAKKAM",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1778,
-        "name": "CHENNAI TAMBARAM 1",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1779,
-        "name": "CHENNAI TAMBARAM 2",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1786,
-        "name": "COIMBATORE",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1787,
-        "name": "SULUR",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1788,
-        "name": "KALPAKKAM 1",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1789,
-        "name": "KALPAKKAM 2",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1790,
-        "name": "KARAIKUDI",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1794,
-        "name": "MADURAI 1",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1796,
-        "name": "MANDAPAM",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1801,
-        "name": "PONDICHERRY 1 SHIFT 1",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1802,
-        "name": "PONDICHERRY 2",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1803,
-        "name": "TRICHY 1",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1804,
-        "name": "TRICHY 2",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1809,
-        "name": "VIJAYANARAYANAM",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1936,
-        "name": "MADURAI 2",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1937,
-        "name": "RAMESHWARAM",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2096,
-        "name": "THIRUVANNAMALAI",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2107,
-        "name": "SIVAGANGA",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2108,
-        "name": "THANJAVUR",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2121,
-        "name": "DHARMAPURI",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2127,
-        "name": "DINDIGUL",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2147,
-        "name": "MAHE",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2148,
-        "name": "NAGERKOIL",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2191,
-        "name": "KARAIKKAL",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2192,
-        "name": "VIRUDHUNAGAR",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2193,
-        "name": "PERAMBALUR",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2259,
-        "name": "NEYVELI",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2280,
-        "name": "THIRUVARUR",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2319,
-        "name": "TRICHY GOLDEN ROCK 3",
-        "region": "Chennai",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2413,
-        "name": "UDUMALPET",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2432,
-        "name": "ITBP IDAYAPATTI",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2434,
-        "name": "RTC ITBP ILLUPPAIKUDI",
-        "region": "Chennai",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1132,
-        "name": "1132 RAJGARH",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1347,
-        "name": "ALMORA",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1348,
-        "name": "BANBASA CANTT",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1349,
-        "name": "BANBASA NHPC",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1356,
-        "name": "BHIMTAL",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1358,
-        "name": "DDN-FRI",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1359,
-        "name": "DDN-IIP",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1360,
-        "name": "DDN-IMA",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1361,
-        "name": "ITBPDDN-1",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1362,
-        "name": "DDN-OLF",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1363,
-        "name": "DDN-ONGC",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1364,
-        "name": "BIRPUR",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1365,
-        "name": "UPPERCAMP",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1367,
-        "name": "HBK-DDN1",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1368,
-        "name": "HBK-DDN2",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1369,
-        "name": "OFD-DDN",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1370,
-        "name": "DHARCHULA-NHPC",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1371,
-        "name": "GAUCHAR ITBP",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1372,
-        "name": "GWALDOM",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1373,
-        "name": "HALDWANI-1",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1374,
-        "name": "HARDWAR",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1375,
-        "name": "JOSHIMATH",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1376,
-        "name": "KASHIPUR",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1377,
-        "name": "KAUSANI",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1378,
-        "name": "LANSDOWNE",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1383,
-        "name": "MUKTESHWAR",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1384,
-        "name": "MUSSORIE",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1386,
-        "name": "NEW-TEHRI",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1387,
-        "name": "PAURI GARHWAL",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1388,
-        "name": "PITHORAGARH",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1389,
-        "name": "RAIWALA",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1391,
-        "name": "RANIKHET",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1392,
-        "name": "RISHIKESH",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1393,
-        "name": "ROORKEE-1",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1394,
-        "name": "ROORKEE-2",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1398,
-        "name": "SRINAGAR-SSB",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1399,
-        "name": "UTTARKASHI",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1927,
-        "name": "AUGUSTYAMUNI",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1928,
-        "name": "LOHAGHAT",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1929,
-        "name": "MERTHI",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1930,
-        "name": "RAJGARI",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1944,
-        "name": "SAURKHAND",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2133,
-        "name": "GOPESHWAR",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2204,
-        "name": "BAGESHWAR",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2392,
-        "name": "KHATIMA",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 2427,
-        "name": "Champawat",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2462,
-        "name": "KOTDWAR",
-        "region": "Dehradun",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2513,
-        "name": "KV ROORKEE / DEHRADUN",
-        "region": "Dehradun",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1290,
-        "name": "Haryana/1290 AMBALA CANTT 1",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1291,
-        "name": "Haryana/1291 AMBALA CANTT 2",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1292,
-        "name": "Haryana/1292 AMBALA CANTT 3",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1293,
-        "name": "Haryana/1293 AMBALA CANTT 4",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1294,
-        "name": "Haryana/1294 ITBP RAMGARH BHANU",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1306,
-        "name": "Haryana/1306 CHANDIMANDIR 1",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1307,
-        "name": "Haryana/1307 CHANDIMANDIR 2",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1316,
-        "name": "Himachal/1316 HAMIRPUR",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1317,
-        "name": "Haryana/1317 HARSINGPURA",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1318,
-        "name": "Haryana/1318 HISSAR CANTT",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1320,
-        "name": "Haryana/1320 JHAJJAR",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1323,
-        "name": "Haryana/1323 KARNAL",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1324,
-        "name": "Himachal/1324 AFS KASAULI",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1325,
-        "name": "Himachal/1325 SUBATHU",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1326,
-        "name": "Himachal/1326 SAINJ",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1327,
-        "name": "Himachal/1327 MANDI",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1329,
-        "name": "Himachal/1329 NADAUN HP",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1330,
-        "name": "Haryana/1330 NAHARA",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1331,
-        "name": "Himachal/1331 NALETI",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1332,
-        "name": "Himachal/1332 PALAMPUR",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1333,
-        "name": "Haryana/1333 PALUWAS",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1338,
-        "name": "Haryana/1338 GC CRPF PINJORE",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1339,
-        "name": "Himachal/1339 RECONG PEO",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1340,
-        "name": "Haryana/1340 ROHTAK",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1341,
-        "name": "Himachal/1341 ITBP SARAHAN",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1342,
-        "name": "Himachal/1342 JUTOGH",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1343,
-        "name": "Himachal/1343 SHIMLA JAKHOO HILLS",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1344,
-        "name": "Haryana/1344 AFS SIRSA 1",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1345,
-        "name": "Haryana/1345 SIRSA 2",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1346,
-        "name": "Himachal/1346 YOL CANTT",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1414,
-        "name": "Haryana/1414 FARIDABAD 1",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1415,
-        "name": "Haryana/1415 FARIDABAD 2",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1416,
-        "name": "Haryana/1416 FARIDABAD 3",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1418,
-        "name": "Haryana/1418 AFS GURGAON 1 SHIFT 1",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1420,
-        "name": "Haryana/1420 SOHNA ROAD GURGAON 2",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1454,
-        "name": "Haryana/1454 NSG MANESAR",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1456,
-        "name": "Haryana/1456 PALWAL",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1457,
-        "name": "Haryana/1457 RAGHUNATHPURA NARNAUL",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1458,
-        "name": "Haryana/1458 REWARI",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1649,
-        "name": "Himachal/1649 ALHILAL",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1656,
-        "name": "Himachal/1656 BAKLOH",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1658,
-        "name": "Himachal/1658 BANIKHET",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1661,
-        "name": "Himachal/1661 BHANALA",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1662,
-        "name": "Himachal/1662 NHPC HEP CHAMERA 1",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1663,
-        "name": "Himachal/1663 CHAMERA 2",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1666,
-        "name": "Himachal/1666 DHARAMSHALA CANTT",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2075,
-        "name": "Himachal/2075 KEYLONG LAHAUL SPITI",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2214,
-        "name": "Himachal/2214 BANGANA",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2235,
-        "name": "Haryana/2235 BHAKLI",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2276,
-        "name": "Himachal/2276 GHUMARWIN",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2296,
-        "name": "Himachal/2296 SALOH",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2322,
-        "name": "Haryana/2322 MATHANA",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2330,
-        "name": "Haryana/2330 BUDAYAN JIND",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2331,
-        "name": "Himachal/2331 SANDHOLE",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2346,
-        "name": "Haryana/2346 MATANHAIL",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2347,
-        "name": "Haryana/2347 FATEHABAD",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2370,
-        "name": "Haryana/2370 SAMALKHA BEHOLI",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2400,
-        "name": "Haryana/2400 GC CRPF SONEPAT",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2404,
-        "name": "Haryana/2404 GC CRPF KADARPUR",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2439,
-        "name": "Haryana/2439 BILASPUR",
-        "region": "Gurugram",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2444,
-        "name": "Himachal/2444 DHARAMPUR",
-        "region": "Gurugram",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1501,
-        "name": "ANANTAPUR",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1502,
-        "name": "INS KALINGA",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1503,
-        "name": "NFC NAGAR",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1504,
-        "name": "GOOTY",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1505,
-        "name": "GUNTAKAL",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1506,
-        "name": "GUNTUR (Shift 2)",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1507,
-        "name": "GACHIBOWLI",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1508,
-        "name": "BEGUMPET",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1509,
-        "name": "CRPF BARKAS",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1510,
-        "name": "AFA HYDERABAD 1",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1511,
-        "name": "AFA HYDERABAD 2",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1512,
-        "name": "GOLCONDA 1",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1513,
-        "name": "GOLCONDA 2",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1514,
-        "name": "DRDO KANCHANBAGH",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1515,
-        "name": "NPA SHIVRAMAPALLY",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1516,
-        "name": "UPPAL 1",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1517,
-        "name": "UPPAL 2",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1518,
-        "name": "BOLARUM",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1519,
-        "name": "BOWENPALLY",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1520,
-        "name": "AFS HAKIMPET",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1521,
-        "name": "PICKET",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1522,
-        "name": "TIRUMALAGIRI",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1523,
-        "name": "KURNOOL",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1524,
-        "name": "MACHILIPATNAM",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1525,
-        "name": "OF MEDAK",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1526,
-        "name": "ONGC RAJAHMUNDRY",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1527,
-        "name": "RAMAGUNDAM",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1528,
-        "name": "SRIKAKULAM",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1529,
-        "name": "SURYALANKA",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1530,
-        "name": "TIRUPATI 1 (Shift 1)",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1531,
-        "name": "TIRUPATI 2",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1532,
-        "name": "VIJAYAWADA 1",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1533,
-        "name": "VIJAYAWADA 2",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1534,
-        "name": "MALKAPURAM",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1535,
-        "name": "NAD",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1536,
-        "name": "NAUSENABAUGH 1",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1537,
-        "name": "NAUSENABAUGH 2",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1538,
-        "name": "SVN 1",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1539,
-        "name": "SRIVIJAYANAGAR 2",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1540,
-        "name": "STEEL PLANT",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1541,
-        "name": "WALTAIR",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2008,
-        "name": "ADILABAD",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2077,
-        "name": "KADAPA",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2078,
-        "name": "KHAMMAM",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2079,
-        "name": "WARANGAL",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2091,
-        "name": "ELURU",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2092,
-        "name": "VIZIANAGARAM",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2103,
-        "name": "VENKATAGIRI",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2119,
-        "name": "ONGOLE",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2153,
-        "name": "MAHABUBNAGAR",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2155,
-        "name": "NALGONDA",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2156,
-        "name": "NELLORE",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2247,
-        "name": "KARIMNAGAR",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2279,
-        "name": "UOH",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2287,
-        "name": "MIRYALAGUDA",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2289,
-        "name": "TENALI",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2293,
-        "name": "MAHABUBABAD",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2305,
-        "name": "SIRCILLA",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2308,
-        "name": "BODHAN",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2309,
-        "name": "JHARASANGAM",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2318,
-        "name": "RAJAMPET",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2325,
-        "name": "KAKINADA",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2329,
-        "name": "MANCHERIAL",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2344,
-        "name": "SATTENAPALLI",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2372,
-        "name": "RAJAMAPLLI",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2373,
-        "name": "BHONGIR",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2379,
-        "name": "NIZAMABAD",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2388,
-        "name": "SIDDIPET",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2402,
-        "name": "KANDUKUR TOWN",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2403,
-        "name": "IRLAPADU",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2450,
-        "name": "IIT TIRUPATI",
-        "region": "Hyderabad",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2492,
-        "name": "KV KADAPA / HYDERABAD",
-        "region": "Hyderabad",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1592,
-        "name": "AJMER 1",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1593,
-        "name": "AJMER 2",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1594,
-        "name": "NASIRABAD",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1595,
-        "name": "ALWAR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1596,
-        "name": "ITRANA",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1597,
-        "name": "BSF ANOOPGARH",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1598,
-        "name": "AGPP ANTA",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1599,
-        "name": "SWRI AVIKANAGAR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1600,
-        "name": "BANSWARA",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1601,
-        "name": "BARAN",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1602,
-        "name": "BEAWAR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1603,
-        "name": "BHARATPUR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1604,
-        "name": "BHILWARA",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1605,
-        "name": "SAGAR ROAD BIKANER 1",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1606,
-        "name": "BIKANER 2",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1607,
-        "name": "AFS NAL BIKANER 3",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1608,
-        "name": "CHURU",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1609,
-        "name": "BSF DABLA",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1610,
-        "name": "CISF DEOLI",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1611,
-        "name": "AFS JAISALMER",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1612,
-        "name": "BAJAJ NAGAR JAIPUR 1",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1613,
-        "name": "JAIPUR CANTT 2",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1614,
-        "name": "MREC JAIPUR 3",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1615,
-        "name": "KHATIPURA JAIPUR 4",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1616,
-        "name": "MANSAROVER JAIPUR 5 (SH1)",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1617,
-        "name": "PRATAP NAGAR JAIPUR 6",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1618,
-        "name": "JALIPA CANTT",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1619,
-        "name": "UTTARLAI",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1620,
-        "name": "JHALAWAR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1621,
-        "name": "JHUNJHUNU",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1622,
-        "name": "BANAR JODHPUR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1623,
-        "name": "BSF JODHPUR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1624,
-        "name": "AFS JODHPUR 1",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1625,
-        "name": "ARMY JODHPUR 1",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1626,
-        "name": "AFS JODHPUR 2",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1627,
-        "name": "ARMY JODHPUR 2",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1628,
-        "name": "KOTA 1",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1629,
-        "name": "KOTA 2",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1630,
-        "name": "CRPF MOUNT ABU",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1631,
-        "name": "PHULERA",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1632,
-        "name": "BSF POKHRAN",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1634,
-        "name": "LALGARH JATTAN",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1635,
-        "name": "SHRI GANGANAGAR CANTT",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1636,
-        "name": "SIKAR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1637,
-        "name": "AFS SURATGARH 2",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1638,
-        "name": "AFS SURATGARH 1",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1639,
-        "name": "SURATGARH CANTT 2",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1640,
-        "name": "STPS SURATGARH",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1641,
-        "name": "SAWAI MADHOPUR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1642,
-        "name": "PRATAP NAGAR UDAIPUR 1",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1643,
-        "name": "EKLINGGARH UDAIPUR 2",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1933,
-        "name": "GANGANAGAR CITY",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1934,
-        "name": "KARAULI",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2012,
-        "name": "KHETRINAGAR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2099,
-        "name": "DUNGARPUR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2120,
-        "name": "CHITTORGARH",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2173,
-        "name": "BSF RAMGARH",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2174,
-        "name": "BSF RAISINGHNAGAR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2176,
-        "name": "DEOGARH",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2177,
-        "name": "BSF KHAJUWALA",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2253,
-        "name": "TONK",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2261,
-        "name": "INDERPURA",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2262,
-        "name": "CHHABRA TPP",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2286,
-        "name": "JALORE",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2292,
-        "name": "CUR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2294,
-        "name": "BUNDI",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2297,
-        "name": "JAISINDHAR",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2298,
-        "name": "DAUSA",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2303,
-        "name": "HANUMANGARH",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2337,
-        "name": "NAGAUR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2340,
-        "name": "CISF JAIPUR 7",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2350,
-        "name": "IIT JODHPUR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2353,
-        "name": "DHOLPUR",
-        "region": "Jaipur",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2375,
-        "name": "TINVARI",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2376,
-        "name": "PALI",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2411,
-        "name": "BANDIKUI",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2426,
-        "name": "PRATAPGARH",
-        "region": "Jaipur",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1235,
-        "name": "Adra",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1236,
-        "name": "Alipurduar",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1237,
-        "name": "Andal",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1238,
-        "name": "Asansol",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1239,
-        "name": "Bagdora AFS",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1240,
-        "name": "Bengdubi",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1241,
-        "name": "Berhampore",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1242,
-        "name": "Binnaguri 1",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1243,
-        "name": "Binnaguri 2",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1244,
-        "name": "Burdwan",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1246,
-        "name": "Chittaranjan",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1247,
-        "name": "Cooch Behar",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1248,
-        "name": "Durgapur CMERI",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1249,
-        "name": "Durgapur CRPF",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1250,
-        "name": "Farakka NTPC",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1251,
-        "name": "Malda NHPC",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1252,
-        "name": "Gangtok",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1253,
-        "name": "Raiganj Govindpur BSF",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1254,
-        "name": "Haldia IOC",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1255,
-        "name": "Hasimara",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1256,
-        "name": "Kalimpong",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1257,
-        "name": "Sukna Khaprail",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1258,
-        "name": "Kalaikunda 1",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1259,
-        "name": "Kalaikunda 2",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1260,
-        "name": "Kharagpur 1 IIT",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1261,
-        "name": "Kharagpur 2 Rly",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1262,
-        "name": "Bamangachi",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1263,
-        "name": "Barrackpore AFS",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1264,
-        "name": "Barrackpore Army",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1265,
-        "name": "Cossipore",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1266,
-        "name": "Ballygunge",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1267,
-        "name": "Command Hospital",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1268,
-        "name": "Dum Dum OF",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1269,
-        "name": "Fort William",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1270,
-        "name": "Garden Reach",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1271,
-        "name": "Joka IIM",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1272,
-        "name": "Salt Lake 1",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1273,
-        "name": "Salt Lake 2",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1274,
-        "name": "Santragachi",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1275,
-        "name": "Ishapore 1",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1276,
-        "name": "Ishapore 2",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1277,
-        "name": "Kanchrapara 1",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1278,
-        "name": "Kanchrapara 2",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1279,
-        "name": "Kankinara",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1282,
-        "name": "Panagarh",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1285,
-        "name": "Salboni",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1286,
-        "name": "Salua AFS",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1287,
-        "name": "Sevoke Road",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1288,
-        "name": "Teesta NHPC Singtam",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2082,
-        "name": "Balurghat",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2086,
-        "name": "Birbhum",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2111,
-        "name": "Ranaghat",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2115,
-        "name": "Teesta NHPC Rambi",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2178,
-        "name": "BSF Krishna Nagar",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2179,
-        "name": "Raninagar BSF",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2180,
-        "name": "Gandhinagar BSF",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2181,
-        "name": "Tarakeswar",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2182,
-        "name": "Bolpur",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2183,
-        "name": "Aradhpur",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2184,
-        "name": "Baikunthpur BFS",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2338,
-        "name": "Bandel",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2368,
-        "name": "Kharagpur Rly Col",
-        "region": "Kolkata",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2415,
-        "name": "NFR New Jalpaiguri",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2419,
-        "name": "GC CRPF Siliguri",
-        "region": "Kolkata",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1350,
-        "name": "BAREILLY AFS-1350",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1351,
-        "name": "BAREILLY-JLA-1351",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1352,
-        "name": "BAREILLY-JRC-1352",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1353,
-        "name": "BAREILLY-IFFCO-1353",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1354,
-        "name": "BAREILLY-NER-1354",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1355,
-        "name": "BAREILLY-IVRI-1355",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1396,
-        "name": "SHAHJAHANPUR-CANTT-SHIFT-1-1396",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1397,
-        "name": "SHAHJAHANPUR-OCF-SHIFT-1-1397",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1717,
-        "name": "LUCKNOW-BKT-1717",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1718,
-        "name": "BALRAMPUR-1718",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1719,
-        "name": "BARABANKI-1719",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1722,
-        "name": "DIBIYAPUR-NTPC-1722",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1723,
-        "name": "FAIZABAD-CANTT-1723",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1724,
-        "name": "FATEHGARH-RRC-1724",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1727,
-        "name": "JAGDISHPUR-BHEL-1727",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1731,
-        "name": "KANPUR-IIT-1731",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1732,
-        "name": "KANPUR-CANTT-SHIFT-1-1732",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1733,
-        "name": "KANPUR-NO.1-ARMAPUR-1733",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1734,
-        "name": "KANPUR-NO.2-ARMAPUR-1734",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1735,
-        "name": "KANPUR-NO.1-CHAKERI-1735",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1736,
-        "name": "KANPUR-NO.2-CHAKERI-1736",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1737,
-        "name": "KANPUR-NO.3-CHAKERI-1737",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1738,
-        "name": "KANPUR-OEF-1738",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1739,
-        "name": "KANPUR-RAKSHA VIHAR-1739",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1740,
-        "name": "LUCKNOW-AMC-SHIFT-1-1740",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1741,
-        "name": "LUCKNOW-IIM-1741",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1742,
-        "name": "LUCKNOW-RDSO-1742",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1743,
-        "name": "LUCKNOW-SGPGI-1743",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1744,
-        "name": "LUCKNOW-ALIGANJ-SHIFT-1-1744",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yes"
-    },
-    {
-        "code": 1745,
-        "name": "LUCKNOW-CANTT-1745",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1746,
-        "name": "LUCKNOW-GOMTINAGAR-SHIFT-1-1746",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1747,
-        "name": "LUCKNOW-CRPF-SHIFT-1-1747",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1748,
-        "name": "LUCKNOW-MEMAURA-1748",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 1754,
-        "name": "RAEBARELI-SHIFT-1-1754",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 1755,
-        "name": "SITAPUR-SHIFT-1-1755",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1757,
-        "name": "UNNAO-1757",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 2083,
-        "name": "BADAUN-2083",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2105,
-        "name": "MATI AKBARPUR-SHIFT-1-2105",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2122,
-        "name": "PILIBHIT-2122",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2143,
-        "name": "LAKHIMPUR KHIRI-SHIFT-1-2143",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 2283,
-        "name": "SHIVGARH-2283",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2290,
-        "name": "HARDOI-2290",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2312,
-        "name": "SHRAWASTI-2312",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2367,
-        "name": "RAIBARELI-MCF-LALGANJ-2367",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "No"
-    },
-    {
-        "code": 2420,
-        "name": "PALIAKALA-LAKHIMPUR-2420",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2425,
-        "name": "NANPARA-BAHRAICH-2425",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 2428,
-        "name": "MADHUPURI-FATEHPUR-2428",
-        "region": "Lucknow",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yes"
-    },
-    {
-        "code": 2429,
-        "name": "SUMERPUR-HAMIRPUR-2429",
-        "region": "Lucknow",
-        "m1": "No",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "No"
-    },
-    {
-        "code": 1066,
-        "name": "Goa/1066-BAMBOLIM",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1067,
-        "name": "Goa/1067-INS MANDOVI",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1068,
-        "name": "Goa/1068-PONDA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1069,
-        "name": "Goa/1069-VASCO 1",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1070,
-        "name": "Goa/1070-VASCO 2",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1089,
-        "name": "Maharashtra/1089-BHANDARA",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1097,
-        "name": "Maharashtra/1097-CHANDA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1099,
-        "name": "Maharashtra/1099-CHANDRAPUR",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1116,
-        "name": "Maharashtra/1116-KAMPTEE",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1122,
-        "name": "Maharashtra/1122-CRPF NAGPUR",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1123,
-        "name": "Maharashtra/1123-VSN NAGPUR",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1124,
-        "name": "Maharashtra/1124-AJNI NAGPUR (Shift 1)",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1125,
-        "name": "Maharashtra/1125-AMBAJHARI",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1129,
-        "name": "Maharashtra/1129-NEW MAJARI",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1131,
-        "name": "Maharashtra/1131-PULGAON",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1194,
-        "name": "Maharashtra/1194-AHMEDNAGAR 1",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1195,
-        "name": "Maharashtra/1195-AHMEDNAGAR 2",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1196,
-        "name": "Maharashtra/1196-AHMEDNAGAR 3",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1197,
-        "name": "Maharashtra/1197-AURANGABAD (Shift 1)",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1198,
-        "name": "Maharashtra/1198-BHUSAWAL 1",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1199,
-        "name": "Maharashtra/1199-DEVLALI 1",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1200,
-        "name": "Maharashtra/1200-DEVLALI 2",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1201,
-        "name": "Maharashtra/1201-NASIK ROAD 1",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1202,
-        "name": "Maharashtra/1202-NASIK ROAD 2",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1203,
-        "name": "Maharashtra/1203-OJHAR",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1204,
-        "name": "Maharashtra/1204-JALGAON",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1205,
-        "name": "Maharashtra/1205-NAD KARANJA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1206,
-        "name": "Maharashtra/1206-LONAVALA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1207,
-        "name": "Maharashtra/1207-MANMAD",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1208,
-        "name": "Maharashtra/1208-CRPF MUDKHED",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1209,
-        "name": "Maharashtra/1209-AMBARNATH (Shift 1)",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1210,
-        "name": "Maharashtra/1210-BHANDUP (Shift 1)",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1211,
-        "name": "Maharashtra/1211-COLABA 1",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1212,
-        "name": "Maharashtra/1212-COLABA 2",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1213,
-        "name": "Maharashtra/1213-COLABA 3",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1214,
-        "name": "Maharashtra/1214-IIT POWAI",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1215,
-        "name": "Maharashtra/1215-INS HAMLA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1216,
-        "name": "Maharashtra/1216-KOLIWADA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1217,
-        "name": "Maharashtra/1217-MANKHURD",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1218,
-        "name": "Maharashtra/1218-ONGC PANVEL",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1219,
-        "name": "Maharashtra/1219-AFS THANE (Shift 2)",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1220,
-        "name": "Maharashtra/1220-DEHUROAD 1",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1221,
-        "name": "Maharashtra/1221-DEHUROAD 2",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1222,
-        "name": "Maharashtra/1222-SC PUNE",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1223,
-        "name": "Maharashtra/1223-AFS PUNE 1",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1224,
-        "name": "Maharashtra/1224-AFS PUNE 2",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1225,
-        "name": "Maharashtra/1225-9 BRD PUNE 3",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1226,
-        "name": "Maharashtra/1226-ARMY AREA PUNE",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1227,
-        "name": "Maharashtra/1227-BEG PUNE",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1228,
-        "name": "Maharashtra/1228-CME PUNE",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1229,
-        "name": "Maharashtra/1229-GANESHKHIND",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1230,
-        "name": "Maharashtra/1230-IAT GIRINAGAR",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1231,
-        "name": "Maharashtra/1231-KHADAKVASLA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1232,
-        "name": "Maharashtra/1232-RANGE HILLS ESTATE",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1233,
-        "name": "Maharashtra/1233-SHOLAPUR",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1234,
-        "name": "Maharashtra/1234-VARANGAON",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2088,
-        "name": "Maharashtra/2088-YAWATMAL",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2101,
-        "name": "Maharashtra/2101-DHULE",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2196,
-        "name": "Maharashtra/2196-SCR NANDED",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2197,
-        "name": "Maharashtra/2197-BSF CHAKUR",
-        "region": "Mumbai",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2198,
-        "name": "Maharashtra/2198-CRPF TALEGAON",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2310,
-        "name": "Maharashtra/2310-WARDHA",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2384,
-        "name": "Maharashtra/2384-WASHIM",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2390,
-        "name": "Maharashtra/2390-PARBHANI",
-        "region": "Mumbai",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1542,
-        "name": "AMBIKAPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1543,
-        "name": "BACHELI",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1544,
-        "name": "BAIKUNTPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1546,
-        "name": "BMY BHILAI",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1547,
-        "name": "DURG",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1548,
-        "name": "BILASPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1550,
-        "name": "CHIRIMIRI",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1552,
-        "name": "DANTEWADA",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1555,
-        "name": "DONGARGARH",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1564,
-        "name": "JAGDALPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1566,
-        "name": "JASHPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1568,
-        "name": "JHAGRAKHAND",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1571,
-        "name": "KIRANDUL",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1573,
-        "name": "KORBA 2",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1574,
-        "name": "KORBA 3",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1575,
-        "name": "KORBA 4",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1576,
-        "name": "MAHASAMUND",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1578,
-        "name": "MANENDRAGARH",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1581,
-        "name": "RAIGARH",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1582,
-        "name": "RAIPUR 1 (Shift 1)",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1583,
-        "name": "RAIPUR 2",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2080,
-        "name": "DHAMTARI",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2081,
-        "name": "KANKER",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2152,
-        "name": "KHAIRAGARH",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2236,
-        "name": "CISF BHILAI",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2264,
-        "name": "RAJNANDGAON",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2288,
-        "name": "JANJGIR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2313,
-        "name": "NARAYANPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2351,
-        "name": "BIJAPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2352,
-        "name": "SUKMA",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2357,
-        "name": "NAYA RAIPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2364,
-        "name": "KURUD",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2365,
-        "name": "SARAIPALI",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2369,
-        "name": "KAWARDHA",
-        "region": "Raipur",
-        "m1": "Yes",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2396,
-        "name": "CRPF BILASPUR",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2423,
-        "name": "KONDAGAON",
-        "region": "Raipur",
-        "m1": "No",
-        "m2": "Yet to be Planned",
-        "m3": "Yet to be Planned",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1152,
-        "name": "AC/1152 BOKARO 1",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1153,
-        "name": "AC/1153 BOKARO 3",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1154,
-        "name": "AC/1154 BOKARO THERMAL",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1158,
-        "name": "AC/1158 CHAKRADHARPUR",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1159,
-        "name": "AC/1159 CHANDRAPURA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1163,
-        "name": "AC/1163 DHANBAD 1",
-        "region": "Ranchi",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1164,
-        "name": "AC/1164 DHANBAD 2",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1166,
-        "name": "AC/1166 GOMOH",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1168,
-        "name": "AC/1168 HAZARIBAGH",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1172,
-        "name": "AC/1172 MAITHON DAM",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1173,
-        "name": "AC/1173 MEGHAHATURBURU",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1175,
-        "name": "AC/1175 PATRATU",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1177,
-        "name": "AC/1177 BARKAKANA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1178,
-        "name": "AC/1178 BHURKUNDA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1179,
-        "name": "AC/1179 RAMGARH CANTT",
-        "region": "Ranchi",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1180,
-        "name": "AC/1180 RANCHI CRPF",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1181,
-        "name": "AC/1181 RANCHI HEC",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1182,
-        "name": "AC/1182 RANCHI DEEPATOLI",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1183,
-        "name": "AC/1183 RANCHI CCL",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1184,
-        "name": "AC/1184 RANCHI HINOO SHIFT 1",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1185,
-        "name": "AC/1185 RANCHI NAMKUM",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1188,
-        "name": "AC/1188 SINGHARSI",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1191,
-        "name": "AC/1191 SURDA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 1193,
-        "name": "AC/1193 TATANAGAR",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2071,
-        "name": "AC/2071 GARHWA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2072,
-        "name": "AC/2072 GODDA",
-        "region": "Ranchi",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2073,
-        "name": "AC/2073 JAMTARA",
-        "region": "Ranchi",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2074,
-        "name": "AC/2074 LATEHAR",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2097,
-        "name": "AC/2097 MADHUPUR",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2112,
-        "name": "AC/2112 SIMDEGA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2130,
-        "name": "AC/2130 SAHIBGANJ",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2151,
-        "name": "AC/2151 GUMLA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2348,
-        "name": "AC/2348 KHUNTI",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2349,
-        "name": "AC/2349 LOHARDAGA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2358,
-        "name": "AC/2358 DUMKA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2359,
-        "name": "AC/2359 GIRIDIH",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2360,
-        "name": "AC/2360 CHATRA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2408,
-        "name": "AC/2408 SARAIKELA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2409,
-        "name": "AC/2409 KODERMA",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2430,
-        "name": "AC/2430 DANGOAPOSI",
-        "region": "Ranchi",
-        "m1": "No",
-        "m2": "No",
-        "m3": "No",
-        "m4": "Yet to be Planned"
-    },
-    {
-        "code": 2431,
-        "name": "AC/2431 PALAMU",
-        "region": "Ranchi",
-        "m1": "Yes",
-        "m2": "Yes",
-        "m3": "Yes",
-        "m4": "Yet to be Planned"
+      "code": 1357,
+      "name": "CHANDINAGAR",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1379,
+      "name": "MEERUT DL",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1380,
+      "name": "MEERUT PL",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1381,
+      "name": "MEERUT SL",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1382,
+      "name": "MORADABAD",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1385,
+      "name": "MUZAFFARNAGAR (SHIFT 1)",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1390,
+      "name": "RAMPUR CRPF",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1395,
+      "name": "SARSAWA AFS",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1400,
+      "name": "BABUGARH CANTT EBS",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1402,
+      "name": "DADRI NTPC",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1421,
+      "name": "HINDAN 1",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1422,
+      "name": "HINDAN 2",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1431,
+      "name": "NOIDA (SHIFT 1)",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1452,
+      "name": "GHAZIABAD (SHIFT 1)",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1453,
+      "name": "GREATER NOIDA",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1455,
+      "name": "MURADNAGAR OF",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1704,
+      "name": "AGRA AFS 1",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1705,
+      "name": "AGRA CANTT 2",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1706,
+      "name": "AGRA CANTT 3",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1707,
+      "name": "ALIGARH",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1716,
+      "name": "BABINA CANTT",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1721,
+      "name": "BULANDSHAHAR (SHIFT 1)",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1726,
+      "name": "HAZRATPUR OEF",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1728,
+      "name": "JHANSI CANTT 1",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1729,
+      "name": "JHANSI CANTT 2",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1730,
+      "name": "JHANSI 3",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1750,
+      "name": "MATHURA MRN",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1751,
+      "name": "MATHURA BAAD",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1752,
+      "name": "MATHURA CANTT",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1756,
+      "name": "TALBEHAT",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2186,
+      "name": "ETAH",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2187,
+      "name": "MAHOBA",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2188,
+      "name": "HATHRAS",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2256,
+      "name": "ETAWAH",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2257,
+      "name": "LALITPUR",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2387,
+      "name": "BAOLI BAGHPAT",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2389,
+      "name": "SURAJPUR CISF",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2417,
+      "name": "IDGAH",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1001,
+      "name": "AHMEDABAD SAC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1002,
+      "name": "AHMEDABAD CANTT 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1003,
+      "name": "AHMEDABAD SHAHIBAUG 1",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1004,
+      "name": "CHANDKHEDA ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1005,
+      "name": "SABARMATI",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1006,
+      "name": "ANKLESHWAR ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1007,
+      "name": "BARODA HARNI ROAD 1",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1008,
+      "name": "BARODA ARMY 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1009,
+      "name": "BARODA AFS MAKARPURA 3",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1010,
+      "name": "BARODA ONGC 4",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1011,
+      "name": "BHAVNAGAR PARA",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1012,
+      "name": "BHUJ AFS 1",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1013,
+      "name": "BHUJ CANTT 2",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1014,
+      "name": "CAMBAY ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1015,
+      "name": "DANTIWADA BSF",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1016,
+      "name": "DHRANGADHRA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1017,
+      "name": "DIU",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1018,
+      "name": "DWARKA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1019,
+      "name": "GANDHIDHAM IFFCO",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1020,
+      "name": "GANDHIDHAM RLY COLONY",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1021,
+      "name": "GANDHINAGAR CRPF",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1022,
+      "name": "GANDHINAGAR CANTT",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1023,
+      "name": "GANDHINAGAR 1",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1024,
+      "name": "HIMMATNAGAR",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1025,
+      "name": "JAMNAGAR AFS 1",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1026,
+      "name": "JAMNAGAR INF LINES 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1027,
+      "name": "JAMNAGAR 3",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1028,
+      "name": "SAMANA AFS",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1029,
+      "name": "JAMNAGAR INS VALSURA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1030,
+      "name": "JETPUR",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1031,
+      "name": "JUNAGARH",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1032,
+      "name": "MEHSANA ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1033,
+      "name": "NALIYA AFS",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1034,
+      "name": "OKHA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1035,
+      "name": "PORBANDER",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1036,
+      "name": "RAJKOT",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1037,
+      "name": "SILVASSA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1038,
+      "name": "SURAT ICHCHNATH 1",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1039,
+      "name": "SURAT KRIBHCO 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1040,
+      "name": "SURAT ONGC 3",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1041,
+      "name": "VALLABH VIDYANAGAR",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1042,
+      "name": "VIRAMGAM",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1043,
+      "name": "WADSAR AFS",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1102,
+      "name": "1102 DHAR",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2085,
+      "name": "PANCHMAHAL GODHRA",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2194,
+      "name": "DARJEEPURA AFS BARODA",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2195,
+      "name": "DAHOD RAILWAY COLONY",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2371,
+      "name": "PATAN",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2445,
+      "name": "GANDHIDHAM DPA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1044,
+      "name": "ASC BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1045,
+      "name": "DRDO BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1046,
+      "name": "HEBBAL BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1047,
+      "name": "IISC BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1048,
+      "name": "NAL BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1049,
+      "name": "MALLESHWARAM BANGALORE SH1",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1050,
+      "name": "MEG CENTRE BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1051,
+      "name": "AFS JALAHALLI 1 BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1052,
+      "name": "AFS JALAHALLI 2 BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1053,
+      "name": "MG RLY BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1054,
+      "name": "AFS YELAHANKA BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1055,
+      "name": "CRPF YELAHANKA BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1056,
+      "name": "WAP YELAHANKA BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1057,
+      "name": "BELGAUM CANTT 2",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1058,
+      "name": "AFS SAMBRA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1059,
+      "name": "BELLARY",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1060,
+      "name": "BEML NAGAR KOLAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1061,
+      "name": "AFS BIDAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1062,
+      "name": "VIJAYAPURA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1065,
+      "name": "NDMC DONIMALAI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1071,
+      "name": "GULBARGA KALABURAGI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1072,
+      "name": "HASSAN",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1073,
+      "name": "HOSPET",
+      "region": "Bangalore",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1074,
+      "name": "DHARWAD",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1075,
+      "name": "HUBLI 1",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1076,
+      "name": "HUBLI 2",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1081,
+      "name": "MANGALURU 1",
+      "region": "Bangalore",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1082,
+      "name": "MANGALURU 2",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1083,
+      "name": "MYSURU",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1085,
+      "name": "RAICHUR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1086,
+      "name": "TUMKUR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2060,
+      "name": "KARWAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2064,
+      "name": "KODAGU",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2116,
+      "name": "BELGAUM 3",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2117,
+      "name": "BAGALKOT",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2167,
+      "name": "KOPPAL",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2168,
+      "name": "DAVANGERE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2169,
+      "name": "SHIVAMOGGA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2246,
+      "name": "KRISHNARAJA PURAM BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2284,
+      "name": "CHAMRAJ NAGAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2299,
+      "name": "HAVERI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2300,
+      "name": "MANDYA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2301,
+      "name": "CHIKODI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2306,
+      "name": "UDUPI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2314,
+      "name": "HUTTI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2342,
+      "name": "KADRIMIDRI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2354,
+      "name": "CHANNAPATNA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2377,
+      "name": "GANGAVATHI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2381,
+      "name": "BRBNMPL MYSURU",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2385,
+      "name": "2385 GAURIBIDANUR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2418,
+      "name": "YESHWANTHPUR RAILWAY BANGALORE",
+      "region": "Bangalore",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2438,
+      "name": "SADALAGA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1087,
+      "name": "1087 AMLA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1088,
+      "name": "1088 BARWAHA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1090,
+      "name": "1090 BHIND",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1091,
+      "name": "1091 BAIRAGARH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1092,
+      "name": "1092 BHOPAL 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1093,
+      "name": "KV NO. 2 BHOPAL",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1094,
+      "name": "1094 BHOPAL 3 SHIFT 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1095,
+      "name": "1095 SEHORE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1096,
+      "name": "1096 BINA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1101,
+      "name": "1101 DEWAS",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1103,
+      "name": "1103 GUNA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1104,
+      "name": "1104 GWALIOR 1 SHIFT 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1105,
+      "name": "1105 GWALIOR 2",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1106,
+      "name": "1106 GWALIOR 3",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1107,
+      "name": "1107 GWALIOR 4",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1108,
+      "name": "1108 GWALIOR 5",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1109,
+      "name": "KV BAIRAGARH BHOPAL",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1110,
+      "name": "1110 INDORE 1 SHIFT 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1111,
+      "name": "1111 INDORE 2",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1112,
+      "name": "1112 MHOW",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1113,
+      "name": "1113 ITARSI OF",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1114,
+      "name": "1114 ITARSI CPE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1115,
+      "name": "1115 JHABUA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1117,
+      "name": "1117 KARERA ITBP",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1118,
+      "name": "1118 KHANDWA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1119,
+      "name": "1119 KHARGONE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1120,
+      "name": "1120 MANDSAUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1121,
+      "name": "1121 MORENA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1126,
+      "name": "1126 NARMADANAGAR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1127,
+      "name": "1127 NEEMUCH 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1128,
+      "name": "1128 NEPANAGAR",
+      "region": "Bhopal",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1130,
+      "name": "1130 PACHMARHI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1133,
+      "name": "1133 RATLAM",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1134,
+      "name": "1134 SARNI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1135,
+      "name": "1135 SEONIMALWA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1136,
+      "name": "1136 SHIVPURI ITBP",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1137,
+      "name": "1137 UJJAIN",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1138,
+      "name": "1138 VIDISHA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1139,
+      "name": "1139 GAILGUNA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1925,
+      "name": "1925 SHAJAPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2061,
+      "name": "2061 MUNGAOLI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2093,
+      "name": "2093 BARWANI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2123,
+      "name": "2123 SHEOPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2146,
+      "name": "2146 DATIA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2199,
+      "name": "2199 BANGRASIA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2200,
+      "name": "2200 RAISEN",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2201,
+      "name": "2201 BETUL",
+      "region": "Bhopal",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2202,
+      "name": "2202 BURHANPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2203,
+      "name": "2203 HARDA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2248,
+      "name": "2248 TIKAMGARH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2295,
+      "name": "2295 KASRAWAD",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2320,
+      "name": "AMBAH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2327,
+      "name": "2327 TEKANPUR BSF",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2339,
+      "name": "2339 CHANDERI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2341,
+      "name": "2341 GANJBASODA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2343,
+      "name": "2343 MULTAI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2345,
+      "name": "2345 NEEMUCH 2",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2356,
+      "name": "2356 DABRA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2410,
+      "name": "2410 SHAMGARH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2414,
+      "name": "2414 GWALIOR CRPF",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2416,
+      "name": "2416 AGARMALWA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2422,
+      "name": "2422 ALIRAJPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2433,
+      "name": "2433 IIT INDORE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1289,
+      "name": "Abohar",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1295,
+      "name": "Baddowal Cantt",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1296,
+      "name": "Barnala",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1297,
+      "name": "Bathinda 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1298,
+      "name": "Bathinda 4",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1299,
+      "name": "Bathinda Cantt 5",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1300,
+      "name": "Bathinda 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1301,
+      "name": "Chandigarh OCF 29",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1302,
+      "name": "Chandigarh BRD 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1303,
+      "name": "Chandigarh Highgrounds",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1304,
+      "name": "Chandigarh 31",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1305,
+      "name": "Chandigarh 47 (Shift 1)",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1308,
+      "name": "Mullanpur",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1309,
+      "name": "Zirakpur",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1310,
+      "name": "Dappar",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1311,
+      "name": "Faridkot",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1312,
+      "name": "Ferozepur Cantt 1",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1313,
+      "name": "Ferozepur Cantt 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1314,
+      "name": "Halwara 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1315,
+      "name": "Halwara 2",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1319,
+      "name": "BSF Jalalabad",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1321,
+      "name": "Hussainpur 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1322,
+      "name": "Kapurthala",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1328,
+      "name": "Nabha Cantt",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1335,
+      "name": "Patiala 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1336,
+      "name": "Patiala 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1337,
+      "name": "Patiala Cantt 3",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1645,
+      "name": "Adampur 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1646,
+      "name": "Adampur 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1650,
+      "name": "Amritsar Cantt 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1652,
+      "name": "Amritsar 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1667,
+      "name": "Gurdaspur Tibri Cantt",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1669,
+      "name": "Jalandhar Cantt 1",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1670,
+      "name": "Jalandhar Cantt 2",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1671,
+      "name": "Jalandhar Cantt 3",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1672,
+      "name": "Jalandhar Cantt 4",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1673,
+      "name": "Jalandhar Suranassi",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1686,
+      "name": "LEH",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1687,
+      "name": "Nangal Bhur",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1690,
+      "name": "Pathankot 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1691,
+      "name": "Pathankot 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1692,
+      "name": "Pathankot 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1693,
+      "name": "Pathankot 4",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1696,
+      "name": "BSF Shikar",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2106,
+      "name": "Hussainpur 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2161,
+      "name": "CRPF Saraikhas",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2162,
+      "name": "Bhikiwind",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2163,
+      "name": "BSF Amarkot",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2212,
+      "name": "Mohali",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2213,
+      "name": "BSF KMS Wala",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2215,
+      "name": "Ubhawal",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2216,
+      "name": "Fazilka",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2217,
+      "name": "Fatehgarh Sahib",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2249,
+      "name": "Bhunga",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2281,
+      "name": "Sliet",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2335,
+      "name": "Khanpur",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2437,
+      "name": "IIT Ropar",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2447,
+      "name": "Bathinda CUP",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1283,
+      "name": "PORT BLAIR 1",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1284,
+      "name": "PORT BLAIR 2",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1759,
+      "name": "ARAKKONAM 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1760,
+      "name": "THAKKOLAM ARAKKONAM 2",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1761,
+      "name": "ARUVANKADU",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1762,
+      "name": "OOTY",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1763,
+      "name": "WELLINGTON",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1766,
+      "name": "CHENNAI CLRI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1767,
+      "name": "CHENNAI ANNANAGAR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1768,
+      "name": "CHENNAI ASHOKNAGAR",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1769,
+      "name": "CHENNAI AFS AVADI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1770,
+      "name": "CHENNAI CRPF AVADI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1771,
+      "name": "CHENNAI HVF AVADI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1772,
+      "name": "CHENNAI OCF AVADI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1773,
+      "name": "CHENNAI DGQA",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1774,
+      "name": "CHENNAI GILL NAGAR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1775,
+      "name": "CHENNAI IIT",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1776,
+      "name": "CHENNAI ISLAND GROUNDS",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1777,
+      "name": "CHENNAI MINAMBAKKAM",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1778,
+      "name": "CHENNAI TAMBARAM 1",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1779,
+      "name": "CHENNAI TAMBARAM 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1786,
+      "name": "COIMBATORE",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1787,
+      "name": "SULUR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1788,
+      "name": "KALPAKKAM 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1789,
+      "name": "KALPAKKAM 2",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1790,
+      "name": "KARAIKUDI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1794,
+      "name": "MADURAI 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1796,
+      "name": "MANDAPAM",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1801,
+      "name": "PONDICHERRY 1 SHIFT 1",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1802,
+      "name": "PONDICHERRY 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1803,
+      "name": "TRICHY 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1804,
+      "name": "TRICHY 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1809,
+      "name": "VIJAYANARAYANAM",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1936,
+      "name": "MADURAI 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1937,
+      "name": "RAMESHWARAM",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2096,
+      "name": "THIRUVANNAMALAI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2107,
+      "name": "SIVAGANGA",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2108,
+      "name": "THANJAVUR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2121,
+      "name": "DHARMAPURI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2127,
+      "name": "DINDIGUL",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2147,
+      "name": "MAHE",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2148,
+      "name": "NAGERKOIL",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2191,
+      "name": "KARAIKKAL",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2192,
+      "name": "VIRUDHUNAGAR",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2193,
+      "name": "PERAMBALUR",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2259,
+      "name": "NEYVELI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2280,
+      "name": "THIRUVARUR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2319,
+      "name": "TRICHY GOLDEN ROCK 3",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2413,
+      "name": "UDUMALPET",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2432,
+      "name": "ITBP IDAYAPATTI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2434,
+      "name": "RTC ITBP ILLUPPAIKUDI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1132,
+      "name": "1132 RAJGARH",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1347,
+      "name": "ALMORA",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1348,
+      "name": "BANBASA CANTT",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1349,
+      "name": "BANBASA NHPC",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1356,
+      "name": "BHIMTAL",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1358,
+      "name": "DDN-FRI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1359,
+      "name": "DDN-IIP",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1360,
+      "name": "DDN-IMA",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1361,
+      "name": "ITBPDDN-1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1362,
+      "name": "DDN-OLF",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1363,
+      "name": "DDN-ONGC",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1364,
+      "name": "BIRPUR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1365,
+      "name": "UPPERCAMP",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1367,
+      "name": "HBK-DDN1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1368,
+      "name": "HBK-DDN2",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1369,
+      "name": "OFD-DDN",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1370,
+      "name": "DHARCHULA-NHPC",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1371,
+      "name": "GAUCHAR ITBP",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1372,
+      "name": "GWALDOM",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1373,
+      "name": "HALDWANI-1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1374,
+      "name": "HARDWAR",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1375,
+      "name": "JOSHIMATH",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1376,
+      "name": "KASHIPUR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1377,
+      "name": "KAUSANI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1378,
+      "name": "LANSDOWNE",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1383,
+      "name": "MUKTESHWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1384,
+      "name": "MUSSORIE",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1386,
+      "name": "NEW-TEHRI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1387,
+      "name": "PAURI GARHWAL",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1388,
+      "name": "PITHORAGARH",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1389,
+      "name": "RAIWALA",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1391,
+      "name": "RANIKHET",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1392,
+      "name": "RISHIKESH",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1393,
+      "name": "ROORKEE-1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1394,
+      "name": "ROORKEE-2",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1398,
+      "name": "SRINAGAR-SSB",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1399,
+      "name": "UTTARKASHI",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1927,
+      "name": "AUGUSTYAMUNI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1928,
+      "name": "LOHAGHAT",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1929,
+      "name": "MERTHI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1930,
+      "name": "RAJGARI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1944,
+      "name": "SAURKHAND",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2133,
+      "name": "GOPESHWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2204,
+      "name": "BAGESHWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2392,
+      "name": "KHATIMA",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2427,
+      "name": "Champawat",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2462,
+      "name": "KOTDWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2513,
+      "name": "KV ROORKEE / DEHRADUN",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1290,
+      "name": "Haryana/1290 AMBALA CANTT 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1291,
+      "name": "Haryana/1291 AMBALA CANTT 2",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1292,
+      "name": "Haryana/1292 AMBALA CANTT 3",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1293,
+      "name": "Haryana/1293 AMBALA CANTT 4",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1294,
+      "name": "Haryana/1294 ITBP RAMGARH BHANU",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1306,
+      "name": "Haryana/1306 CHANDIMANDIR 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1307,
+      "name": "Haryana/1307 CHANDIMANDIR 2",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1316,
+      "name": "Himachal/1316 HAMIRPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1317,
+      "name": "Haryana/1317 HARSINGPURA",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1318,
+      "name": "Haryana/1318 HISSAR CANTT",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1320,
+      "name": "Haryana/1320 JHAJJAR",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1323,
+      "name": "Haryana/1323 KARNAL",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1324,
+      "name": "Himachal/1324 AFS KASAULI",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1325,
+      "name": "Himachal/1325 SUBATHU",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1326,
+      "name": "Himachal/1326 SAINJ",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1327,
+      "name": "Himachal/1327 MANDI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1329,
+      "name": "Himachal/1329 NADAUN HP",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1330,
+      "name": "Haryana/1330 NAHARA",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1331,
+      "name": "Himachal/1331 NALETI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1332,
+      "name": "Himachal/1332 PALAMPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1333,
+      "name": "Haryana/1333 PALUWAS",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1338,
+      "name": "Haryana/1338 GC CRPF PINJORE",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1339,
+      "name": "Himachal/1339 RECONG PEO",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1340,
+      "name": "Haryana/1340 ROHTAK",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1341,
+      "name": "Himachal/1341 ITBP SARAHAN",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1342,
+      "name": "Himachal/1342 JUTOGH",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1343,
+      "name": "Himachal/1343 SHIMLA JAKHOO HILLS",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1344,
+      "name": "Haryana/1344 AFS SIRSA 1",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1345,
+      "name": "Haryana/1345 SIRSA 2",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1346,
+      "name": "Himachal/1346 YOL CANTT",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1414,
+      "name": "Haryana/1414 FARIDABAD 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1415,
+      "name": "Haryana/1415 FARIDABAD 2",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1416,
+      "name": "Haryana/1416 FARIDABAD 3",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1418,
+      "name": "Haryana/1418 AFS GURGAON 1 SHIFT 1",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1420,
+      "name": "Haryana/1420 SOHNA ROAD GURGAON 2",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1454,
+      "name": "Haryana/1454 NSG MANESAR",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1456,
+      "name": "Haryana/1456 PALWAL",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1457,
+      "name": "Haryana/1457 RAGHUNATHPURA NARNAUL",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1458,
+      "name": "Haryana/1458 REWARI",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1649,
+      "name": "Himachal/1649 ALHILAL",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1656,
+      "name": "Himachal/1656 BAKLOH",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1658,
+      "name": "Himachal/1658 BANIKHET",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1661,
+      "name": "Himachal/1661 BHANALA",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1662,
+      "name": "Himachal/1662 NHPC HEP CHAMERA 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1663,
+      "name": "Himachal/1663 CHAMERA 2",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1666,
+      "name": "Himachal/1666 DHARAMSHALA CANTT",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2075,
+      "name": "Himachal/2075 KEYLONG LAHAUL SPITI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2214,
+      "name": "Himachal/2214 BANGANA",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2235,
+      "name": "Haryana/2235 BHAKLI",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2276,
+      "name": "Himachal/2276 GHUMARWIN",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2296,
+      "name": "Himachal/2296 SALOH",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2322,
+      "name": "Haryana/2322 MATHANA",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2330,
+      "name": "Haryana/2330 BUDAYAN JIND",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2331,
+      "name": "Himachal/2331 SANDHOLE",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2346,
+      "name": "Haryana/2346 MATANHAIL",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2347,
+      "name": "Haryana/2347 FATEHABAD",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2370,
+      "name": "Haryana/2370 SAMALKHA BEHOLI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2400,
+      "name": "Haryana/2400 GC CRPF SONEPAT",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2404,
+      "name": "Haryana/2404 GC CRPF KADARPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2439,
+      "name": "Haryana/2439 BILASPUR",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2444,
+      "name": "Himachal/2444 DHARAMPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1501,
+      "name": "ANANTAPUR",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1502,
+      "name": "INS KALINGA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1503,
+      "name": "NFC NAGAR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1504,
+      "name": "GOOTY",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1505,
+      "name": "GUNTAKAL",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1506,
+      "name": "GUNTUR (Shift 2)",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1507,
+      "name": "GACHIBOWLI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1508,
+      "name": "BEGUMPET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1509,
+      "name": "CRPF BARKAS",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1510,
+      "name": "AFA HYDERABAD 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1511,
+      "name": "AFA HYDERABAD 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1512,
+      "name": "GOLCONDA 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1513,
+      "name": "GOLCONDA 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1514,
+      "name": "DRDO KANCHANBAGH",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1515,
+      "name": "NPA SHIVRAMAPALLY",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1516,
+      "name": "UPPAL 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1517,
+      "name": "UPPAL 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1518,
+      "name": "BOLARUM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1519,
+      "name": "BOWENPALLY",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1520,
+      "name": "AFS HAKIMPET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1521,
+      "name": "PICKET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1522,
+      "name": "TIRUMALAGIRI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1523,
+      "name": "KURNOOL",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1524,
+      "name": "MACHILIPATNAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1525,
+      "name": "OF MEDAK",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1526,
+      "name": "ONGC RAJAHMUNDRY",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1527,
+      "name": "RAMAGUNDAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1528,
+      "name": "SRIKAKULAM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1529,
+      "name": "SURYALANKA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1530,
+      "name": "TIRUPATI 1 (Shift 1)",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1531,
+      "name": "TIRUPATI 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1532,
+      "name": "VIJAYAWADA 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1533,
+      "name": "VIJAYAWADA 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1534,
+      "name": "MALKAPURAM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1535,
+      "name": "NAD",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1536,
+      "name": "NAUSENABAUGH 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1537,
+      "name": "NAUSENABAUGH 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1538,
+      "name": "SVN 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1539,
+      "name": "SRIVIJAYANAGAR 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1540,
+      "name": "STEEL PLANT",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1541,
+      "name": "WALTAIR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2008,
+      "name": "ADILABAD",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2077,
+      "name": "KADAPA",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2078,
+      "name": "KHAMMAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2079,
+      "name": "WARANGAL",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2091,
+      "name": "ELURU",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2092,
+      "name": "VIZIANAGARAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2103,
+      "name": "VENKATAGIRI",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2119,
+      "name": "ONGOLE",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2153,
+      "name": "MAHABUBNAGAR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2155,
+      "name": "NALGONDA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2156,
+      "name": "NELLORE",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2247,
+      "name": "KARIMNAGAR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2279,
+      "name": "UOH",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2287,
+      "name": "MIRYALAGUDA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2289,
+      "name": "TENALI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2293,
+      "name": "MAHABUBABAD",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2305,
+      "name": "SIRCILLA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2308,
+      "name": "BODHAN",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2309,
+      "name": "JHARASANGAM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2318,
+      "name": "RAJAMPET",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2325,
+      "name": "KAKINADA",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2329,
+      "name": "MANCHERIAL",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2344,
+      "name": "SATTENAPALLI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2372,
+      "name": "RAJAMAPLLI",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2373,
+      "name": "BHONGIR",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2379,
+      "name": "NIZAMABAD",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2388,
+      "name": "SIDDIPET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2402,
+      "name": "KANDUKUR TOWN",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2403,
+      "name": "IRLAPADU",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2450,
+      "name": "IIT TIRUPATI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2492,
+      "name": "KV KADAPA / HYDERABAD",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1592,
+      "name": "AJMER 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1593,
+      "name": "AJMER 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1594,
+      "name": "NASIRABAD",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1595,
+      "name": "ALWAR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1596,
+      "name": "ITRANA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1597,
+      "name": "BSF ANOOPGARH",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1598,
+      "name": "AGPP ANTA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1599,
+      "name": "SWRI AVIKANAGAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1600,
+      "name": "BANSWARA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1601,
+      "name": "BARAN",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1602,
+      "name": "BEAWAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1603,
+      "name": "BHARATPUR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1604,
+      "name": "BHILWARA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1605,
+      "name": "SAGAR ROAD BIKANER 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1606,
+      "name": "BIKANER 2",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1607,
+      "name": "AFS NAL BIKANER 3",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1608,
+      "name": "CHURU",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1609,
+      "name": "BSF DABLA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1610,
+      "name": "CISF DEOLI",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1611,
+      "name": "AFS JAISALMER",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1612,
+      "name": "BAJAJ NAGAR JAIPUR 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1613,
+      "name": "JAIPUR CANTT 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1614,
+      "name": "MREC JAIPUR 3",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1615,
+      "name": "KHATIPURA JAIPUR 4",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1616,
+      "name": "MANSAROVER JAIPUR 5 (SH1)",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1617,
+      "name": "PRATAP NAGAR JAIPUR 6",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1618,
+      "name": "JALIPA CANTT",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1619,
+      "name": "UTTARLAI",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1620,
+      "name": "JHALAWAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1621,
+      "name": "JHUNJHUNU",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1622,
+      "name": "BANAR JODHPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1623,
+      "name": "BSF JODHPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1624,
+      "name": "AFS JODHPUR 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1625,
+      "name": "ARMY JODHPUR 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1626,
+      "name": "AFS JODHPUR 2",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1627,
+      "name": "ARMY JODHPUR 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1628,
+      "name": "KOTA 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1629,
+      "name": "KOTA 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1630,
+      "name": "CRPF MOUNT ABU",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1631,
+      "name": "PHULERA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1632,
+      "name": "BSF POKHRAN",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1634,
+      "name": "LALGARH JATTAN",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1635,
+      "name": "SHRI GANGANAGAR CANTT",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1636,
+      "name": "SIKAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1637,
+      "name": "AFS SURATGARH 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1638,
+      "name": "AFS SURATGARH 1",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1639,
+      "name": "SURATGARH CANTT 2",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1640,
+      "name": "STPS SURATGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1641,
+      "name": "SAWAI MADHOPUR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1642,
+      "name": "PRATAP NAGAR UDAIPUR 1",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1643,
+      "name": "EKLINGGARH UDAIPUR 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1933,
+      "name": "GANGANAGAR CITY",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1934,
+      "name": "KARAULI",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2012,
+      "name": "KHETRINAGAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2099,
+      "name": "DUNGARPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2120,
+      "name": "CHITTORGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2173,
+      "name": "BSF RAMGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2174,
+      "name": "BSF RAISINGHNAGAR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2176,
+      "name": "DEOGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2177,
+      "name": "BSF KHAJUWALA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2253,
+      "name": "TONK",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2261,
+      "name": "INDERPURA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2262,
+      "name": "CHHABRA TPP",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2286,
+      "name": "JALORE",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2292,
+      "name": "CUR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2294,
+      "name": "BUNDI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2297,
+      "name": "JAISINDHAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2298,
+      "name": "DAUSA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2303,
+      "name": "HANUMANGARH",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2337,
+      "name": "NAGAUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2340,
+      "name": "CISF JAIPUR 7",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2350,
+      "name": "IIT JODHPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2353,
+      "name": "DHOLPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2375,
+      "name": "TINVARI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2376,
+      "name": "PALI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2411,
+      "name": "BANDIKUI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2426,
+      "name": "PRATAPGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1235,
+      "name": "Adra",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1236,
+      "name": "Alipurduar",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1237,
+      "name": "Andal",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1238,
+      "name": "Asansol",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1239,
+      "name": "Bagdora AFS",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1240,
+      "name": "Bengdubi",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1241,
+      "name": "Berhampore",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1242,
+      "name": "Binnaguri 1",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1243,
+      "name": "Binnaguri 2",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1244,
+      "name": "Burdwan",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1246,
+      "name": "Chittaranjan",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1247,
+      "name": "Cooch Behar",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1248,
+      "name": "Durgapur CMERI",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1249,
+      "name": "Durgapur CRPF",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1250,
+      "name": "Farakka NTPC",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1251,
+      "name": "Malda NHPC",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1252,
+      "name": "Gangtok",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1253,
+      "name": "Raiganj Govindpur BSF",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1254,
+      "name": "Haldia IOC",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1255,
+      "name": "Hasimara",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1256,
+      "name": "Kalimpong",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1257,
+      "name": "Sukna Khaprail",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1258,
+      "name": "Kalaikunda 1",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1259,
+      "name": "Kalaikunda 2",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1260,
+      "name": "Kharagpur 1 IIT",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1261,
+      "name": "Kharagpur 2 Rly",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1262,
+      "name": "Bamangachi",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1263,
+      "name": "Barrackpore AFS",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1264,
+      "name": "Barrackpore Army",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1265,
+      "name": "Cossipore",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1266,
+      "name": "Ballygunge",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1267,
+      "name": "Command Hospital",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1268,
+      "name": "Dum Dum OF",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1269,
+      "name": "Fort William",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1270,
+      "name": "Garden Reach",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1271,
+      "name": "Joka IIM",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1272,
+      "name": "Salt Lake 1",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1273,
+      "name": "Salt Lake 2",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1274,
+      "name": "Santragachi",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1275,
+      "name": "Ishapore 1",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1276,
+      "name": "Ishapore 2",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1277,
+      "name": "Kanchrapara 1",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1278,
+      "name": "Kanchrapara 2",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1279,
+      "name": "Kankinara",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1282,
+      "name": "Panagarh",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1285,
+      "name": "Salboni",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1286,
+      "name": "Salua AFS",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1287,
+      "name": "Sevoke Road",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1288,
+      "name": "Teesta NHPC Singtam",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2082,
+      "name": "Balurghat",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2086,
+      "name": "Birbhum",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2111,
+      "name": "Ranaghat",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2115,
+      "name": "Teesta NHPC Rambi",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2178,
+      "name": "BSF Krishna Nagar",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2179,
+      "name": "Raninagar BSF",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2180,
+      "name": "Gandhinagar BSF",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2181,
+      "name": "Tarakeswar",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2182,
+      "name": "Bolpur",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2183,
+      "name": "Aradhpur",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2184,
+      "name": "Baikunthpur BFS",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2338,
+      "name": "Bandel",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2368,
+      "name": "Kharagpur Rly Col",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2415,
+      "name": "NFR New Jalpaiguri",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2419,
+      "name": "GC CRPF Siliguri",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1350,
+      "name": "BAREILLY AFS-1350",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1351,
+      "name": "BAREILLY-JLA-1351",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1352,
+      "name": "BAREILLY-JRC-1352",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1353,
+      "name": "BAREILLY-IFFCO-1353",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1354,
+      "name": "BAREILLY-NER-1354",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1355,
+      "name": "BAREILLY-IVRI-1355",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1396,
+      "name": "SHAHJAHANPUR-CANTT-SHIFT-1-1396",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1397,
+      "name": "SHAHJAHANPUR-OCF-SHIFT-1-1397",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1717,
+      "name": "LUCKNOW-BKT-1717",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1718,
+      "name": "BALRAMPUR-1718",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1719,
+      "name": "BARABANKI-1719",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1722,
+      "name": "DIBIYAPUR-NTPC-1722",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1723,
+      "name": "FAIZABAD-CANTT-1723",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1724,
+      "name": "FATEHGARH-RRC-1724",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1727,
+      "name": "JAGDISHPUR-BHEL-1727",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1731,
+      "name": "KANPUR-IIT-1731",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1732,
+      "name": "KANPUR-CANTT-SHIFT-1-1732",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1733,
+      "name": "KANPUR-NO.1-ARMAPUR-1733",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1734,
+      "name": "KANPUR-NO.2-ARMAPUR-1734",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1735,
+      "name": "KANPUR-NO.1-CHAKERI-1735",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1736,
+      "name": "KANPUR-NO.2-CHAKERI-1736",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1737,
+      "name": "KANPUR-NO.3-CHAKERI-1737",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1738,
+      "name": "KANPUR-OEF-1738",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1739,
+      "name": "KANPUR-RAKSHA VIHAR-1739",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1740,
+      "name": "LUCKNOW-AMC-SHIFT-1-1740",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1741,
+      "name": "LUCKNOW-IIM-1741",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1742,
+      "name": "LUCKNOW-RDSO-1742",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1743,
+      "name": "LUCKNOW-SGPGI-1743",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1744,
+      "name": "LUCKNOW-ALIGANJ-SHIFT-1-1744",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1745,
+      "name": "LUCKNOW-CANTT-1745",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1746,
+      "name": "LUCKNOW-GOMTINAGAR-SHIFT-1-1746",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1747,
+      "name": "LUCKNOW-CRPF-SHIFT-1-1747",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1748,
+      "name": "LUCKNOW-MEMAURA-1748",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1754,
+      "name": "RAEBARELI-SHIFT-1-1754",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1755,
+      "name": "SITAPUR-SHIFT-1-1755",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1757,
+      "name": "UNNAO-1757",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2083,
+      "name": "BADAUN-2083",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2105,
+      "name": "MATI AKBARPUR-SHIFT-1-2105",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2122,
+      "name": "PILIBHIT-2122",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2143,
+      "name": "LAKHIMPUR KHIRI-SHIFT-1-2143",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2283,
+      "name": "SHIVGARH-2283",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2290,
+      "name": "HARDOI-2290",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2312,
+      "name": "SHRAWASTI-2312",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2367,
+      "name": "RAIBARELI-MCF-LALGANJ-2367",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2420,
+      "name": "PALIAKALA-LAKHIMPUR-2420",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2425,
+      "name": "NANPARA-BAHRAICH-2425",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2428,
+      "name": "MADHUPURI-FATEHPUR-2428",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2429,
+      "name": "SUMERPUR-HAMIRPUR-2429",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1066,
+      "name": "Goa/1066-BAMBOLIM",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1067,
+      "name": "Goa/1067-INS MANDOVI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1068,
+      "name": "Goa/1068-PONDA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1069,
+      "name": "Goa/1069-VASCO 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1070,
+      "name": "Goa/1070-VASCO 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1089,
+      "name": "Maharashtra/1089-BHANDARA",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1097,
+      "name": "Maharashtra/1097-CHANDA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1099,
+      "name": "Maharashtra/1099-CHANDRAPUR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1116,
+      "name": "Maharashtra/1116-KAMPTEE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1122,
+      "name": "Maharashtra/1122-CRPF NAGPUR",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1123,
+      "name": "Maharashtra/1123-VSN NAGPUR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1124,
+      "name": "Maharashtra/1124-AJNI NAGPUR (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1125,
+      "name": "Maharashtra/1125-AMBAJHARI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1129,
+      "name": "Maharashtra/1129-NEW MAJARI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1131,
+      "name": "Maharashtra/1131-PULGAON",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1194,
+      "name": "Maharashtra/1194-AHMEDNAGAR 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1195,
+      "name": "Maharashtra/1195-AHMEDNAGAR 2",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1196,
+      "name": "Maharashtra/1196-AHMEDNAGAR 3",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1197,
+      "name": "Maharashtra/1197-AURANGABAD (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1198,
+      "name": "Maharashtra/1198-BHUSAWAL 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1199,
+      "name": "Maharashtra/1199-DEVLALI 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1200,
+      "name": "Maharashtra/1200-DEVLALI 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1201,
+      "name": "Maharashtra/1201-NASIK ROAD 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1202,
+      "name": "Maharashtra/1202-NASIK ROAD 2",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1203,
+      "name": "Maharashtra/1203-OJHAR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1204,
+      "name": "Maharashtra/1204-JALGAON",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1205,
+      "name": "Maharashtra/1205-NAD KARANJA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1206,
+      "name": "Maharashtra/1206-LONAVALA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1207,
+      "name": "Maharashtra/1207-MANMAD",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1208,
+      "name": "Maharashtra/1208-CRPF MUDKHED",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1209,
+      "name": "Maharashtra/1209-AMBARNATH (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1210,
+      "name": "Maharashtra/1210-BHANDUP (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1211,
+      "name": "Maharashtra/1211-COLABA 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1212,
+      "name": "Maharashtra/1212-COLABA 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1213,
+      "name": "Maharashtra/1213-COLABA 3",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1214,
+      "name": "Maharashtra/1214-IIT POWAI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1215,
+      "name": "Maharashtra/1215-INS HAMLA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1216,
+      "name": "Maharashtra/1216-KOLIWADA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1217,
+      "name": "Maharashtra/1217-MANKHURD",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1218,
+      "name": "Maharashtra/1218-ONGC PANVEL",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1219,
+      "name": "Maharashtra/1219-AFS THANE (Shift 2)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1220,
+      "name": "Maharashtra/1220-DEHUROAD 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1221,
+      "name": "Maharashtra/1221-DEHUROAD 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1222,
+      "name": "Maharashtra/1222-SC PUNE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1223,
+      "name": "Maharashtra/1223-AFS PUNE 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1224,
+      "name": "Maharashtra/1224-AFS PUNE 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1225,
+      "name": "Maharashtra/1225-9 BRD PUNE 3",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1226,
+      "name": "Maharashtra/1226-ARMY AREA PUNE",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1227,
+      "name": "Maharashtra/1227-BEG PUNE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1228,
+      "name": "Maharashtra/1228-CME PUNE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1229,
+      "name": "Maharashtra/1229-GANESHKHIND",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1230,
+      "name": "Maharashtra/1230-IAT GIRINAGAR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1231,
+      "name": "Maharashtra/1231-KHADAKVASLA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1232,
+      "name": "Maharashtra/1232-RANGE HILLS ESTATE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1233,
+      "name": "Maharashtra/1233-SHOLAPUR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1234,
+      "name": "Maharashtra/1234-VARANGAON",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2088,
+      "name": "Maharashtra/2088-YAWATMAL",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2101,
+      "name": "Maharashtra/2101-DHULE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2196,
+      "name": "Maharashtra/2196-SCR NANDED",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2197,
+      "name": "Maharashtra/2197-BSF CHAKUR",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2198,
+      "name": "Maharashtra/2198-CRPF TALEGAON",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2310,
+      "name": "Maharashtra/2310-WARDHA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2384,
+      "name": "Maharashtra/2384-WASHIM",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2390,
+      "name": "Maharashtra/2390-PARBHANI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1542,
+      "name": "AMBIKAPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1543,
+      "name": "BACHELI",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1544,
+      "name": "BAIKUNTPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1546,
+      "name": "BMY BHILAI",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1547,
+      "name": "DURG",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1548,
+      "name": "BILASPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1550,
+      "name": "CHIRIMIRI",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1552,
+      "name": "DANTEWADA",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1555,
+      "name": "DONGARGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1564,
+      "name": "JAGDALPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1566,
+      "name": "JASHPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1568,
+      "name": "JHAGRAKHAND",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1571,
+      "name": "KIRANDUL",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1573,
+      "name": "KORBA 2",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1574,
+      "name": "KORBA 3",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1575,
+      "name": "KORBA 4",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1576,
+      "name": "MAHASAMUND",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1578,
+      "name": "MANENDRAGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1581,
+      "name": "RAIGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1582,
+      "name": "RAIPUR 1 (Shift 1)",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1583,
+      "name": "RAIPUR 2",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2080,
+      "name": "DHAMTARI",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2081,
+      "name": "KANKER",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2152,
+      "name": "KHAIRAGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2236,
+      "name": "CISF BHILAI",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2264,
+      "name": "RAJNANDGAON",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2288,
+      "name": "JANJGIR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2313,
+      "name": "NARAYANPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2351,
+      "name": "BIJAPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2352,
+      "name": "SUKMA",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2357,
+      "name": "NAYA RAIPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2364,
+      "name": "KURUD",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2365,
+      "name": "SARAIPALI",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2369,
+      "name": "KAWARDHA",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2396,
+      "name": "CRPF BILASPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2423,
+      "name": "KONDAGAON",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1152,
+      "name": "AC/1152 BOKARO 1",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1153,
+      "name": "AC/1153 BOKARO 3",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1154,
+      "name": "AC/1154 BOKARO THERMAL",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1158,
+      "name": "AC/1158 CHAKRADHARPUR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1159,
+      "name": "AC/1159 CHANDRAPURA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1163,
+      "name": "AC/1163 DHANBAD 1",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1164,
+      "name": "AC/1164 DHANBAD 2",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1166,
+      "name": "AC/1166 GOMOH",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1168,
+      "name": "AC/1168 HAZARIBAGH",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1172,
+      "name": "AC/1172 MAITHON DAM",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1173,
+      "name": "AC/1173 MEGHAHATURBURU",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1175,
+      "name": "AC/1175 PATRATU",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1177,
+      "name": "AC/1177 BARKAKANA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1178,
+      "name": "AC/1178 BHURKUNDA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1179,
+      "name": "AC/1179 RAMGARH CANTT",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1180,
+      "name": "AC/1180 RANCHI CRPF",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1181,
+      "name": "AC/1181 RANCHI HEC",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1182,
+      "name": "AC/1182 RANCHI DEEPATOLI",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1183,
+      "name": "AC/1183 RANCHI CCL",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1184,
+      "name": "AC/1184 RANCHI HINOO SHIFT 1",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1185,
+      "name": "AC/1185 RANCHI NAMKUM",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1188,
+      "name": "AC/1188 SINGHARSI",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1191,
+      "name": "AC/1191 SURDA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1193,
+      "name": "AC/1193 TATANAGAR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2071,
+      "name": "AC/2071 GARHWA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2072,
+      "name": "AC/2072 GODDA",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2073,
+      "name": "AC/2073 JAMTARA",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2074,
+      "name": "AC/2074 LATEHAR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2097,
+      "name": "AC/2097 MADHUPUR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2112,
+      "name": "AC/2112 SIMDEGA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2130,
+      "name": "AC/2130 SAHIBGANJ",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2151,
+      "name": "AC/2151 GUMLA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2348,
+      "name": "AC/2348 KHUNTI",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2349,
+      "name": "AC/2349 LOHARDAGA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2358,
+      "name": "AC/2358 DUMKA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2359,
+      "name": "AC/2359 GIRIDIH",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2360,
+      "name": "AC/2360 CHATRA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2408,
+      "name": "AC/2408 SARAIKELA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2409,
+      "name": "AC/2409 KODERMA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2430,
+      "name": "AC/2430 DANGOAPOSI",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2431,
+      "name": "AC/2431 PALAMU",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
     }
-]
-,
+  ],
   "DCAIS_KV_DETAILS": [
-  {
-    "code": 1357,
-    "name": "CHANDINAGAR",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1379,
-    "name": "MEERUT DL",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1380,
-    "name": "MEERUT PL",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1381,
-    "name": "MEERUT SL",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1382,
-    "name": "MORADABAD",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1385,
-    "name": "MUZAFFARNAGAR (SHIFT 1)",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1390,
-    "name": "RAMPUR CRPF",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1395,
-    "name": "SARSAWA AFS",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1400,
-    "name": "BABUGARH CANTT EBS",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1402,
-    "name": "DADRI NTPC",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1421,
-    "name": "HINDAN 1",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1422,
-    "name": "HINDAN 2",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1431,
-    "name": "NOIDA (SHIFT 1)",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1452,
-    "name": "GHAZIABAD (SHIFT 1)",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1453,
-    "name": "GREATER NOIDA",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1455,
-    "name": "MURADNAGAR OF",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1704,
-    "name": "AGRA AFS 1",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1705,
-    "name": "AGRA CANTT 2",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1706,
-    "name": "AGRA CANTT 3",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1707,
-    "name": "ALIGARH",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1716,
-    "name": "BABINA CANTT",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1721,
-    "name": "BULANDSHAHAR (SHIFT 1)",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1726,
-    "name": "HAZRATPUR OEF",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1728,
-    "name": "JHANSI CANTT 1",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1729,
-    "name": "JHANSI CANTT 2",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1730,
-    "name": "JHANSI 3",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1750,
-    "name": "MATHURA MRN",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1751,
-    "name": "MATHURA BAAD",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1752,
-    "name": "MATHURA CANTT",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1756,
-    "name": "TALBEHAT",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2186,
-    "name": "ETAH",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2187,
-    "name": "MAHOBA",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2188,
-    "name": "HATHRAS",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2256,
-    "name": "ETAWAH",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2257,
-    "name": "LALITPUR",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2387,
-    "name": "BAOLI BAGHPAT",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2389,
-    "name": "SURAJPUR CISF",
-    "region": "Agra",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2417,
-    "name": "IDGAH",
-    "region": "Agra",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1001,
-    "name": "AHMEDABAD SAC",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1002,
-    "name": "AHMEDABAD CANTT 2",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1003,
-    "name": "AHMEDABAD SHAHIBAUG 1",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1004,
-    "name": "CHANDKHEDA ONGC",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1005,
-    "name": "SABARMATI",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1006,
-    "name": "ANKLESHWAR ONGC",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1007,
-    "name": "BARODA HARNI ROAD 1",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1008,
-    "name": "BARODA ARMY 2",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1009,
-    "name": "BARODA AFS MAKARPURA 3",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1010,
-    "name": "BARODA ONGC 4",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1011,
-    "name": "BHAVNAGAR PARA",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1012,
-    "name": "BHUJ AFS 1",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1013,
-    "name": "BHUJ CANTT 2",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1014,
-    "name": "CAMBAY ONGC",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1015,
-    "name": "DANTIWADA BSF",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1016,
-    "name": "DHRANGADHRA",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1017,
-    "name": "DIU",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1018,
-    "name": "DWARKA",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1019,
-    "name": "GANDHIDHAM IFFCO",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1020,
-    "name": "GANDHIDHAM RLY COLONY",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1021,
-    "name": "GANDHINAGAR CRPF",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1022,
-    "name": "GANDHINAGAR CANTT",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1023,
-    "name": "GANDHINAGAR 1",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1024,
-    "name": "HIMMATNAGAR",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1025,
-    "name": "JAMNAGAR AFS 1",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1026,
-    "name": "JAMNAGAR INF LINES 2",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1027,
-    "name": "JAMNAGAR 3",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1028,
-    "name": "SAMANA AFS",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1029,
-    "name": "JAMNAGAR INS VALSURA",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1030,
-    "name": "JETPUR",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1031,
-    "name": "JUNAGARH",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1032,
-    "name": "MEHSANA ONGC",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1033,
-    "name": "NALIYA AFS",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1034,
-    "name": "OKHA",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1035,
-    "name": "PORBANDER",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1036,
-    "name": "RAJKOT",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1037,
-    "name": "SILVASSA",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1038,
-    "name": "SURAT ICHCHNATH 1",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1039,
-    "name": "SURAT KRIBHCO 2",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1040,
-    "name": "SURAT ONGC 3",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1041,
-    "name": "VALLABH VIDYANAGAR",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1042,
-    "name": "VIRAMGAM",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1043,
-    "name": "WADSAR AFS",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1102,
-    "name": "1102 DHAR",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2085,
-    "name": "PANCHMAHAL GODHRA",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2194,
-    "name": "DARJEEPURA AFS BARODA",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2195,
-    "name": "DAHOD RAILWAY COLONY",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2371,
-    "name": "PATAN",
-    "region": "Ahmedabad",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2445,
-    "name": "GANDHIDHAM DPA",
-    "region": "Ahmedabad",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1044,
-    "name": "ASC BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1045,
-    "name": "DRDO BANGALORE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1046,
-    "name": "HEBBAL BANGALORE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1047,
-    "name": "IISC BANGALORE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1048,
-    "name": "NAL BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1049,
-    "name": "MALLESHWARAM BANGALORE SH1",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1050,
-    "name": "MEG CENTRE BANGALORE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1051,
-    "name": "AFS JALAHALLI 1 BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1052,
-    "name": "AFS JALAHALLI 2 BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1053,
-    "name": "MG RLY BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1054,
-    "name": "AFS YELAHANKA BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1055,
-    "name": "CRPF YELAHANKA BANGALORE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1056,
-    "name": "WAP YELAHANKA BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1057,
-    "name": "BELGAUM CANTT 2",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1058,
-    "name": "AFS SAMBRA",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1059,
-    "name": "BELLARY",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1060,
-    "name": "BEML NAGAR KOLAR",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1061,
-    "name": "AFS BIDAR",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1062,
-    "name": "VIJAYAPURA",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1065,
-    "name": "NDMC DONIMALAI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1071,
-    "name": "GULBARGA KALABURAGI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1072,
-    "name": "HASSAN",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1073,
-    "name": "HOSPET",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1074,
-    "name": "DHARWAD",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1075,
-    "name": "HUBLI 1",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1076,
-    "name": "HUBLI 2",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1081,
-    "name": "MANGALURU 1",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1082,
-    "name": "MANGALURU 2",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1083,
-    "name": "MYSURU",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1085,
-    "name": "RAICHUR",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1086,
-    "name": "TUMKUR",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2060,
-    "name": "KARWAR",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2064,
-    "name": "KODAGU",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2116,
-    "name": "BELGAUM 3",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2117,
-    "name": "BAGALKOT",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2167,
-    "name": "KOPPAL",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2168,
-    "name": "DAVANGERE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2169,
-    "name": "SHIVAMOGGA",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2246,
-    "name": "KRISHNARAJA PURAM BANGALORE",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2284,
-    "name": "CHAMRAJ NAGAR",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2299,
-    "name": "HAVERI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2300,
-    "name": "MANDYA",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2301,
-    "name": "CHIKODI",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2306,
-    "name": "UDUPI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2314,
-    "name": "HUTTI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2342,
-    "name": "KADRIMIDRI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2354,
-    "name": "CHANNAPATNA",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2377,
-    "name": "GANGAVATHI",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2381,
-    "name": "BRBNMPL MYSURU",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2385,
-    "name": "2385 GAURIBIDANUR",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2418,
-    "name": "YESHWANTHPUR RAILWAY BANGALORE",
-    "region": "Bangalore",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2438,
-    "name": "SADALAGA",
-    "region": "Bangalore",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1087,
-    "name": "1087 AMLA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1088,
-    "name": "1088 BARWAHA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1090,
-    "name": "1090 BHIND",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1091,
-    "name": "1091 BAIRAGARH",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1092,
-    "name": "1092 BHOPAL 1",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1093,
-    "name": "NO. 2 BHOPAL",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1094,
-    "name": "1094 BHOPAL 3 SHIFT 1",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1095,
-    "name": "1095 SEHORE",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1096,
-    "name": "1096 BINA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1101,
-    "name": "1101 DEWAS",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1103,
-    "name": "1103 GUNA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1104,
-    "name": "1104 GWALIOR 1 SHIFT 1",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1105,
-    "name": "1105 GWALIOR 2",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1106,
-    "name": "1106 GWALIOR 3",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1107,
-    "name": "1107 GWALIOR 4",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1108,
-    "name": "1108 GWALIOR 5",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1109,
-    "name": "HOSHANGABAD",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1110,
-    "name": "1110 INDORE 1 SHIFT 1",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1111,
-    "name": "1111 INDORE 2",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1112,
-    "name": "1112 MHOW",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1113,
-    "name": "1113 ITARSI OF",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1114,
-    "name": "1114 ITARSI CPE",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1115,
-    "name": "1115 JHABUA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1117,
-    "name": "1117 KARERA ITBP",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1118,
-    "name": "1118 KHANDWA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1119,
-    "name": "1119 KHARGONE",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1120,
-    "name": "1120 MANDSAUR",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1121,
-    "name": "1121 MORENA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1126,
-    "name": "1126 NARMADANAGAR",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1127,
-    "name": "1127 NEEMUCH 1",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1128,
-    "name": "1128 NEPANAGAR",
-    "region": "Bhopal",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1130,
-    "name": "1130 PACHMARHI",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1133,
-    "name": "1133 RATLAM",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1134,
-    "name": "1134 SARNI",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1135,
-    "name": "1135 SEONIMALWA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1136,
-    "name": "1136 SHIVPURI ITBP",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1137,
-    "name": "1137 UJJAIN",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1138,
-    "name": "1138 VIDISHA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1139,
-    "name": "1139 GAILGUNA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1925,
-    "name": "1925 SHAJAPUR",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2061,
-    "name": "2061 MUNGAOLI",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2093,
-    "name": "2093 BARWANI",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2123,
-    "name": "2123 SHEOPUR",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2146,
-    "name": "2146 DATIA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2199,
-    "name": "2199 BANGRASIA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2200,
-    "name": "2200 RAISEN",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2201,
-    "name": "2201 BETUL",
-    "region": "Bhopal",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2202,
-    "name": "2202 BURHANPUR",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2203,
-    "name": "2203 HARDA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2248,
-    "name": "2248 TIKAMGARH",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2295,
-    "name": "2295 KASRAWAD",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2320,
-    "name": "AMBAH",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2327,
-    "name": "2327 TEKANPUR BSF",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2339,
-    "name": "2339 CHANDERI",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2341,
-    "name": "2341 GANJBASODA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2343,
-    "name": "2343 MULTAI",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2345,
-    "name": "2345 NEEMUCH 2",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2356,
-    "name": "2356 DABRA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2410,
-    "name": "2410 SHAMGARH",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2414,
-    "name": "2414 GWALIOR CRPF",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2416,
-    "name": "2416 AGARMALWA",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2422,
-    "name": "2422 ALIRAJPUR",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2433,
-    "name": "2433 IIT INDORE",
-    "region": "Bhopal",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1289,
-    "name": "Abohar",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1295,
-    "name": "Baddowal Cantt",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1296,
-    "name": "Barnala",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1297,
-    "name": "Bathinda 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1298,
-    "name": "Bathinda 4",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1299,
-    "name": "Bathinda Cantt 5",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1300,
-    "name": "Bathinda 3",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1301,
-    "name": "Chandigarh OCF 29",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1302,
-    "name": "Chandigarh BRD 3",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1303,
-    "name": "Chandigarh Highgrounds",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1304,
-    "name": "Chandigarh 31",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1305,
-    "name": "Chandigarh 47 (Shift 1)",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1308,
-    "name": "Mullanpur",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1309,
-    "name": "Zirakpur",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1310,
-    "name": "Dappar",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1311,
-    "name": "Faridkot",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1312,
-    "name": "Ferozepur Cantt 1",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1313,
-    "name": "Ferozepur Cantt 2",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1314,
-    "name": "Halwara 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1315,
-    "name": "Halwara 2",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1319,
-    "name": "BSF Jalalabad",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1321,
-    "name": "Hussainpur 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1322,
-    "name": "Kapurthala",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1328,
-    "name": "Nabha Cantt",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1335,
-    "name": "Patiala 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1336,
-    "name": "Patiala 2",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1337,
-    "name": "Patiala Cantt 3",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1645,
-    "name": "Adampur 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1646,
-    "name": "Adampur 2",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1650,
-    "name": "Amritsar Cantt 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1652,
-    "name": "Amritsar 3",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1667,
-    "name": "Gurdaspur Tibri Cantt",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1669,
-    "name": "Jalandhar Cantt 1",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1670,
-    "name": "Jalandhar Cantt 2",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1671,
-    "name": "Jalandhar Cantt 3",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1672,
-    "name": "Jalandhar Cantt 4",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1673,
-    "name": "Jalandhar Suranassi",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1686,
-    "name": "LEH",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1687,
-    "name": "Nangal Bhur",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1690,
-    "name": "Pathankot 1",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1691,
-    "name": "Pathankot 2",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1692,
-    "name": "Pathankot 3",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1693,
-    "name": "Pathankot 4",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1696,
-    "name": "BSF Shikar",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2106,
-    "name": "Hussainpur 2",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2161,
-    "name": "CRPF Saraikhas",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 2162,
-    "name": "Bhikiwind",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 2163,
-    "name": "BSF Amarkot",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2212,
-    "name": "Mohali",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 2213,
-    "name": "BSF KMS Wala",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2215,
-    "name": "Ubhawal",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 2216,
-    "name": "Fazilka",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2217,
-    "name": "Fatehgarh Sahib",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2249,
-    "name": "Bhunga",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2281,
-    "name": "Sliet",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2335,
-    "name": "Khanpur",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2437,
-    "name": "IIT Ropar",
-    "region": "Chandigarh",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2447,
-    "name": "Bathinda CUP",
-    "region": "Chandigarh",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1283,
-    "name": "PORT BLAIR 1",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1284,
-    "name": "PORT BLAIR 2",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1759,
-    "name": "ARAKKONAM 1",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1760,
-    "name": "THAKKOLAM ARAKKONAM 2",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1761,
-    "name": "ARUVANKADU",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1762,
-    "name": "OOTY",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1763,
-    "name": "WELLINGTON",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1766,
-    "name": "CHENNAI CLRI",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1767,
-    "name": "CHENNAI ANNANAGAR",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1768,
-    "name": "CHENNAI ASHOKNAGAR",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1769,
-    "name": "CHENNAI AFS AVADI",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1770,
-    "name": "CHENNAI CRPF AVADI",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1771,
-    "name": "CHENNAI HVF AVADI",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1772,
-    "name": "CHENNAI OCF AVADI",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1773,
-    "name": "CHENNAI DGQA",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1774,
-    "name": "CHENNAI GILL NAGAR",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1775,
-    "name": "CHENNAI IIT",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1776,
-    "name": "CHENNAI ISLAND GROUNDS",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1777,
-    "name": "CHENNAI MINAMBAKKAM",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1778,
-    "name": "CHENNAI TAMBARAM 1",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1779,
-    "name": "CHENNAI TAMBARAM 2",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1786,
-    "name": "COIMBATORE",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1787,
-    "name": "SULUR",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1788,
-    "name": "KALPAKKAM 1",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1789,
-    "name": "KALPAKKAM 2",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1790,
-    "name": "KARAIKUDI",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1794,
-    "name": "MADURAI 1",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1796,
-    "name": "MANDAPAM",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1801,
-    "name": "PONDICHERRY 1 SHIFT 1",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1802,
-    "name": "PONDICHERRY 2",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1803,
-    "name": "TRICHY 1",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1804,
-    "name": "TRICHY 2",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1809,
-    "name": "VIJAYANARAYANAM",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1936,
-    "name": "MADURAI 2",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1937,
-    "name": "RAMESHWARAM",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2096,
-    "name": "THIRUVANNAMALAI",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2107,
-    "name": "SIVAGANGA",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2108,
-    "name": "THANJAVUR",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2121,
-    "name": "DHARMAPURI",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2127,
-    "name": "DINDIGUL",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2147,
-    "name": "MAHE",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2148,
-    "name": "NAGERKOIL",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2191,
-    "name": "KARAIKKAL",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2192,
-    "name": "VIRUDHUNAGAR",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2193,
-    "name": "PERAMBALUR",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2259,
-    "name": "NEYVELI",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2280,
-    "name": "THIRUVARUR",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2319,
-    "name": "TRICHY GOLDEN ROCK 3",
-    "region": "Chennai",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2413,
-    "name": "UDUMALPET",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2432,
-    "name": "ITBP IDAYAPATTI",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2434,
-    "name": "RTC ITBP ILLUPPAIKUDI",
-    "region": "Chennai",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1132,
-    "name": "1132 RAJGARH",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1347,
-    "name": "ALMORA",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1348,
-    "name": "BANBASA CANTT",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1349,
-    "name": "BANBASA NHPC",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1356,
-    "name": "BHIMTAL",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1358,
-    "name": "DDN-FRI",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1359,
-    "name": "DDN-IIP",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1360,
-    "name": "DDN-IMA",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1361,
-    "name": "ITBPDDN-1",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1362,
-    "name": "DDN-OLF",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1363,
-    "name": "DDN-ONGC",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1364,
-    "name": "BIRPUR",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1365,
-    "name": "UPPERCAMP",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1367,
-    "name": "HBK-DDN1",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1368,
-    "name": "HBK-DDN2",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1369,
-    "name": "OFD-DDN",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1370,
-    "name": "DHARCHULA-NHPC",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1371,
-    "name": "GAUCHAR ITBP",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1372,
-    "name": "GWALDOM",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1373,
-    "name": "HALDWANI-1",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1374,
-    "name": "HARDWAR",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1375,
-    "name": "JOSHIMATH",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1376,
-    "name": "KASHIPUR",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1377,
-    "name": "KAUSANI",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1378,
-    "name": "LANSDOWNE",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1383,
-    "name": "MUKTESHWAR",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1384,
-    "name": "MUSSORIE",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1386,
-    "name": "NEW-TEHRI",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1387,
-    "name": "PAURI GARHWAL",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1388,
-    "name": "PITHORAGARH",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1389,
-    "name": "RAIWALA",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1391,
-    "name": "RANIKHET",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1392,
-    "name": "RISHIKESH",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1393,
-    "name": "ROORKEE-1",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1394,
-    "name": "ROORKEE-2",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1398,
-    "name": "SRINAGAR-SSB",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1399,
-    "name": "UTTARKASHI",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1927,
-    "name": "AUGUSTYAMUNI",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1928,
-    "name": "LOHAGHAT",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1929,
-    "name": "MERTHI",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1930,
-    "name": "RAJGARI",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1944,
-    "name": "SAURKHAND",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2133,
-    "name": "GOPESHWAR",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2204,
-    "name": "BAGESHWAR",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2392,
-    "name": "KHATIMA",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 2427,
-    "name": "Champawat",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2462,
-    "name": "KOTDWAR",
-    "region": "Dehradun",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2513,
-    "name": "DEHRADUN (REGIONAL)",
-    "region": "Dehradun",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1290,
-    "name": "Haryana/1290 AMBALA CANTT 1",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1291,
-    "name": "Haryana/1291 AMBALA CANTT 2",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1292,
-    "name": "Haryana/1292 AMBALA CANTT 3",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1293,
-    "name": "Haryana/1293 AMBALA CANTT 4",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1294,
-    "name": "Haryana/1294 ITBP RAMGARH BHANU",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1306,
-    "name": "Haryana/1306 CHANDIMANDIR 1",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1307,
-    "name": "Haryana/1307 CHANDIMANDIR 2",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1316,
-    "name": "Himachal/1316 HAMIRPUR",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1317,
-    "name": "Haryana/1317 HARSINGPURA",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1318,
-    "name": "Haryana/1318 HISSAR CANTT",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1320,
-    "name": "Haryana/1320 JHAJJAR",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1323,
-    "name": "Haryana/1323 KARNAL",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1324,
-    "name": "Himachal/1324 AFS KASAULI",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1325,
-    "name": "Himachal/1325 SUBATHU",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1326,
-    "name": "Himachal/1326 SAINJ",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1327,
-    "name": "Himachal/1327 MANDI",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1329,
-    "name": "Himachal/1329 NADAUN HP",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1330,
-    "name": "Haryana/1330 NAHARA",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1331,
-    "name": "Himachal/1331 NALETI",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1332,
-    "name": "Himachal/1332 PALAMPUR",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1333,
-    "name": "Haryana/1333 PALUWAS",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1338,
-    "name": "Haryana/1338 GC CRPF PINJORE",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1339,
-    "name": "Himachal/1339 RECONG PEO",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1340,
-    "name": "Haryana/1340 ROHTAK",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1341,
-    "name": "Himachal/1341 ITBP SARAHAN",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1342,
-    "name": "Himachal/1342 JUTOGH",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1343,
-    "name": "Himachal/1343 SHIMLA JAKHOO HILLS",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1344,
-    "name": "Haryana/1344 AFS SIRSA 1",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1345,
-    "name": "Haryana/1345 SIRSA 2",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1346,
-    "name": "Himachal/1346 YOL CANTT",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1414,
-    "name": "Haryana/1414 FARIDABAD 1",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1415,
-    "name": "Haryana/1415 FARIDABAD 2",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1416,
-    "name": "Haryana/1416 FARIDABAD 3",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1418,
-    "name": "Haryana/1418 AFS GURGAON 1 SHIFT 1",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1420,
-    "name": "Haryana/1420 SOHNA ROAD GURGAON 2",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1454,
-    "name": "Haryana/1454 NSG MANESAR",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1456,
-    "name": "Haryana/1456 PALWAL",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1457,
-    "name": "Haryana/1457 RAGHUNATHPURA NARNAUL",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1458,
-    "name": "Haryana/1458 REWARI",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1649,
-    "name": "Himachal/1649 ALHILAL",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1656,
-    "name": "Himachal/1656 BAKLOH",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1658,
-    "name": "Himachal/1658 BANIKHET",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1661,
-    "name": "Himachal/1661 BHANALA",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1662,
-    "name": "Himachal/1662 NHPC HEP CHAMERA 1",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1663,
-    "name": "Himachal/1663 CHAMERA 2",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1666,
-    "name": "Himachal/1666 DHARAMSHALA CANTT",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2075,
-    "name": "Himachal/2075 KEYLONG LAHAUL SPITI",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2214,
-    "name": "Himachal/2214 BANGANA",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2235,
-    "name": "Haryana/2235 BHAKLI",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2276,
-    "name": "Himachal/2276 GHUMARWIN",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2296,
-    "name": "Himachal/2296 SALOH",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2322,
-    "name": "Haryana/2322 MATHANA",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2330,
-    "name": "Haryana/2330 BUDAYAN JIND",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2331,
-    "name": "Himachal/2331 SANDHOLE",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2346,
-    "name": "Haryana/2346 MATANHAIL",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2347,
-    "name": "Haryana/2347 FATEHABAD",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2370,
-    "name": "Haryana/2370 SAMALKHA BEHOLI",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2400,
-    "name": "Haryana/2400 GC CRPF SONEPAT",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2404,
-    "name": "Haryana/2404 GC CRPF KADARPUR",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2439,
-    "name": "Haryana/2439 BILASPUR",
-    "region": "Gurugram",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2444,
-    "name": "Himachal/2444 DHARAMPUR",
-    "region": "Gurugram",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1501,
-    "name": "ANANTAPUR",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1502,
-    "name": "INS KALINGA",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1503,
-    "name": "NFC NAGAR",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1504,
-    "name": "GOOTY",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1505,
-    "name": "GUNTAKAL",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1506,
-    "name": "GUNTUR (Shift 2)",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1507,
-    "name": "GACHIBOWLI",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1508,
-    "name": "BEGUMPET",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1509,
-    "name": "CRPF BARKAS",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1510,
-    "name": "AFA HYDERABAD 1",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1511,
-    "name": "AFA HYDERABAD 2",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1512,
-    "name": "GOLCONDA 1",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1513,
-    "name": "GOLCONDA 2",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1514,
-    "name": "DRDO KANCHANBAGH",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1515,
-    "name": "NPA SHIVRAMAPALLY",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1516,
-    "name": "UPPAL 1",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1517,
-    "name": "UPPAL 2",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1518,
-    "name": "BOLARUM",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1519,
-    "name": "BOWENPALLY",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1520,
-    "name": "AFS HAKIMPET",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1521,
-    "name": "PICKET",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1522,
-    "name": "TIRUMALAGIRI",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1523,
-    "name": "KURNOOL",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1524,
-    "name": "MACHILIPATNAM",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1525,
-    "name": "OF MEDAK",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1526,
-    "name": "ONGC RAJAHMUNDRY",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1527,
-    "name": "RAMAGUNDAM",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1528,
-    "name": "SRIKAKULAM",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1529,
-    "name": "SURYALANKA",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1530,
-    "name": "TIRUPATI 1 (Shift 1)",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1531,
-    "name": "TIRUPATI 2",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1532,
-    "name": "VIJAYAWADA 1",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1533,
-    "name": "VIJAYAWADA 2",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1534,
-    "name": "MALKAPURAM",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1535,
-    "name": "NAD",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1536,
-    "name": "NAUSENABAUGH 1",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1537,
-    "name": "NAUSENABAUGH 2",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1538,
-    "name": "SVN 1",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1539,
-    "name": "SRIVIJAYANAGAR 2",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1540,
-    "name": "STEEL PLANT",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1541,
-    "name": "WALTAIR",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2008,
-    "name": "ADILABAD",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2077,
-    "name": "KADAPA",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2078,
-    "name": "KHAMMAM",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2079,
-    "name": "WARANGAL",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2091,
-    "name": "ELURU",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2092,
-    "name": "VIZIANAGARAM",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2103,
-    "name": "VENKATAGIRI",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2119,
-    "name": "ONGOLE",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2153,
-    "name": "MAHABUBNAGAR",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2155,
-    "name": "NALGONDA",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2156,
-    "name": "NELLORE",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2247,
-    "name": "KARIMNAGAR",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2279,
-    "name": "UOH",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2287,
-    "name": "MIRYALAGUDA",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2289,
-    "name": "TENALI",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2293,
-    "name": "MAHABUBABAD",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2305,
-    "name": "SIRCILLA",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2308,
-    "name": "BODHAN",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2309,
-    "name": "JHARASANGAM",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2318,
-    "name": "RAJAMPET",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2325,
-    "name": "KAKINADA",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2329,
-    "name": "MANCHERIAL",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2344,
-    "name": "SATTENAPALLI",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2372,
-    "name": "RAJAMAPLLI",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2373,
-    "name": "BHONGIR",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2379,
-    "name": "NIZAMABAD",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2388,
-    "name": "SIDDIPET",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2402,
-    "name": "KANDUKUR TOWN",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2403,
-    "name": "IRLAPADU",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2450,
-    "name": "IIT TIRUPATI",
-    "region": "Hyderabad",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2492,
-    "name": "BAIRUGANIPALLE",
-    "region": "Hyderabad",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1592,
-    "name": "AJMER 1",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1593,
-    "name": "AJMER 2",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1594,
-    "name": "NASIRABAD",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1595,
-    "name": "ALWAR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1596,
-    "name": "ITRANA",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1597,
-    "name": "BSF ANOOPGARH",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1598,
-    "name": "AGPP ANTA",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1599,
-    "name": "SWRI AVIKANAGAR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1600,
-    "name": "BANSWARA",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1601,
-    "name": "BARAN",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1602,
-    "name": "BEAWAR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1603,
-    "name": "BHARATPUR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1604,
-    "name": "BHILWARA",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1605,
-    "name": "SAGAR ROAD BIKANER 1",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1606,
-    "name": "BIKANER 2",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1607,
-    "name": "AFS NAL BIKANER 3",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1608,
-    "name": "CHURU",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1609,
-    "name": "BSF DABLA",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1610,
-    "name": "CISF DEOLI",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1611,
-    "name": "AFS JAISALMER",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1612,
-    "name": "BAJAJ NAGAR JAIPUR 1",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1613,
-    "name": "JAIPUR CANTT 2",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1614,
-    "name": "MREC JAIPUR 3",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1615,
-    "name": "KHATIPURA JAIPUR 4",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1616,
-    "name": "MANSAROVER JAIPUR 5 (SH1)",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1617,
-    "name": "PRATAP NAGAR JAIPUR 6",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1618,
-    "name": "JALIPA CANTT",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1619,
-    "name": "UTTARLAI",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1620,
-    "name": "JHALAWAR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1621,
-    "name": "JHUNJHUNU",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1622,
-    "name": "BANAR JODHPUR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1623,
-    "name": "BSF JODHPUR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1624,
-    "name": "AFS JODHPUR 1",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1625,
-    "name": "ARMY JODHPUR 1",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1626,
-    "name": "AFS JODHPUR 2",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1627,
-    "name": "ARMY JODHPUR 2",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1628,
-    "name": "KOTA 1",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1629,
-    "name": "KOTA 2",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1630,
-    "name": "CRPF MOUNT ABU",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1631,
-    "name": "PHULERA",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1632,
-    "name": "BSF POKHRAN",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1634,
-    "name": "LALGARH JATTAN",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1635,
-    "name": "SHRI GANGANAGAR CANTT",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1636,
-    "name": "SIKAR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1637,
-    "name": "AFS SURATGARH 2",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1638,
-    "name": "AFS SURATGARH 1",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1639,
-    "name": "SURATGARH CANTT 2",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1640,
-    "name": "STPS SURATGARH",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1641,
-    "name": "SAWAI MADHOPUR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1642,
-    "name": "PRATAP NAGAR UDAIPUR 1",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1643,
-    "name": "EKLINGGARH UDAIPUR 2",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1933,
-    "name": "GANGANAGAR CITY",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1934,
-    "name": "KARAULI",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2012,
-    "name": "KHETRINAGAR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2099,
-    "name": "DUNGARPUR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2120,
-    "name": "CHITTORGARH",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2173,
-    "name": "BSF RAMGARH",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2174,
-    "name": "BSF RAISINGHNAGAR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2176,
-    "name": "DEOGARH",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2177,
-    "name": "BSF KHAJUWALA",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2253,
-    "name": "TONK",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2261,
-    "name": "INDERPURA",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2262,
-    "name": "CHHABRA TPP",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2286,
-    "name": "JALORE",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2292,
-    "name": "CUR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2294,
-    "name": "BUNDI",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2297,
-    "name": "JAISINDHAR",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2298,
-    "name": "DAUSA",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2303,
-    "name": "HANUMANGARH",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2337,
-    "name": "NAGAUR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2340,
-    "name": "CISF JAIPUR 7",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2350,
-    "name": "IIT JODHPUR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2353,
-    "name": "DHOLPUR",
-    "region": "Jaipur",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2375,
-    "name": "TINVARI",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2376,
-    "name": "PALI",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2411,
-    "name": "BANDIKUI",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2426,
-    "name": "PRATAPGARH",
-    "region": "Jaipur",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1235,
-    "name": "Adra",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1236,
-    "name": "Alipurduar",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1237,
-    "name": "Andal",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1238,
-    "name": "Asansol",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1239,
-    "name": "Bagdora AFS",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1240,
-    "name": "Bengdubi",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1241,
-    "name": "Berhampore",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1242,
-    "name": "Binnaguri 1",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1243,
-    "name": "Binnaguri 2",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1244,
-    "name": "Burdwan",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1246,
-    "name": "Chittaranjan",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1247,
-    "name": "Cooch Behar",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1248,
-    "name": "Durgapur CMERI",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1249,
-    "name": "Durgapur CRPF",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1250,
-    "name": "Farakka NTPC",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1251,
-    "name": "Malda NHPC",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1252,
-    "name": "Gangtok",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1253,
-    "name": "Raiganj Govindpur BSF",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1254,
-    "name": "Haldia IOC",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1255,
-    "name": "Hasimara",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1256,
-    "name": "Kalimpong",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1257,
-    "name": "Sukna Khaprail",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1258,
-    "name": "Kalaikunda 1",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1259,
-    "name": "Kalaikunda 2",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1260,
-    "name": "Kharagpur 1 IIT",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1261,
-    "name": "Kharagpur 2 Rly",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1262,
-    "name": "Bamangachi",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1263,
-    "name": "Barrackpore AFS",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1264,
-    "name": "Barrackpore Army",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1265,
-    "name": "Cossipore",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1266,
-    "name": "Ballygunge",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1267,
-    "name": "Command Hospital",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1268,
-    "name": "Dum Dum OF",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1269,
-    "name": "Fort William",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1270,
-    "name": "Garden Reach",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1271,
-    "name": "Joka IIM",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1272,
-    "name": "Salt Lake 1",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1273,
-    "name": "Salt Lake 2",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1274,
-    "name": "Santragachi",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1275,
-    "name": "Ishapore 1",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1276,
-    "name": "Ishapore 2",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1277,
-    "name": "Kanchrapara 1",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1278,
-    "name": "Kanchrapara 2",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1279,
-    "name": "Kankinara",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1282,
-    "name": "Panagarh",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1285,
-    "name": "Salboni",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1286,
-    "name": "Salua AFS",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1287,
-    "name": "Sevoke Road",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1288,
-    "name": "Teesta NHPC Singtam",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2082,
-    "name": "Balurghat",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2086,
-    "name": "Birbhum",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2111,
-    "name": "Ranaghat",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2115,
-    "name": "Teesta NHPC Rambi",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2178,
-    "name": "BSF Krishna Nagar",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2179,
-    "name": "Raninagar BSF",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2180,
-    "name": "Gandhinagar BSF",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2181,
-    "name": "Tarakeswar",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2182,
-    "name": "Bolpur",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2183,
-    "name": "Aradhpur",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2184,
-    "name": "Baikunthpur BFS",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2338,
-    "name": "Bandel",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2368,
-    "name": "Kharagpur Rly Col",
-    "region": "Kolkata",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2415,
-    "name": "NFR New Jalpaiguri",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2419,
-    "name": "GC CRPF Siliguri",
-    "region": "Kolkata",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1350,
-    "name": "BAREILLY AFS-1350",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1351,
-    "name": "BAREILLY-JLA-1351",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1352,
-    "name": "BAREILLY-JRC-1352",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1353,
-    "name": "BAREILLY-IFFCO-1353",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1354,
-    "name": "BAREILLY-NER-1354",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1355,
-    "name": "BAREILLY-IVRI-1355",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1396,
-    "name": "SHAHJAHANPUR-CANTT-SHIFT-1-1396",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1397,
-    "name": "SHAHJAHANPUR-OCF-SHIFT-1-1397",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1717,
-    "name": "LUCKNOW-BKT-1717",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1718,
-    "name": "BALRAMPUR-1718",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1719,
-    "name": "BARABANKI-1719",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1722,
-    "name": "DIBIYAPUR-NTPC-1722",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1723,
-    "name": "FAIZABAD-CANTT-1723",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1724,
-    "name": "FATEHGARH-RRC-1724",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1727,
-    "name": "JAGDISHPUR-BHEL-1727",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1731,
-    "name": "KANPUR-IIT-1731",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1732,
-    "name": "KANPUR-CANTT-SHIFT-1-1732",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1733,
-    "name": "KANPUR-NO.1-ARMAPUR-1733",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1734,
-    "name": "KANPUR-NO.2-ARMAPUR-1734",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1735,
-    "name": "KANPUR-NO.1-CHAKERI-1735",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1736,
-    "name": "KANPUR-NO.2-CHAKERI-1736",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1737,
-    "name": "KANPUR-NO.3-CHAKERI-1737",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1738,
-    "name": "KANPUR-OEF-1738",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1739,
-    "name": "KANPUR-RAKSHA VIHAR-1739",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1740,
-    "name": "LUCKNOW-AMC-SHIFT-1-1740",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1741,
-    "name": "LUCKNOW-IIM-1741",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1742,
-    "name": "LUCKNOW-RDSO-1742",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1743,
-    "name": "LUCKNOW-SGPGI-1743",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1744,
-    "name": "LUCKNOW-ALIGANJ-SHIFT-1-1744",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yes"
-  },
-  {
-    "code": 1745,
-    "name": "LUCKNOW-CANTT-1745",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1746,
-    "name": "LUCKNOW-GOMTINAGAR-SHIFT-1-1746",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1747,
-    "name": "LUCKNOW-CRPF-SHIFT-1-1747",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1748,
-    "name": "LUCKNOW-MEMAURA-1748",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 1754,
-    "name": "RAEBARELI-SHIFT-1-1754",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 1755,
-    "name": "SITAPUR-SHIFT-1-1755",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1757,
-    "name": "UNNAO-1757",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 2083,
-    "name": "BADAUN-2083",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2105,
-    "name": "MATI AKBARPUR-SHIFT-1-2105",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2122,
-    "name": "PILIBHIT-2122",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2143,
-    "name": "LAKHIMPUR KHIRI-SHIFT-1-2143",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 2283,
-    "name": "SHIVGARH-2283",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2290,
-    "name": "HARDOI-2290",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2312,
-    "name": "SHRAWASTI-2312",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2367,
-    "name": "RAIBARELI-MCF-LALGANJ-2367",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "No"
-  },
-  {
-    "code": 2420,
-    "name": "PALIAKALA-LAKHIMPUR-2420",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2425,
-    "name": "NANPARA-BAHRAICH-2425",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 2428,
-    "name": "MADHUPURI-FATEHPUR-2428",
-    "region": "Lucknow",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yes"
-  },
-  {
-    "code": 2429,
-    "name": "SUMERPUR-HAMIRPUR-2429",
-    "region": "Lucknow",
-    "m1": "No",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "No"
-  },
-  {
-    "code": 1066,
-    "name": "Goa/1066-BAMBOLIM",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1067,
-    "name": "Goa/1067-INS MANDOVI",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1068,
-    "name": "Goa/1068-PONDA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1069,
-    "name": "Goa/1069-VASCO 1",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1070,
-    "name": "Goa/1070-VASCO 2",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1089,
-    "name": "Maharashtra/1089-BHANDARA",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1097,
-    "name": "Maharashtra/1097-CHANDA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1099,
-    "name": "Maharashtra/1099-CHANDRAPUR",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1116,
-    "name": "Maharashtra/1116-KAMPTEE",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1122,
-    "name": "Maharashtra/1122-CRPF NAGPUR",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1123,
-    "name": "Maharashtra/1123-VSN NAGPUR",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1124,
-    "name": "Maharashtra/1124-AJNI NAGPUR (Shift 1)",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1125,
-    "name": "Maharashtra/1125-AMBAJHARI",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1129,
-    "name": "Maharashtra/1129-NEW MAJARI",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1131,
-    "name": "Maharashtra/1131-PULGAON",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1194,
-    "name": "Maharashtra/1194-AHMEDNAGAR 1",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1195,
-    "name": "Maharashtra/1195-AHMEDNAGAR 2",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1196,
-    "name": "Maharashtra/1196-AHMEDNAGAR 3",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1197,
-    "name": "Maharashtra/1197-AURANGABAD (Shift 1)",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1198,
-    "name": "Maharashtra/1198-BHUSAWAL 1",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1199,
-    "name": "Maharashtra/1199-DEVLALI 1",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1200,
-    "name": "Maharashtra/1200-DEVLALI 2",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1201,
-    "name": "Maharashtra/1201-NASIK ROAD 1",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1202,
-    "name": "Maharashtra/1202-NASIK ROAD 2",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1203,
-    "name": "Maharashtra/1203-OJHAR",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1204,
-    "name": "Maharashtra/1204-JALGAON",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1205,
-    "name": "Maharashtra/1205-NAD KARANJA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1206,
-    "name": "Maharashtra/1206-LONAVALA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1207,
-    "name": "Maharashtra/1207-MANMAD",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1208,
-    "name": "Maharashtra/1208-CRPF MUDKHED",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1209,
-    "name": "Maharashtra/1209-AMBARNATH (Shift 1)",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1210,
-    "name": "Maharashtra/1210-BHANDUP (Shift 1)",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1211,
-    "name": "Maharashtra/1211-COLABA 1",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1212,
-    "name": "Maharashtra/1212-COLABA 2",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1213,
-    "name": "Maharashtra/1213-COLABA 3",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1214,
-    "name": "Maharashtra/1214-IIT POWAI",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1215,
-    "name": "Maharashtra/1215-INS HAMLA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1216,
-    "name": "Maharashtra/1216-KOLIWADA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1217,
-    "name": "Maharashtra/1217-MANKHURD",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1218,
-    "name": "Maharashtra/1218-ONGC PANVEL",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1219,
-    "name": "Maharashtra/1219-AFS THANE (Shift 2)",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1220,
-    "name": "Maharashtra/1220-DEHUROAD 1",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1221,
-    "name": "Maharashtra/1221-DEHUROAD 2",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1222,
-    "name": "Maharashtra/1222-SC PUNE",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1223,
-    "name": "Maharashtra/1223-AFS PUNE 1",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1224,
-    "name": "Maharashtra/1224-AFS PUNE 2",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1225,
-    "name": "Maharashtra/1225-9 BRD PUNE 3",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1226,
-    "name": "Maharashtra/1226-ARMY AREA PUNE",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1227,
-    "name": "Maharashtra/1227-BEG PUNE",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1228,
-    "name": "Maharashtra/1228-CME PUNE",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1229,
-    "name": "Maharashtra/1229-GANESHKHIND",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1230,
-    "name": "Maharashtra/1230-IAT GIRINAGAR",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1231,
-    "name": "Maharashtra/1231-KHADAKVASLA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1232,
-    "name": "Maharashtra/1232-RANGE HILLS ESTATE",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1233,
-    "name": "Maharashtra/1233-SHOLAPUR",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1234,
-    "name": "Maharashtra/1234-VARANGAON",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2088,
-    "name": "Maharashtra/2088-YAWATMAL",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2101,
-    "name": "Maharashtra/2101-DHULE",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2196,
-    "name": "Maharashtra/2196-SCR NANDED",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2197,
-    "name": "Maharashtra/2197-BSF CHAKUR",
-    "region": "Mumbai",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2198,
-    "name": "Maharashtra/2198-CRPF TALEGAON",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2310,
-    "name": "Maharashtra/2310-WARDHA",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2384,
-    "name": "Maharashtra/2384-WASHIM",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2390,
-    "name": "Maharashtra/2390-PARBHANI",
-    "region": "Mumbai",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1542,
-    "name": "AMBIKAPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1543,
-    "name": "BACHELI",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1544,
-    "name": "BAIKUNTPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1546,
-    "name": "BMY BHILAI",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1547,
-    "name": "DURG",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1548,
-    "name": "BILASPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1550,
-    "name": "CHIRIMIRI",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1552,
-    "name": "DANTEWADA",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1555,
-    "name": "DONGARGARH",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1564,
-    "name": "JAGDALPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1566,
-    "name": "JASHPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1568,
-    "name": "JHAGRAKHAND",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1571,
-    "name": "KIRANDUL",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1573,
-    "name": "KORBA 2",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1574,
-    "name": "KORBA 3",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1575,
-    "name": "KORBA 4",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1576,
-    "name": "MAHASAMUND",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1578,
-    "name": "MANENDRAGARH",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1581,
-    "name": "RAIGARH",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1582,
-    "name": "RAIPUR 1 (Shift 1)",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1583,
-    "name": "RAIPUR 2",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2080,
-    "name": "DHAMTARI",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2081,
-    "name": "KANKER",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2152,
-    "name": "KHAIRAGARH",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2236,
-    "name": "CISF BHILAI",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2264,
-    "name": "RAJNANDGAON",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2288,
-    "name": "JANJGIR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2313,
-    "name": "NARAYANPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2351,
-    "name": "BIJAPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2352,
-    "name": "SUKMA",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2357,
-    "name": "NAYA RAIPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2364,
-    "name": "KURUD",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2365,
-    "name": "SARAIPALI",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2369,
-    "name": "KAWARDHA",
-    "region": "Raipur",
-    "m1": "Yes",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2396,
-    "name": "CRPF BILASPUR",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2423,
-    "name": "KONDAGAON",
-    "region": "Raipur",
-    "m1": "No",
-    "m2": "Yet to be Planned",
-    "m3": "Yet to be Planned",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1152,
-    "name": "AC/1152 BOKARO 1",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1153,
-    "name": "AC/1153 BOKARO 3",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1154,
-    "name": "AC/1154 BOKARO THERMAL",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1158,
-    "name": "AC/1158 CHAKRADHARPUR",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1159,
-    "name": "AC/1159 CHANDRAPURA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1163,
-    "name": "AC/1163 DHANBAD 1",
-    "region": "Ranchi",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1164,
-    "name": "AC/1164 DHANBAD 2",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1166,
-    "name": "AC/1166 GOMOH",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1168,
-    "name": "AC/1168 HAZARIBAGH",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1172,
-    "name": "AC/1172 MAITHON DAM",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1173,
-    "name": "AC/1173 MEGHAHATURBURU",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1175,
-    "name": "AC/1175 PATRATU",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1177,
-    "name": "AC/1177 BARKAKANA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1178,
-    "name": "AC/1178 BHURKUNDA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1179,
-    "name": "AC/1179 RAMGARH CANTT",
-    "region": "Ranchi",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1180,
-    "name": "AC/1180 RANCHI CRPF",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1181,
-    "name": "AC/1181 RANCHI HEC",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1182,
-    "name": "AC/1182 RANCHI DEEPATOLI",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1183,
-    "name": "AC/1183 RANCHI CCL",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1184,
-    "name": "AC/1184 RANCHI HINOO SHIFT 1",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1185,
-    "name": "AC/1185 RANCHI NAMKUM",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1188,
-    "name": "AC/1188 SINGHARSI",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1191,
-    "name": "AC/1191 SURDA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 1193,
-    "name": "AC/1193 TATANAGAR",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2071,
-    "name": "AC/2071 GARHWA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2072,
-    "name": "AC/2072 GODDA",
-    "region": "Ranchi",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2073,
-    "name": "AC/2073 JAMTARA",
-    "region": "Ranchi",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2074,
-    "name": "AC/2074 LATEHAR",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2097,
-    "name": "AC/2097 MADHUPUR",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2112,
-    "name": "AC/2112 SIMDEGA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2130,
-    "name": "AC/2130 SAHIBGANJ",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2151,
-    "name": "AC/2151 GUMLA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2348,
-    "name": "AC/2348 KHUNTI",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2349,
-    "name": "AC/2349 LOHARDAGA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2358,
-    "name": "AC/2358 DUMKA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2359,
-    "name": "AC/2359 GIRIDIH",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2360,
-    "name": "AC/2360 CHATRA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2408,
-    "name": "AC/2408 SARAIKELA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2409,
-    "name": "AC/2409 KODERMA",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2430,
-    "name": "AC/2430 DANGOAPOSI",
-    "region": "Ranchi",
-    "m1": "No",
-    "m2": "No",
-    "m3": "No",
-    "m4": "Yet to be Planned"
-  },
-  {
-    "code": 2431,
-    "name": "AC/2431 PALAMU",
-    "region": "Ranchi",
-    "m1": "Yes",
-    "m2": "Yes",
-    "m3": "Yes",
-    "m4": "Yet to be Planned"
-  }
-]
+    {
+      "code": 1357,
+      "name": "CHANDINAGAR",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1379,
+      "name": "MEERUT DL",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1380,
+      "name": "MEERUT PL",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1381,
+      "name": "MEERUT SL",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1382,
+      "name": "MORADABAD",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1385,
+      "name": "MUZAFFARNAGAR (SHIFT 1)",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1390,
+      "name": "RAMPUR CRPF",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1395,
+      "name": "SARSAWA AFS",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1400,
+      "name": "BABUGARH CANTT EBS",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1402,
+      "name": "DADRI NTPC",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1421,
+      "name": "HINDAN 1",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1422,
+      "name": "HINDAN 2",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1431,
+      "name": "NOIDA (SHIFT 1)",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1452,
+      "name": "GHAZIABAD (SHIFT 1)",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1453,
+      "name": "GREATER NOIDA",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1455,
+      "name": "MURADNAGAR OF",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1704,
+      "name": "AGRA AFS 1",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1705,
+      "name": "AGRA CANTT 2",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1706,
+      "name": "AGRA CANTT 3",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1707,
+      "name": "ALIGARH",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1716,
+      "name": "BABINA CANTT",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1721,
+      "name": "BULANDSHAHAR (SHIFT 1)",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1726,
+      "name": "HAZRATPUR OEF",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1728,
+      "name": "JHANSI CANTT 1",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1729,
+      "name": "JHANSI CANTT 2",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1730,
+      "name": "JHANSI 3",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1750,
+      "name": "MATHURA MRN",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1751,
+      "name": "MATHURA BAAD",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1752,
+      "name": "MATHURA CANTT",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1756,
+      "name": "TALBEHAT",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2186,
+      "name": "ETAH",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2187,
+      "name": "MAHOBA",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2188,
+      "name": "HATHRAS",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2256,
+      "name": "ETAWAH",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2257,
+      "name": "LALITPUR",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2387,
+      "name": "BAOLI BAGHPAT",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2389,
+      "name": "SURAJPUR CISF",
+      "region": "Agra",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2417,
+      "name": "IDGAH",
+      "region": "Agra",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1001,
+      "name": "AHMEDABAD SAC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1002,
+      "name": "AHMEDABAD CANTT 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1003,
+      "name": "AHMEDABAD SHAHIBAUG 1",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1004,
+      "name": "CHANDKHEDA ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1005,
+      "name": "SABARMATI",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1006,
+      "name": "ANKLESHWAR ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1007,
+      "name": "BARODA HARNI ROAD 1",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1008,
+      "name": "BARODA ARMY 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1009,
+      "name": "BARODA AFS MAKARPURA 3",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1010,
+      "name": "BARODA ONGC 4",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1011,
+      "name": "BHAVNAGAR PARA",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1012,
+      "name": "BHUJ AFS 1",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1013,
+      "name": "BHUJ CANTT 2",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1014,
+      "name": "CAMBAY ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1015,
+      "name": "DANTIWADA BSF",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1016,
+      "name": "DHRANGADHRA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1017,
+      "name": "DIU",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1018,
+      "name": "DWARKA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1019,
+      "name": "GANDHIDHAM IFFCO",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1020,
+      "name": "GANDHIDHAM RLY COLONY",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1021,
+      "name": "GANDHINAGAR CRPF",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1022,
+      "name": "GANDHINAGAR CANTT",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1023,
+      "name": "GANDHINAGAR 1",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1024,
+      "name": "HIMMATNAGAR",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1025,
+      "name": "JAMNAGAR AFS 1",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1026,
+      "name": "JAMNAGAR INF LINES 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1027,
+      "name": "JAMNAGAR 3",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1028,
+      "name": "SAMANA AFS",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1029,
+      "name": "JAMNAGAR INS VALSURA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1030,
+      "name": "JETPUR",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1031,
+      "name": "JUNAGARH",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1032,
+      "name": "MEHSANA ONGC",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1033,
+      "name": "NALIYA AFS",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1034,
+      "name": "OKHA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1035,
+      "name": "PORBANDER",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1036,
+      "name": "RAJKOT",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1037,
+      "name": "SILVASSA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1038,
+      "name": "SURAT ICHCHNATH 1",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1039,
+      "name": "SURAT KRIBHCO 2",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1040,
+      "name": "SURAT ONGC 3",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1041,
+      "name": "VALLABH VIDYANAGAR",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1042,
+      "name": "VIRAMGAM",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1043,
+      "name": "WADSAR AFS",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1102,
+      "name": "1102 DHAR",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2085,
+      "name": "PANCHMAHAL GODHRA",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2194,
+      "name": "DARJEEPURA AFS BARODA",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2195,
+      "name": "DAHOD RAILWAY COLONY",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2371,
+      "name": "PATAN",
+      "region": "Ahmedabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2445,
+      "name": "GANDHIDHAM DPA",
+      "region": "Ahmedabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1044,
+      "name": "ASC BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1045,
+      "name": "DRDO BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1046,
+      "name": "HEBBAL BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1047,
+      "name": "IISC BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1048,
+      "name": "NAL BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1049,
+      "name": "MALLESHWARAM BANGALORE SH1",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1050,
+      "name": "MEG CENTRE BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1051,
+      "name": "AFS JALAHALLI 1 BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1052,
+      "name": "AFS JALAHALLI 2 BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1053,
+      "name": "MG RLY BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1054,
+      "name": "AFS YELAHANKA BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1055,
+      "name": "CRPF YELAHANKA BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1056,
+      "name": "WAP YELAHANKA BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1057,
+      "name": "BELGAUM CANTT 2",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1058,
+      "name": "AFS SAMBRA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1059,
+      "name": "BELLARY",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1060,
+      "name": "BEML NAGAR KOLAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1061,
+      "name": "AFS BIDAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1062,
+      "name": "VIJAYAPURA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1065,
+      "name": "NDMC DONIMALAI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1071,
+      "name": "GULBARGA KALABURAGI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1072,
+      "name": "HASSAN",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1073,
+      "name": "HOSPET",
+      "region": "Bangalore",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1074,
+      "name": "DHARWAD",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1075,
+      "name": "HUBLI 1",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1076,
+      "name": "HUBLI 2",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1081,
+      "name": "MANGALURU 1",
+      "region": "Bangalore",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1082,
+      "name": "MANGALURU 2",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1083,
+      "name": "MYSURU",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1085,
+      "name": "RAICHUR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1086,
+      "name": "TUMKUR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2060,
+      "name": "KARWAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2064,
+      "name": "KODAGU",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2116,
+      "name": "BELGAUM 3",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2117,
+      "name": "BAGALKOT",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2167,
+      "name": "KOPPAL",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2168,
+      "name": "DAVANGERE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2169,
+      "name": "SHIVAMOGGA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2246,
+      "name": "KRISHNARAJA PURAM BANGALORE",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2284,
+      "name": "CHAMRAJ NAGAR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2299,
+      "name": "HAVERI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2300,
+      "name": "MANDYA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2301,
+      "name": "CHIKODI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2306,
+      "name": "UDUPI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2314,
+      "name": "HUTTI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2342,
+      "name": "KADRIMIDRI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2354,
+      "name": "CHANNAPATNA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2377,
+      "name": "GANGAVATHI",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2381,
+      "name": "BRBNMPL MYSURU",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2385,
+      "name": "2385 GAURIBIDANUR",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2418,
+      "name": "YESHWANTHPUR RAILWAY BANGALORE",
+      "region": "Bangalore",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2438,
+      "name": "SADALAGA",
+      "region": "Bangalore",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1087,
+      "name": "1087 AMLA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1088,
+      "name": "1088 BARWAHA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1090,
+      "name": "1090 BHIND",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1091,
+      "name": "1091 BAIRAGARH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1092,
+      "name": "1092 BHOPAL 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1093,
+      "name": "NO. 2 BHOPAL",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1094,
+      "name": "1094 BHOPAL 3 SHIFT 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1095,
+      "name": "1095 SEHORE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1096,
+      "name": "1096 BINA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1101,
+      "name": "1101 DEWAS",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1103,
+      "name": "1103 GUNA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1104,
+      "name": "1104 GWALIOR 1 SHIFT 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1105,
+      "name": "1105 GWALIOR 2",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1106,
+      "name": "1106 GWALIOR 3",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1107,
+      "name": "1107 GWALIOR 4",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1108,
+      "name": "1108 GWALIOR 5",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1109,
+      "name": "HOSHANGABAD",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1110,
+      "name": "1110 INDORE 1 SHIFT 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1111,
+      "name": "1111 INDORE 2",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1112,
+      "name": "1112 MHOW",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1113,
+      "name": "1113 ITARSI OF",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1114,
+      "name": "1114 ITARSI CPE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1115,
+      "name": "1115 JHABUA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1117,
+      "name": "1117 KARERA ITBP",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1118,
+      "name": "1118 KHANDWA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1119,
+      "name": "1119 KHARGONE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1120,
+      "name": "1120 MANDSAUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1121,
+      "name": "1121 MORENA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1126,
+      "name": "1126 NARMADANAGAR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1127,
+      "name": "1127 NEEMUCH 1",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1128,
+      "name": "1128 NEPANAGAR",
+      "region": "Bhopal",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1130,
+      "name": "1130 PACHMARHI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1133,
+      "name": "1133 RATLAM",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1134,
+      "name": "1134 SARNI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1135,
+      "name": "1135 SEONIMALWA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1136,
+      "name": "1136 SHIVPURI ITBP",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1137,
+      "name": "1137 UJJAIN",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1138,
+      "name": "1138 VIDISHA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1139,
+      "name": "1139 GAILGUNA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1925,
+      "name": "1925 SHAJAPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2061,
+      "name": "2061 MUNGAOLI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2093,
+      "name": "2093 BARWANI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2123,
+      "name": "2123 SHEOPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2146,
+      "name": "2146 DATIA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2199,
+      "name": "2199 BANGRASIA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2200,
+      "name": "2200 RAISEN",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2201,
+      "name": "2201 BETUL",
+      "region": "Bhopal",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2202,
+      "name": "2202 BURHANPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2203,
+      "name": "2203 HARDA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2248,
+      "name": "2248 TIKAMGARH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2295,
+      "name": "2295 KASRAWAD",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2320,
+      "name": "AMBAH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2327,
+      "name": "2327 TEKANPUR BSF",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2339,
+      "name": "2339 CHANDERI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2341,
+      "name": "2341 GANJBASODA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2343,
+      "name": "2343 MULTAI",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2345,
+      "name": "2345 NEEMUCH 2",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2356,
+      "name": "2356 DABRA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2410,
+      "name": "2410 SHAMGARH",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2414,
+      "name": "2414 GWALIOR CRPF",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2416,
+      "name": "2416 AGARMALWA",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2422,
+      "name": "2422 ALIRAJPUR",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2433,
+      "name": "2433 IIT INDORE",
+      "region": "Bhopal",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1289,
+      "name": "Abohar",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1295,
+      "name": "Baddowal Cantt",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1296,
+      "name": "Barnala",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1297,
+      "name": "Bathinda 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1298,
+      "name": "Bathinda 4",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1299,
+      "name": "Bathinda Cantt 5",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1300,
+      "name": "Bathinda 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1301,
+      "name": "Chandigarh OCF 29",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1302,
+      "name": "Chandigarh BRD 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1303,
+      "name": "Chandigarh Highgrounds",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1304,
+      "name": "Chandigarh 31",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1305,
+      "name": "Chandigarh 47 (Shift 1)",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1308,
+      "name": "Mullanpur",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1309,
+      "name": "Zirakpur",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1310,
+      "name": "Dappar",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1311,
+      "name": "Faridkot",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1312,
+      "name": "Ferozepur Cantt 1",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1313,
+      "name": "Ferozepur Cantt 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1314,
+      "name": "Halwara 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1315,
+      "name": "Halwara 2",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1319,
+      "name": "BSF Jalalabad",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1321,
+      "name": "Hussainpur 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1322,
+      "name": "Kapurthala",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1328,
+      "name": "Nabha Cantt",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1335,
+      "name": "Patiala 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1336,
+      "name": "Patiala 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1337,
+      "name": "Patiala Cantt 3",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1645,
+      "name": "Adampur 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1646,
+      "name": "Adampur 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1650,
+      "name": "Amritsar Cantt 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1652,
+      "name": "Amritsar 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1667,
+      "name": "Gurdaspur Tibri Cantt",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1669,
+      "name": "Jalandhar Cantt 1",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1670,
+      "name": "Jalandhar Cantt 2",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1671,
+      "name": "Jalandhar Cantt 3",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1672,
+      "name": "Jalandhar Cantt 4",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1673,
+      "name": "Jalandhar Suranassi",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1686,
+      "name": "LEH",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1687,
+      "name": "Nangal Bhur",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1690,
+      "name": "Pathankot 1",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1691,
+      "name": "Pathankot 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1692,
+      "name": "Pathankot 3",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1693,
+      "name": "Pathankot 4",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1696,
+      "name": "BSF Shikar",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2106,
+      "name": "Hussainpur 2",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2161,
+      "name": "CRPF Saraikhas",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2162,
+      "name": "Bhikiwind",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2163,
+      "name": "BSF Amarkot",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2212,
+      "name": "Mohali",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2213,
+      "name": "BSF KMS Wala",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2215,
+      "name": "Ubhawal",
+      "region": "Chandigarh",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2216,
+      "name": "Fazilka",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2217,
+      "name": "Fatehgarh Sahib",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2249,
+      "name": "Bhunga",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2281,
+      "name": "Sliet",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2335,
+      "name": "Khanpur",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2437,
+      "name": "IIT Ropar",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2447,
+      "name": "Bathinda CUP",
+      "region": "Chandigarh",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1283,
+      "name": "PORT BLAIR 1",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1284,
+      "name": "PORT BLAIR 2",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1759,
+      "name": "ARAKKONAM 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1760,
+      "name": "THAKKOLAM ARAKKONAM 2",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1761,
+      "name": "ARUVANKADU",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1762,
+      "name": "OOTY",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1763,
+      "name": "WELLINGTON",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1766,
+      "name": "CHENNAI CLRI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1767,
+      "name": "CHENNAI ANNANAGAR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1768,
+      "name": "CHENNAI ASHOKNAGAR",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1769,
+      "name": "CHENNAI AFS AVADI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1770,
+      "name": "CHENNAI CRPF AVADI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1771,
+      "name": "CHENNAI HVF AVADI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1772,
+      "name": "CHENNAI OCF AVADI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1773,
+      "name": "CHENNAI DGQA",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1774,
+      "name": "CHENNAI GILL NAGAR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1775,
+      "name": "CHENNAI IIT",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1776,
+      "name": "CHENNAI ISLAND GROUNDS",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1777,
+      "name": "CHENNAI MINAMBAKKAM",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1778,
+      "name": "CHENNAI TAMBARAM 1",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1779,
+      "name": "CHENNAI TAMBARAM 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1786,
+      "name": "COIMBATORE",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1787,
+      "name": "SULUR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1788,
+      "name": "KALPAKKAM 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1789,
+      "name": "KALPAKKAM 2",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1790,
+      "name": "KARAIKUDI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1794,
+      "name": "MADURAI 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1796,
+      "name": "MANDAPAM",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1801,
+      "name": "PONDICHERRY 1 SHIFT 1",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1802,
+      "name": "PONDICHERRY 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1803,
+      "name": "TRICHY 1",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1804,
+      "name": "TRICHY 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1809,
+      "name": "VIJAYANARAYANAM",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1936,
+      "name": "MADURAI 2",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1937,
+      "name": "RAMESHWARAM",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2096,
+      "name": "THIRUVANNAMALAI",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2107,
+      "name": "SIVAGANGA",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2108,
+      "name": "THANJAVUR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2121,
+      "name": "DHARMAPURI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2127,
+      "name": "DINDIGUL",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2147,
+      "name": "MAHE",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2148,
+      "name": "NAGERKOIL",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2191,
+      "name": "KARAIKKAL",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2192,
+      "name": "VIRUDHUNAGAR",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2193,
+      "name": "PERAMBALUR",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2259,
+      "name": "NEYVELI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2280,
+      "name": "THIRUVARUR",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2319,
+      "name": "TRICHY GOLDEN ROCK 3",
+      "region": "Chennai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2413,
+      "name": "UDUMALPET",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2432,
+      "name": "ITBP IDAYAPATTI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2434,
+      "name": "RTC ITBP ILLUPPAIKUDI",
+      "region": "Chennai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1132,
+      "name": "1132 RAJGARH",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1347,
+      "name": "ALMORA",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1348,
+      "name": "BANBASA CANTT",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1349,
+      "name": "BANBASA NHPC",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1356,
+      "name": "BHIMTAL",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1358,
+      "name": "DDN-FRI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1359,
+      "name": "DDN-IIP",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1360,
+      "name": "DDN-IMA",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1361,
+      "name": "ITBPDDN-1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1362,
+      "name": "DDN-OLF",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1363,
+      "name": "DDN-ONGC",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1364,
+      "name": "BIRPUR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1365,
+      "name": "UPPERCAMP",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1367,
+      "name": "HBK-DDN1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1368,
+      "name": "HBK-DDN2",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1369,
+      "name": "OFD-DDN",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1370,
+      "name": "DHARCHULA-NHPC",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1371,
+      "name": "GAUCHAR ITBP",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1372,
+      "name": "GWALDOM",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1373,
+      "name": "HALDWANI-1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1374,
+      "name": "HARDWAR",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1375,
+      "name": "JOSHIMATH",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1376,
+      "name": "KASHIPUR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1377,
+      "name": "KAUSANI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1378,
+      "name": "LANSDOWNE",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1383,
+      "name": "MUKTESHWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1384,
+      "name": "MUSSORIE",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1386,
+      "name": "NEW-TEHRI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1387,
+      "name": "PAURI GARHWAL",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1388,
+      "name": "PITHORAGARH",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1389,
+      "name": "RAIWALA",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1391,
+      "name": "RANIKHET",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1392,
+      "name": "RISHIKESH",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1393,
+      "name": "ROORKEE-1",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1394,
+      "name": "ROORKEE-2",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1398,
+      "name": "SRINAGAR-SSB",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1399,
+      "name": "UTTARKASHI",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1927,
+      "name": "AUGUSTYAMUNI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1928,
+      "name": "LOHAGHAT",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1929,
+      "name": "MERTHI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1930,
+      "name": "RAJGARI",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1944,
+      "name": "SAURKHAND",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2133,
+      "name": "GOPESHWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2204,
+      "name": "BAGESHWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2392,
+      "name": "KHATIMA",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2427,
+      "name": "Champawat",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2462,
+      "name": "KOTDWAR",
+      "region": "Dehradun",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2513,
+      "name": "DEHRADUN (REGIONAL)",
+      "region": "Dehradun",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1290,
+      "name": "Haryana/1290 AMBALA CANTT 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1291,
+      "name": "Haryana/1291 AMBALA CANTT 2",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1292,
+      "name": "Haryana/1292 AMBALA CANTT 3",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1293,
+      "name": "Haryana/1293 AMBALA CANTT 4",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1294,
+      "name": "Haryana/1294 ITBP RAMGARH BHANU",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1306,
+      "name": "Haryana/1306 CHANDIMANDIR 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1307,
+      "name": "Haryana/1307 CHANDIMANDIR 2",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1316,
+      "name": "Himachal/1316 HAMIRPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1317,
+      "name": "Haryana/1317 HARSINGPURA",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1318,
+      "name": "Haryana/1318 HISSAR CANTT",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1320,
+      "name": "Haryana/1320 JHAJJAR",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1323,
+      "name": "Haryana/1323 KARNAL",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1324,
+      "name": "Himachal/1324 AFS KASAULI",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1325,
+      "name": "Himachal/1325 SUBATHU",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1326,
+      "name": "Himachal/1326 SAINJ",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1327,
+      "name": "Himachal/1327 MANDI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1329,
+      "name": "Himachal/1329 NADAUN HP",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1330,
+      "name": "Haryana/1330 NAHARA",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1331,
+      "name": "Himachal/1331 NALETI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1332,
+      "name": "Himachal/1332 PALAMPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1333,
+      "name": "Haryana/1333 PALUWAS",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1338,
+      "name": "Haryana/1338 GC CRPF PINJORE",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1339,
+      "name": "Himachal/1339 RECONG PEO",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1340,
+      "name": "Haryana/1340 ROHTAK",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1341,
+      "name": "Himachal/1341 ITBP SARAHAN",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1342,
+      "name": "Himachal/1342 JUTOGH",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1343,
+      "name": "Himachal/1343 SHIMLA JAKHOO HILLS",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1344,
+      "name": "Haryana/1344 AFS SIRSA 1",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1345,
+      "name": "Haryana/1345 SIRSA 2",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1346,
+      "name": "Himachal/1346 YOL CANTT",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1414,
+      "name": "Haryana/1414 FARIDABAD 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1415,
+      "name": "Haryana/1415 FARIDABAD 2",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1416,
+      "name": "Haryana/1416 FARIDABAD 3",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1418,
+      "name": "Haryana/1418 AFS GURGAON 1 SHIFT 1",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1420,
+      "name": "Haryana/1420 SOHNA ROAD GURGAON 2",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1454,
+      "name": "Haryana/1454 NSG MANESAR",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1456,
+      "name": "Haryana/1456 PALWAL",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1457,
+      "name": "Haryana/1457 RAGHUNATHPURA NARNAUL",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1458,
+      "name": "Haryana/1458 REWARI",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1649,
+      "name": "Himachal/1649 ALHILAL",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1656,
+      "name": "Himachal/1656 BAKLOH",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1658,
+      "name": "Himachal/1658 BANIKHET",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1661,
+      "name": "Himachal/1661 BHANALA",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1662,
+      "name": "Himachal/1662 NHPC HEP CHAMERA 1",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1663,
+      "name": "Himachal/1663 CHAMERA 2",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1666,
+      "name": "Himachal/1666 DHARAMSHALA CANTT",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2075,
+      "name": "Himachal/2075 KEYLONG LAHAUL SPITI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2214,
+      "name": "Himachal/2214 BANGANA",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2235,
+      "name": "Haryana/2235 BHAKLI",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2276,
+      "name": "Himachal/2276 GHUMARWIN",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2296,
+      "name": "Himachal/2296 SALOH",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2322,
+      "name": "Haryana/2322 MATHANA",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2330,
+      "name": "Haryana/2330 BUDAYAN JIND",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2331,
+      "name": "Himachal/2331 SANDHOLE",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2346,
+      "name": "Haryana/2346 MATANHAIL",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2347,
+      "name": "Haryana/2347 FATEHABAD",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2370,
+      "name": "Haryana/2370 SAMALKHA BEHOLI",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2400,
+      "name": "Haryana/2400 GC CRPF SONEPAT",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2404,
+      "name": "Haryana/2404 GC CRPF KADARPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2439,
+      "name": "Haryana/2439 BILASPUR",
+      "region": "Gurugram",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2444,
+      "name": "Himachal/2444 DHARAMPUR",
+      "region": "Gurugram",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1501,
+      "name": "ANANTAPUR",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1502,
+      "name": "INS KALINGA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1503,
+      "name": "NFC NAGAR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1504,
+      "name": "GOOTY",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1505,
+      "name": "GUNTAKAL",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1506,
+      "name": "GUNTUR (Shift 2)",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1507,
+      "name": "GACHIBOWLI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1508,
+      "name": "BEGUMPET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1509,
+      "name": "CRPF BARKAS",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1510,
+      "name": "AFA HYDERABAD 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1511,
+      "name": "AFA HYDERABAD 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1512,
+      "name": "GOLCONDA 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1513,
+      "name": "GOLCONDA 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1514,
+      "name": "DRDO KANCHANBAGH",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1515,
+      "name": "NPA SHIVRAMAPALLY",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1516,
+      "name": "UPPAL 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1517,
+      "name": "UPPAL 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1518,
+      "name": "BOLARUM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1519,
+      "name": "BOWENPALLY",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1520,
+      "name": "AFS HAKIMPET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1521,
+      "name": "PICKET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1522,
+      "name": "TIRUMALAGIRI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1523,
+      "name": "KURNOOL",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1524,
+      "name": "MACHILIPATNAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1525,
+      "name": "OF MEDAK",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1526,
+      "name": "ONGC RAJAHMUNDRY",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1527,
+      "name": "RAMAGUNDAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1528,
+      "name": "SRIKAKULAM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1529,
+      "name": "SURYALANKA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1530,
+      "name": "TIRUPATI 1 (Shift 1)",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1531,
+      "name": "TIRUPATI 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1532,
+      "name": "VIJAYAWADA 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1533,
+      "name": "VIJAYAWADA 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1534,
+      "name": "MALKAPURAM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1535,
+      "name": "NAD",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1536,
+      "name": "NAUSENABAUGH 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1537,
+      "name": "NAUSENABAUGH 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1538,
+      "name": "SVN 1",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1539,
+      "name": "SRIVIJAYANAGAR 2",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1540,
+      "name": "STEEL PLANT",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1541,
+      "name": "WALTAIR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2008,
+      "name": "ADILABAD",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2077,
+      "name": "KADAPA",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2078,
+      "name": "KHAMMAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2079,
+      "name": "WARANGAL",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2091,
+      "name": "ELURU",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2092,
+      "name": "VIZIANAGARAM",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2103,
+      "name": "VENKATAGIRI",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2119,
+      "name": "ONGOLE",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2153,
+      "name": "MAHABUBNAGAR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2155,
+      "name": "NALGONDA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2156,
+      "name": "NELLORE",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2247,
+      "name": "KARIMNAGAR",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2279,
+      "name": "UOH",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2287,
+      "name": "MIRYALAGUDA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2289,
+      "name": "TENALI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2293,
+      "name": "MAHABUBABAD",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2305,
+      "name": "SIRCILLA",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2308,
+      "name": "BODHAN",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2309,
+      "name": "JHARASANGAM",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2318,
+      "name": "RAJAMPET",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2325,
+      "name": "KAKINADA",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2329,
+      "name": "MANCHERIAL",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2344,
+      "name": "SATTENAPALLI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2372,
+      "name": "RAJAMAPLLI",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2373,
+      "name": "BHONGIR",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2379,
+      "name": "NIZAMABAD",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2388,
+      "name": "SIDDIPET",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2402,
+      "name": "KANDUKUR TOWN",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2403,
+      "name": "IRLAPADU",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2450,
+      "name": "IIT TIRUPATI",
+      "region": "Hyderabad",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2492,
+      "name": "BAIRUGANIPALLE",
+      "region": "Hyderabad",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1592,
+      "name": "AJMER 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1593,
+      "name": "AJMER 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1594,
+      "name": "NASIRABAD",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1595,
+      "name": "ALWAR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1596,
+      "name": "ITRANA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1597,
+      "name": "BSF ANOOPGARH",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1598,
+      "name": "AGPP ANTA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1599,
+      "name": "SWRI AVIKANAGAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1600,
+      "name": "BANSWARA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1601,
+      "name": "BARAN",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1602,
+      "name": "BEAWAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1603,
+      "name": "BHARATPUR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1604,
+      "name": "BHILWARA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1605,
+      "name": "SAGAR ROAD BIKANER 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1606,
+      "name": "BIKANER 2",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1607,
+      "name": "AFS NAL BIKANER 3",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1608,
+      "name": "CHURU",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1609,
+      "name": "BSF DABLA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1610,
+      "name": "CISF DEOLI",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1611,
+      "name": "AFS JAISALMER",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1612,
+      "name": "BAJAJ NAGAR JAIPUR 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1613,
+      "name": "JAIPUR CANTT 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1614,
+      "name": "MREC JAIPUR 3",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1615,
+      "name": "KHATIPURA JAIPUR 4",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1616,
+      "name": "MANSAROVER JAIPUR 5 (SH1)",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1617,
+      "name": "PRATAP NAGAR JAIPUR 6",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1618,
+      "name": "JALIPA CANTT",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1619,
+      "name": "UTTARLAI",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1620,
+      "name": "JHALAWAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1621,
+      "name": "JHUNJHUNU",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1622,
+      "name": "BANAR JODHPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1623,
+      "name": "BSF JODHPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1624,
+      "name": "AFS JODHPUR 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1625,
+      "name": "ARMY JODHPUR 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1626,
+      "name": "AFS JODHPUR 2",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1627,
+      "name": "ARMY JODHPUR 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1628,
+      "name": "KOTA 1",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1629,
+      "name": "KOTA 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1630,
+      "name": "CRPF MOUNT ABU",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1631,
+      "name": "PHULERA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1632,
+      "name": "BSF POKHRAN",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1634,
+      "name": "LALGARH JATTAN",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1635,
+      "name": "SHRI GANGANAGAR CANTT",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1636,
+      "name": "SIKAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1637,
+      "name": "AFS SURATGARH 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1638,
+      "name": "AFS SURATGARH 1",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1639,
+      "name": "SURATGARH CANTT 2",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1640,
+      "name": "STPS SURATGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1641,
+      "name": "SAWAI MADHOPUR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1642,
+      "name": "PRATAP NAGAR UDAIPUR 1",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1643,
+      "name": "EKLINGGARH UDAIPUR 2",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1933,
+      "name": "GANGANAGAR CITY",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1934,
+      "name": "KARAULI",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2012,
+      "name": "KHETRINAGAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2099,
+      "name": "DUNGARPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2120,
+      "name": "CHITTORGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2173,
+      "name": "BSF RAMGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2174,
+      "name": "BSF RAISINGHNAGAR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2176,
+      "name": "DEOGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2177,
+      "name": "BSF KHAJUWALA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2253,
+      "name": "TONK",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2261,
+      "name": "INDERPURA",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2262,
+      "name": "CHHABRA TPP",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2286,
+      "name": "JALORE",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2292,
+      "name": "CUR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2294,
+      "name": "BUNDI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2297,
+      "name": "JAISINDHAR",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2298,
+      "name": "DAUSA",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2303,
+      "name": "HANUMANGARH",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2337,
+      "name": "NAGAUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2340,
+      "name": "CISF JAIPUR 7",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2350,
+      "name": "IIT JODHPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2353,
+      "name": "DHOLPUR",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2375,
+      "name": "TINVARI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2376,
+      "name": "PALI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2411,
+      "name": "BANDIKUI",
+      "region": "Jaipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2426,
+      "name": "PRATAPGARH",
+      "region": "Jaipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1235,
+      "name": "Adra",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1236,
+      "name": "Alipurduar",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1237,
+      "name": "Andal",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1238,
+      "name": "Asansol",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1239,
+      "name": "Bagdora AFS",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1240,
+      "name": "Bengdubi",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1241,
+      "name": "Berhampore",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1242,
+      "name": "Binnaguri 1",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1243,
+      "name": "Binnaguri 2",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1244,
+      "name": "Burdwan",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1246,
+      "name": "Chittaranjan",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1247,
+      "name": "Cooch Behar",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1248,
+      "name": "Durgapur CMERI",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1249,
+      "name": "Durgapur CRPF",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1250,
+      "name": "Farakka NTPC",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1251,
+      "name": "Malda NHPC",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1252,
+      "name": "Gangtok",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1253,
+      "name": "Raiganj Govindpur BSF",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1254,
+      "name": "Haldia IOC",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1255,
+      "name": "Hasimara",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1256,
+      "name": "Kalimpong",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1257,
+      "name": "Sukna Khaprail",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1258,
+      "name": "Kalaikunda 1",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1259,
+      "name": "Kalaikunda 2",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1260,
+      "name": "Kharagpur 1 IIT",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1261,
+      "name": "Kharagpur 2 Rly",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1262,
+      "name": "Bamangachi",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1263,
+      "name": "Barrackpore AFS",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1264,
+      "name": "Barrackpore Army",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1265,
+      "name": "Cossipore",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1266,
+      "name": "Ballygunge",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1267,
+      "name": "Command Hospital",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1268,
+      "name": "Dum Dum OF",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1269,
+      "name": "Fort William",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1270,
+      "name": "Garden Reach",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1271,
+      "name": "Joka IIM",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1272,
+      "name": "Salt Lake 1",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1273,
+      "name": "Salt Lake 2",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1274,
+      "name": "Santragachi",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1275,
+      "name": "Ishapore 1",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1276,
+      "name": "Ishapore 2",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1277,
+      "name": "Kanchrapara 1",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1278,
+      "name": "Kanchrapara 2",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1279,
+      "name": "Kankinara",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1282,
+      "name": "Panagarh",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1285,
+      "name": "Salboni",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1286,
+      "name": "Salua AFS",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1287,
+      "name": "Sevoke Road",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1288,
+      "name": "Teesta NHPC Singtam",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2082,
+      "name": "Balurghat",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2086,
+      "name": "Birbhum",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2111,
+      "name": "Ranaghat",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2115,
+      "name": "Teesta NHPC Rambi",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2178,
+      "name": "BSF Krishna Nagar",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2179,
+      "name": "Raninagar BSF",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2180,
+      "name": "Gandhinagar BSF",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2181,
+      "name": "Tarakeswar",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2182,
+      "name": "Bolpur",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2183,
+      "name": "Aradhpur",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2184,
+      "name": "Baikunthpur BFS",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2338,
+      "name": "Bandel",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2368,
+      "name": "Kharagpur Rly Col",
+      "region": "Kolkata",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2415,
+      "name": "NFR New Jalpaiguri",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2419,
+      "name": "GC CRPF Siliguri",
+      "region": "Kolkata",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1350,
+      "name": "BAREILLY AFS-1350",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1351,
+      "name": "BAREILLY-JLA-1351",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1352,
+      "name": "BAREILLY-JRC-1352",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1353,
+      "name": "BAREILLY-IFFCO-1353",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1354,
+      "name": "BAREILLY-NER-1354",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1355,
+      "name": "BAREILLY-IVRI-1355",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1396,
+      "name": "SHAHJAHANPUR-CANTT-SHIFT-1-1396",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1397,
+      "name": "SHAHJAHANPUR-OCF-SHIFT-1-1397",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1717,
+      "name": "LUCKNOW-BKT-1717",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1718,
+      "name": "BALRAMPUR-1718",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1719,
+      "name": "BARABANKI-1719",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1722,
+      "name": "DIBIYAPUR-NTPC-1722",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1723,
+      "name": "FAIZABAD-CANTT-1723",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1724,
+      "name": "FATEHGARH-RRC-1724",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1727,
+      "name": "JAGDISHPUR-BHEL-1727",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1731,
+      "name": "KANPUR-IIT-1731",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1732,
+      "name": "KANPUR-CANTT-SHIFT-1-1732",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1733,
+      "name": "KANPUR-NO.1-ARMAPUR-1733",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1734,
+      "name": "KANPUR-NO.2-ARMAPUR-1734",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1735,
+      "name": "KANPUR-NO.1-CHAKERI-1735",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1736,
+      "name": "KANPUR-NO.2-CHAKERI-1736",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1737,
+      "name": "KANPUR-NO.3-CHAKERI-1737",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1738,
+      "name": "KANPUR-OEF-1738",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1739,
+      "name": "KANPUR-RAKSHA VIHAR-1739",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1740,
+      "name": "LUCKNOW-AMC-SHIFT-1-1740",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1741,
+      "name": "LUCKNOW-IIM-1741",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1742,
+      "name": "LUCKNOW-RDSO-1742",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1743,
+      "name": "LUCKNOW-SGPGI-1743",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1744,
+      "name": "LUCKNOW-ALIGANJ-SHIFT-1-1744",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1745,
+      "name": "LUCKNOW-CANTT-1745",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1746,
+      "name": "LUCKNOW-GOMTINAGAR-SHIFT-1-1746",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1747,
+      "name": "LUCKNOW-CRPF-SHIFT-1-1747",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1748,
+      "name": "LUCKNOW-MEMAURA-1748",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1754,
+      "name": "RAEBARELI-SHIFT-1-1754",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1755,
+      "name": "SITAPUR-SHIFT-1-1755",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1757,
+      "name": "UNNAO-1757",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2083,
+      "name": "BADAUN-2083",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2105,
+      "name": "MATI AKBARPUR-SHIFT-1-2105",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2122,
+      "name": "PILIBHIT-2122",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2143,
+      "name": "LAKHIMPUR KHIRI-SHIFT-1-2143",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 2283,
+      "name": "SHIVGARH-2283",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2290,
+      "name": "HARDOI-2290",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2312,
+      "name": "SHRAWASTI-2312",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2367,
+      "name": "RAIBARELI-MCF-LALGANJ-2367",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2420,
+      "name": "PALIAKALA-LAKHIMPUR-2420",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2425,
+      "name": "NANPARA-BAHRAICH-2425",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2428,
+      "name": "MADHUPURI-FATEHPUR-2428",
+      "region": "Lucknow",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2429,
+      "name": "SUMERPUR-HAMIRPUR-2429",
+      "region": "Lucknow",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 1066,
+      "name": "Goa/1066-BAMBOLIM",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1067,
+      "name": "Goa/1067-INS MANDOVI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1068,
+      "name": "Goa/1068-PONDA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1069,
+      "name": "Goa/1069-VASCO 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1070,
+      "name": "Goa/1070-VASCO 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1089,
+      "name": "Maharashtra/1089-BHANDARA",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1097,
+      "name": "Maharashtra/1097-CHANDA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1099,
+      "name": "Maharashtra/1099-CHANDRAPUR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1116,
+      "name": "Maharashtra/1116-KAMPTEE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1122,
+      "name": "Maharashtra/1122-CRPF NAGPUR",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1123,
+      "name": "Maharashtra/1123-VSN NAGPUR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1124,
+      "name": "Maharashtra/1124-AJNI NAGPUR (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1125,
+      "name": "Maharashtra/1125-AMBAJHARI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1129,
+      "name": "Maharashtra/1129-NEW MAJARI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1131,
+      "name": "Maharashtra/1131-PULGAON",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1194,
+      "name": "Maharashtra/1194-AHMEDNAGAR 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1195,
+      "name": "Maharashtra/1195-AHMEDNAGAR 2",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1196,
+      "name": "Maharashtra/1196-AHMEDNAGAR 3",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1197,
+      "name": "Maharashtra/1197-AURANGABAD (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1198,
+      "name": "Maharashtra/1198-BHUSAWAL 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1199,
+      "name": "Maharashtra/1199-DEVLALI 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1200,
+      "name": "Maharashtra/1200-DEVLALI 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1201,
+      "name": "Maharashtra/1201-NASIK ROAD 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1202,
+      "name": "Maharashtra/1202-NASIK ROAD 2",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1203,
+      "name": "Maharashtra/1203-OJHAR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1204,
+      "name": "Maharashtra/1204-JALGAON",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1205,
+      "name": "Maharashtra/1205-NAD KARANJA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1206,
+      "name": "Maharashtra/1206-LONAVALA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1207,
+      "name": "Maharashtra/1207-MANMAD",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1208,
+      "name": "Maharashtra/1208-CRPF MUDKHED",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1209,
+      "name": "Maharashtra/1209-AMBARNATH (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1210,
+      "name": "Maharashtra/1210-BHANDUP (Shift 1)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1211,
+      "name": "Maharashtra/1211-COLABA 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1212,
+      "name": "Maharashtra/1212-COLABA 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1213,
+      "name": "Maharashtra/1213-COLABA 3",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1214,
+      "name": "Maharashtra/1214-IIT POWAI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1215,
+      "name": "Maharashtra/1215-INS HAMLA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1216,
+      "name": "Maharashtra/1216-KOLIWADA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1217,
+      "name": "Maharashtra/1217-MANKHURD",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1218,
+      "name": "Maharashtra/1218-ONGC PANVEL",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1219,
+      "name": "Maharashtra/1219-AFS THANE (Shift 2)",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1220,
+      "name": "Maharashtra/1220-DEHUROAD 1",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1221,
+      "name": "Maharashtra/1221-DEHUROAD 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1222,
+      "name": "Maharashtra/1222-SC PUNE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1223,
+      "name": "Maharashtra/1223-AFS PUNE 1",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1224,
+      "name": "Maharashtra/1224-AFS PUNE 2",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1225,
+      "name": "Maharashtra/1225-9 BRD PUNE 3",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1226,
+      "name": "Maharashtra/1226-ARMY AREA PUNE",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1227,
+      "name": "Maharashtra/1227-BEG PUNE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1228,
+      "name": "Maharashtra/1228-CME PUNE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1229,
+      "name": "Maharashtra/1229-GANESHKHIND",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1230,
+      "name": "Maharashtra/1230-IAT GIRINAGAR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1231,
+      "name": "Maharashtra/1231-KHADAKVASLA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1232,
+      "name": "Maharashtra/1232-RANGE HILLS ESTATE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1233,
+      "name": "Maharashtra/1233-SHOLAPUR",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1234,
+      "name": "Maharashtra/1234-VARANGAON",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2088,
+      "name": "Maharashtra/2088-YAWATMAL",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2101,
+      "name": "Maharashtra/2101-DHULE",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2196,
+      "name": "Maharashtra/2196-SCR NANDED",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2197,
+      "name": "Maharashtra/2197-BSF CHAKUR",
+      "region": "Mumbai",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2198,
+      "name": "Maharashtra/2198-CRPF TALEGAON",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2310,
+      "name": "Maharashtra/2310-WARDHA",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2384,
+      "name": "Maharashtra/2384-WASHIM",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2390,
+      "name": "Maharashtra/2390-PARBHANI",
+      "region": "Mumbai",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1542,
+      "name": "AMBIKAPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1543,
+      "name": "BACHELI",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1544,
+      "name": "BAIKUNTPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1546,
+      "name": "BMY BHILAI",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1547,
+      "name": "DURG",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1548,
+      "name": "BILASPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1550,
+      "name": "CHIRIMIRI",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1552,
+      "name": "DANTEWADA",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1555,
+      "name": "DONGARGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1564,
+      "name": "JAGDALPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1566,
+      "name": "JASHPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1568,
+      "name": "JHAGRAKHAND",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1571,
+      "name": "KIRANDUL",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1573,
+      "name": "KORBA 2",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1574,
+      "name": "KORBA 3",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1575,
+      "name": "KORBA 4",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1576,
+      "name": "MAHASAMUND",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1578,
+      "name": "MANENDRAGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1581,
+      "name": "RAIGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1582,
+      "name": "RAIPUR 1 (Shift 1)",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1583,
+      "name": "RAIPUR 2",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2080,
+      "name": "DHAMTARI",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2081,
+      "name": "KANKER",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2152,
+      "name": "KHAIRAGARH",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2236,
+      "name": "CISF BHILAI",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2264,
+      "name": "RAJNANDGAON",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2288,
+      "name": "JANJGIR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2313,
+      "name": "NARAYANPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2351,
+      "name": "BIJAPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2352,
+      "name": "SUKMA",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2357,
+      "name": "NAYA RAIPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2364,
+      "name": "KURUD",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2365,
+      "name": "SARAIPALI",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2369,
+      "name": "KAWARDHA",
+      "region": "Raipur",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2396,
+      "name": "CRPF BILASPUR",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 2423,
+      "name": "KONDAGAON",
+      "region": "Raipur",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yet to be Planned"
+    },
+    {
+      "code": 1152,
+      "name": "AC/1152 BOKARO 1",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1153,
+      "name": "AC/1153 BOKARO 3",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1154,
+      "name": "AC/1154 BOKARO THERMAL",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1158,
+      "name": "AC/1158 CHAKRADHARPUR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1159,
+      "name": "AC/1159 CHANDRAPURA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1163,
+      "name": "AC/1163 DHANBAD 1",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1164,
+      "name": "AC/1164 DHANBAD 2",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1166,
+      "name": "AC/1166 GOMOH",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1168,
+      "name": "AC/1168 HAZARIBAGH",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1172,
+      "name": "AC/1172 MAITHON DAM",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1173,
+      "name": "AC/1173 MEGHAHATURBURU",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1175,
+      "name": "AC/1175 PATRATU",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 1177,
+      "name": "AC/1177 BARKAKANA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1178,
+      "name": "AC/1178 BHURKUNDA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1179,
+      "name": "AC/1179 RAMGARH CANTT",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1180,
+      "name": "AC/1180 RANCHI CRPF",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1181,
+      "name": "AC/1181 RANCHI HEC",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1182,
+      "name": "AC/1182 RANCHI DEEPATOLI",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1183,
+      "name": "AC/1183 RANCHI CCL",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1184,
+      "name": "AC/1184 RANCHI HINOO SHIFT 1",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1185,
+      "name": "AC/1185 RANCHI NAMKUM",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1188,
+      "name": "AC/1188 SINGHARSI",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "Yes"
+    },
+    {
+      "code": 1191,
+      "name": "AC/1191 SURDA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 1193,
+      "name": "AC/1193 TATANAGAR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2071,
+      "name": "AC/2071 GARHWA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2072,
+      "name": "AC/2072 GODDA",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2073,
+      "name": "AC/2073 JAMTARA",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2074,
+      "name": "AC/2074 LATEHAR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2097,
+      "name": "AC/2097 MADHUPUR",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2112,
+      "name": "AC/2112 SIMDEGA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2130,
+      "name": "AC/2130 SAHIBGANJ",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2151,
+      "name": "AC/2151 GUMLA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2348,
+      "name": "AC/2348 KHUNTI",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    },
+    {
+      "code": 2349,
+      "name": "AC/2349 LOHARDAGA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2358,
+      "name": "AC/2358 DUMKA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2359,
+      "name": "AC/2359 GIRIDIH",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2360,
+      "name": "AC/2360 CHATRA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "Yes"
+    },
+    {
+      "code": 2408,
+      "name": "AC/2408 SARAIKELA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2409,
+      "name": "AC/2409 KODERMA",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2430,
+      "name": "AC/2430 DANGOAPOSI",
+      "region": "Ranchi",
+      "m1": "No",
+      "m2": "No",
+      "m3": "No",
+      "m4": "No"
+    },
+    {
+      "code": 2431,
+      "name": "AC/2431 PALAMU",
+      "region": "Ranchi",
+      "m1": "Yes",
+      "m2": "Yes",
+      "m3": "Yes",
+      "m4": "No"
+    }
+  ]
 };

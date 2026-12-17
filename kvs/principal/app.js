@@ -39,6 +39,24 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
+function normalizeDcaisRegionName(name) {
+  const lower = String(name || '').trim().toLowerCase();
+  return lower === 'bengaluru' ? 'bangalore' : lower;
+}
+
+function isSameDcaisRegion(a, b) {
+  return normalizeDcaisRegionName(a) === normalizeDcaisRegionName(b);
+}
+
+function getDcaisStageSummaryLabel(dcais) {
+  if (!dcais) return 'Initiating';
+  if (dcais.m4 === 'Yes') return 'M4 Completed';
+  if (dcais.m3 === 'Yes') return 'M3 Completed';
+  if (dcais.m2 === 'Yes') return 'M2 Completed';
+  if (dcais.m1 === 'Yes') return 'M1 Attended';
+  return 'Initiating';
+}
+
 const CPD_MODULE_NAMES = {
   'CPD 1': 'Digital Creativity Foundations',
   'CPD 2': 'Visual Communication & Design',
@@ -620,8 +638,8 @@ function setSchool(kvCode) {
     if (reg) reg.textContent = `${sch.region} Region`;
     if (cpdStats) cpdStats.textContent = `${sch.attendedCount} Attended • ${sch.certifiedCount} Certified`;
     
-    const dcaisM1Status = sch.dcais && sch.dcais.m1 === 'Yes' ? 'Module 1 Attended' : 'Module 1 Pending';
-    if (dcaisStats) dcaisStats.textContent = `${dcaisM1Status} • Teacher Program`;
+    const dcaisLatestStatus = getDcaisStageSummaryLabel(sch.dcais);
+    if (dcaisStats) dcaisStats.textContent = `${dcaisLatestStatus} • Teacher Program`;
     if (benchPill) {
       if (benchmark.text) {
         benchPill.style.display = 'inline-flex';
@@ -693,7 +711,7 @@ function setSchool(kvCode) {
   const dcaisSumRegionAtt = document.getElementById('dcaisSumRegionAtt');
   const dcaisBench = document.getElementById('dcaisBenchmarkPill');
 
-  const regSum = (KVS_DATA.DCAIS_SUMMARY || []).find(r => r.region.toLowerCase() === sch.region.toLowerCase());
+  const regSum = (KVS_DATA.DCAIS_SUMMARY || []).find(r => isSameDcaisRegion(r.region, sch.region));
   const regM1Attended = regSum ? regSum.m1_present : 0;
 
   const dcaisBadgeBox = dcaisBadge ? dcaisBadge.closest('.kv-badge-square') : null;
@@ -712,24 +730,18 @@ function setSchool(kvCode) {
   } else if (dcaisBadge) {
     dcaisBadge.textContent = kvCode === 'ALL' ? 'ALL' : sch.code;
   }
+  const dcaisLatestLabel = getDcaisStageSummaryLabel(sch.dcais);
   if (dcaisTitle) dcaisTitle.textContent = sch.name;
   if (dcaisReg) dcaisReg.textContent = `${sch.region} Region`;
-  if (dcaisStage) dcaisStage.textContent = `DCAIS: ${sch.dcais && sch.dcais.m1 === 'Yes' ? 'M1 Attended' : 'Initiating'}`;
+  if (dcaisStage) dcaisStage.textContent = `DCAIS: ${dcaisLatestLabel}`;
   if (dcaisFaculty) dcaisFaculty.textContent = sch.attendedCount;
-  if (dcaisStatusKpi) dcaisStatusKpi.textContent = (sch.dcais && sch.dcais.m1 === 'Yes') ? 'Active' : 'Initiating';
+  if (dcaisStatusKpi) dcaisStatusKpi.textContent = dcaisLatestLabel !== 'Initiating' ? 'Active' : 'Initiating';
   if (dcaisSumStage) {
-    let currentMod = 'Initiating';
-    if (sch.dcais) {
-      if (sch.dcais.m4 === 'Yes') currentMod = 'M4 Completed';
-      else if (sch.dcais.m3 === 'Yes') currentMod = 'M3 Completed';
-      else if (sch.dcais.m2 === 'Yes') currentMod = 'M2 Completed';
-      else if (sch.dcais.m1 === 'Yes') currentMod = 'M1 Attended';
-    }
-    dcaisSumStage.textContent = currentMod;
+    dcaisSumStage.textContent = dcaisLatestLabel;
   }
   if (dcaisSumRegionAtt) dcaisSumRegionAtt.textContent = `${regM1Attended} in Region`;
   if (dcaisBench) {
-    dcaisBench.textContent = sch.dcais && sch.dcais.m1 === 'Yes' ? 'M1 Attended' : 'Teacher Training';
+    dcaisBench.textContent = dcaisLatestLabel !== 'Initiating' ? dcaisLatestLabel : 'Teacher Training';
   }
 
   // Render Sub-Views
@@ -1327,7 +1339,7 @@ function renderDcaisBarChart(sch) {
   if (dcaisBarChart) dcaisBarChart.destroy();
 
   // Find regional telemetry from DCAIS_SUMMARY
-  const regSum = (KVS_DATA.DCAIS_SUMMARY || []).find(r => r.region.toLowerCase() === sch.region.toLowerCase()) || {
+  const regSum = (KVS_DATA.DCAIS_SUMMARY || []).find(r => isSameDcaisRegion(r.region, sch.region)) || {
     region: sch.region,
     m1_present: 20, m1_absent: 15,
     m2_present: 16, m2_absent: 20, m2_planned: 0,
@@ -1458,15 +1470,18 @@ function renderDcaisSummaryTable(dataList) {
   if (!tbody) return;
 
   if (dataList.length === 0) {
-    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;padding:20px;color:var(--slate-500);">No regional DCAIS summary data available.</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="7" style="text-align:center;padding:20px;color:var(--slate-500);">No regional DCAIS summary data available.</td></tr>';
     return;
   }
 
   tbody.innerHTML = dataList.map(r => {
     const isTotal = r.region.toLowerCase() === 'total';
-    const isSelected = selectedRegion && r.region.toLowerCase() === selectedRegion.toLowerCase();
+    const isSelected = selectedRegion && isSameDcaisRegion(r.region, selectedRegion);
     const rowClass = isTotal ? 'row-total' : (isSelected ? 'row-highlight-active' : '');
     const displayRegionName = isTotal ? 'Total (All 15 Regions)' : r.region;
+    const allAttended = r.all_present != null ? r.all_present : (r.m1_present + r.m2_present + r.m3_present + r.m4_present);
+    const allAbsent = r.all_absent != null ? r.all_absent : (r.m1_absent + r.m2_absent + r.m3_absent + r.m4_absent);
+    const totalTeachers = r.teachers != null ? r.teachers : (r.m1_present + r.m1_absent);
 
     return `
       <tr class="${rowClass}" id="dcaisRow_${r.region.replace(/\s+/g, '_')}">
@@ -1492,15 +1507,13 @@ function renderDcaisSummaryTable(dataList) {
           <span class="val-present">${r.m2_present}</span>
           <span class="val-sep">/</span>
           <span class="val-absent">${r.m2_absent}</span>
-          <span class="val-sep">/</span>
-          <span class="val-planned">${r.m2_planned || 0}</span>
+          ${r.m2_planned > 0 ? `<span class="val-sep">/</span><span class="val-planned">${r.m2_planned}</span>` : ''}
         </td>
         <td>
           <span class="val-present">${r.m3_present}</span>
           <span class="val-sep">/</span>
           <span class="val-absent">${r.m3_absent}</span>
-          <span class="val-sep">/</span>
-          <span class="val-planned">${r.m3_planned || 0}</span>
+          ${r.m3_planned > 0 ? `<span class="val-sep">/</span><span class="val-planned">${r.m3_planned}</span>` : ''}
         </td>
         <td>
           <span class="val-present">${r.m4_present}</span>
@@ -1509,6 +1522,12 @@ function renderDcaisSummaryTable(dataList) {
           <span class="val-sep">/</span>
           <span class="val-planned">${r.m4_planned || 0}</span>
         </td>
+        <td>
+          <span class="val-present">${allAttended.toLocaleString()}</span>
+          <span class="val-sep">/</span>
+          <span class="val-absent">${allAbsent.toLocaleString()}</span>
+        </td>
+        <td style="font-weight:800;color:var(--slate-900);">${totalTeachers.toLocaleString()}</td>
       </tr>
     `;
   }).join('');
@@ -1521,7 +1540,12 @@ function filterDcaisSummary(query) {
     renderDcaisSummaryTable(all);
     return;
   }
-  const filtered = all.filter(r => r.region.toLowerCase().includes(q) || r.region.toLowerCase() === 'total');
+  const qNorm = normalizeDcaisRegionName(q);
+  const filtered = all.filter(r =>
+    r.region.toLowerCase().includes(q) ||
+    normalizeDcaisRegionName(r.region).includes(qNorm) ||
+    r.region.toLowerCase() === 'total'
+  );
   renderDcaisSummaryTable(filtered);
 }
 
@@ -1530,14 +1554,17 @@ function filterDcaisSummaryCurrentRegion() {
     showToast('Please select a school or region first.');
     return;
   }
+  const match = (KVS_DATA.DCAIS_SUMMARY || []).find(r => isSameDcaisRegion(r.region, selectedRegion));
+  const searchVal = match ? match.region : selectedRegion;
   const input = document.getElementById('dcaisSummarySearch');
-  if (input) input.value = selectedRegion;
-  filterDcaisSummary(selectedRegion);
+  if (input) input.value = searchVal;
+  filterDcaisSummary(searchVal);
 }
 
 function highlightDcaisSummarySchoolRegion(regionName) {
   renderDcaisSummaryTable(KVS_DATA.DCAIS_SUMMARY || []);
-  const rowId = `dcaisRow_${regionName.replace(/\s+/g, '_')}`;
+  const canonical = regionName && regionName.toLowerCase() === 'bengaluru' ? 'Bangalore' : regionName;
+  const rowId = `dcaisRow_${canonical.replace(/\s+/g, '_')}`;
   const targetRow = document.getElementById(rowId);
   if (targetRow) {
     targetRow.classList.add('row-highlight-active');
@@ -1670,9 +1697,21 @@ function updateDcaisModalKpis(dataList, isTotal, regionName) {
 
   if (kpiTotal) kpiTotal.textContent = `${totalKVs.toLocaleString()} KVs`;
   if (kpiM1) kpiM1.innerHTML = `${m1Present} <span class="sub">/ ${m1Absent} absent</span>`;
-  if (kpiM2) kpiM2.innerHTML = `${m2Present} <span class="sub">/ ${m2Absent} absent</span>`;
-  if (kpiM3) kpiM3.innerHTML = `${m3Present} <span class="sub">/ ${m3Absent} absent</span>`;
-  if (kpiM4) kpiM4.innerHTML = `${m4Present} <span class="sub">/ ${m4Planned} planned</span>`;
+  if (kpiM2) kpiM2.innerHTML = m2Planned > 0 ? `${m2Present} <span class="sub">/ ${m2Absent} absent / ${m2Planned} plan</span>` : `${m2Present} <span class="sub">/ ${m2Absent} absent</span>`;
+  if (kpiM3) kpiM3.innerHTML = m3Planned > 0 ? `${m3Present} <span class="sub">/ ${m3Absent} absent / ${m3Planned} plan</span>` : `${m3Present} <span class="sub">/ ${m3Absent} absent</span>`;
+  const kpiM4Label = document.getElementById('kpiModalM4Label');
+  if (kpiM4) {
+    if (m4Planned > 0 && m4Absent > 0) {
+      kpiM4.innerHTML = `${m4Present} <span class="sub">/ ${m4Absent} abs · ${m4Planned} plan</span>`;
+      if (kpiM4Label) kpiM4Label.textContent = 'Mod 4: Pres / Abs / Plan';
+    } else if (m4Planned > 0) {
+      kpiM4.innerHTML = `${m4Present} <span class="sub">/ ${m4Planned} planned</span>`;
+      if (kpiM4Label) kpiM4Label.textContent = 'Mod 4: Present / Planned';
+    } else {
+      kpiM4.innerHTML = `${m4Present} <span class="sub">/ ${m4Absent} absent</span>`;
+      if (kpiM4Label) kpiM4Label.textContent = 'Mod 4: Present / Absent';
+    }
+  }
 
   const subtitle = document.getElementById('dcaisModalSubtitle');
   if (subtitle) {
@@ -1718,7 +1757,9 @@ function filterAndRenderDcaisModalTable() {
   else if (sf === 'M2_NO') list = list.filter(d => d.m2 === 'No');
   else if (sf === 'M2_PLAN') list = list.filter(d => d.m2 === 'Yet to be Planned');
   else if (sf === 'M3_YES') list = list.filter(d => d.m3 === 'Yes');
+  else if (sf === 'M3_NO') list = list.filter(d => d.m3 === 'No');
   else if (sf === 'M4_YES') list = list.filter(d => d.m4 === 'Yes');
+  else if (sf === 'M4_NO') list = list.filter(d => d.m4 === 'No');
   else if (sf === 'M4_PLAN') list = list.filter(d => d.m4 === 'Yet to be Planned');
 
   currentDcaisModalFiltered = list;
@@ -2012,11 +2053,11 @@ function filterDcaisRoster(textQuery) {
 
   let baseFiltered = allDcais.filter(item => {
     if (selectedRegVal === 'CURRENT') {
-      return item.region.toLowerCase() === currentRegion.toLowerCase();
+      return isSameDcaisRegion(item.region, currentRegion);
     } else if (selectedRegVal === 'ALL') {
       return true;
     } else {
-      return item.region.toLowerCase() === selectedRegVal.toLowerCase();
+      return isSameDcaisRegion(item.region, selectedRegVal);
     }
   });
 
@@ -2143,11 +2184,11 @@ function exportDcaisRosterCsv() {
   const allDcais = KVS_DATA.DCAIS_SCHOOLS || [];
   let records = allDcais.filter(item => {
     if (selectedRegVal === 'CURRENT') {
-      return item.region.toLowerCase() === currentRegion.toLowerCase();
+      return isSameDcaisRegion(item.region, currentRegion);
     } else if (selectedRegVal === 'ALL') {
       return true;
     } else {
-      return item.region.toLowerCase() === selectedRegVal.toLowerCase();
+      return isSameDcaisRegion(item.region, selectedRegVal);
     }
   });
 
@@ -2312,7 +2353,7 @@ function printSchoolReport(type) {
   } else {
     // DCAIS Teacher Training Report
     const dcais = sch.dcais || { m1: 'No', m2: 'Yet to be Planned', m3: 'Yet to be Planned', m4: 'Yet to be Planned' };
-    const regSum = (KVS_DATA.DCAIS_SUMMARY || []).find(r => r.region.toLowerCase() === sch.region.toLowerCase()) || {};
+    const regSum = (KVS_DATA.DCAIS_SUMMARY || []).find(r => isSameDcaisRegion(r.region, sch.region)) || {};
 
     printWin.document.write(`
       <!DOCTYPE html>
@@ -2397,7 +2438,7 @@ function printSchoolReport(type) {
               </tr>
             </thead>
             <tbody>
-              ${(KVS_DATA.DCAIS_SCHOOLS || []).filter(item => item.region.toLowerCase() === sch.region.toLowerCase()).map((item, idx) => `
+              ${(KVS_DATA.DCAIS_SCHOOLS || []).filter(item => isSameDcaisRegion(item.region, sch.region)).map((item, idx) => `
                 <tr>
                   <td>${idx + 1}</td>
                   <td><strong>${item.code}</strong></td>
@@ -2500,7 +2541,7 @@ function exportSchoolCsv(type) {
     let rows = [];
     if (isRegional) {
       rows.push(['KV Code', 'School Name', 'Region', 'Module 1 (Orientation)', 'Module 2 (Curriculum)', 'Module 3 (Projects)', 'Module 4 (Showcase)', 'Overall Status']);
-      const regSchools = (KVS_DATA.DCAIS_SCHOOLS || []).filter(item => item.region.toLowerCase() === sch.region.toLowerCase());
+      const regSchools = (KVS_DATA.DCAIS_SCHOOLS || []).filter(item => isSameDcaisRegion(item.region, sch.region));
       regSchools.forEach(r => {
         let overall = 'Not Started';
         if (r.m4 === 'Yes') overall = 'M4 Showcase';
