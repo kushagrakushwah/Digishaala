@@ -549,6 +549,33 @@ footer p+p{margin-top:5px}
 .bc-btn-sub.pending { background: var(--surface-3); color: var(--ink-3); border: 1px dashed var(--border); cursor: pointer; }
 .bc-btn-sub.pending:hover { background: var(--surface-2); color: var(--ink-2); }
 
+/* ===== WINTER BOOTCAMP STYLES ===== */
+.bc-winter-hero { background: linear-gradient(135deg, #0C2340 0%, #164E63 52%, #1E3A5F 100%); }
+.bc-winter-hero::before { background: rgba(56,189,248,0.22); }
+.bc-winter-hero::after { content: ''; position: absolute; bottom: -60px; left: -40px; width: 220px; height: 220px; border-radius: 50%; background: rgba(220,38,38,0.18); filter: blur(55px); pointer-events: none; }
+.tile-card[data-section="winter-bootcamp"] { border-color: #BAE6FD; }
+.tile-card[data-section="winter-bootcamp"]:hover { border-color: #0284C7; }
+.tile-card[data-section="winter-bootcamp"] .tile-img-wrap { background: #C4E0EA; }
+.tile-card[data-section="winter-bootcamp"] .tile-img { object-fit: contain; background: #C4E0EA; }
+.bc-winter-thumb { width: 290px; max-width: 100%; height: auto; aspect-ratio: 960 / 513; border-radius: 12px; object-fit: cover; border: 2.5px solid rgba(255,255,255,0.45); box-shadow: 0 8px 24px rgba(0,0,0,0.32); flex-shrink: 0; cursor: pointer; transition: transform .25s ease; background: #C4E0EA; }
+.bc-winter-thumb:hover { transform: scale(1.04); }
+.bc-winter-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(220,38,38,0.28); border: 1px solid rgba(252,165,165,0.5); color: #FEE2E2; padding: 4px 12px; border-radius: 999px; font-size: .75rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; margin-bottom: 10px; }
+.bc-winter-guide { border-left: 5px solid #0284C7; }
+.bc-winter-step-num { background: #0284C7; }
+.bc-card.w-session-1 { border-top: 6px solid #DC2626; }
+.bc-card.w-session-1:hover { border-color: #DC2626; }
+.bc-card.w-session-2 { border-top: 6px solid #0284C7; }
+.bc-card.w-session-2:hover { border-color: #0284C7; }
+.bc-card.w-session-3 { border-top: 6px solid #7C3AED; }
+.bc-card.w-session-3:hover { border-color: #7C3AED; }
+.bc-wtag-1 { background: #FEE2E2; color: #B91C1C; border: 1px solid #FECACA; }
+.bc-wtag-2 { background: #E0F2FE; color: #0369A1; border: 1px solid #BAE6FD; }
+.bc-wtag-3 { background: #F3E8FF; color: #6D28D9; border: 1px solid #DDD6FE; }
+.bc-winter-new { display: inline-flex; align-items: center; gap: 4px; background: #FEE2E2; color: #B91C1C; border: 1px solid #FECACA; padding: 2px 8px; border-radius: 999px; font-size: .68rem; font-weight: 900; margin-left: 6px; vertical-align: middle; }
+.bc-btn-sheet { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.34); color: #FFF; padding: 8px 16px; border-radius: 999px; font-size: .8rem; font-weight: 800; text-decoration: none; transition: all .18s; }
+.bc-btn-sheet:hover { background: rgba(255,255,255,0.24); color: #FFF; transform: translateY(-1px); }
+.bc-activity-label { font-size: .72rem; font-weight: 900; color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; display: block; }
+
 
 /* ===== DCAIS TOP TABS & E-MODULE STYLES ===== */
 .dcais-top-tab-nav {
@@ -784,6 +811,8 @@ footer p+p{margin-top:5px}
         <div class="flow-step" data-flow-section="4" onclick="openSection('4')" role="button" tabindex="0" title="Go to Section 3: DCAIS Mid-Term Examination"><span class="flow-n">3</span><span id="flow3">Mid-Term Exam</span></div>
         <span class="flow-arr">→</span>
         <div class="flow-step" data-flow-section="bootcamp" onclick="openSection('bootcamp')" role="button" tabindex="0" title="Go to Section 4: Autumn Bootcamp 2026"><span class="flow-n">4</span><span id="flowBootcamp">Autumn Bootcamp</span></div>
+        <span class="flow-arr">→</span>
+        <div class="flow-step" data-flow-section="winter-bootcamp" onclick="openSection('winter-bootcamp')" role="button" tabindex="0" title="Go to Section 5: Winter Bootcamp 2026"><span class="flow-n">5</span><span id="flowWinterBootcamp">Winter Bootcamp</span></div>
       </div>
     </div>
   </div>
@@ -892,6 +921,25 @@ footer p+p{margin-top:5px}
           <div class="tile-footer">
             <span class="tile-hint" id="sBoot-hint">3 Live Sessions • Templates & YouTube</span>
             <span class="tile-btn" id="sBoot-btn">Open Bootcamp →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: KVS Winter Bootcamp -->
+      <div class="tile-card" data-section="winter-bootcamp" onclick="openSection('winter-bootcamp')">
+        <div class="tile-img-wrap" style="background:#C4E0EA;">
+          <img class="tile-img" src="assets/winter_bootcamp_banner.jpg?v=1" alt="KVS Winter Bootcamp" crossorigin="anonymous" style="object-fit:contain;background:#C4E0EA;" loading="lazy" decoding="async">
+          <div class="tile-img-ov">❄️</div>
+        </div>
+        <div class="tile-body">
+          <div>
+            <div class="tile-tag" id="sWBoot-tag">Section 5 • Winter Bootcamp <span class="bc-winter-new">NEW • Dec 24–28</span></div>
+            <h2 class="tile-title" id="sWBoot-title">KVS Winter Bootcamp</h2>
+            <p class="tile-desc" id="sWBoot-desc">3 live winter sessions (Dec 24, 26 &amp; 28): Festive Magic, Signature Style &amp; Hearts &amp; Memories. Create with Adobe Express!</p>
+          </div>
+          <div class="tile-footer">
+            <span class="tile-hint" id="sWBoot-hint">Dec 24–28 • 6 Activities &amp; Live Links</span>
+            <span class="tile-btn" id="sWBoot-btn" style="white-space:nowrap;">Open →</span>
           </div>
         </div>
       </div>
@@ -1655,6 +1703,12 @@ var LANG = {
     sBootDesc: 'Join 3 fun live sessions: Comic-a-concept, Hero of My Nation, and My Childhood Memory. Use GenAI in Adobe Express!',
     sBootHint: '3 Live Sessions • Templates & YouTube',
     sBootBtn: 'Open Bootcamp →',
+    flowWinterBootcamp: 'Winter Bootcamp',
+    sWBootTag: 'Section 5 • Winter Bootcamp <span class="bc-winter-new">NEW • Dec 24–28</span>',
+    sWBootTitle: 'KVS Winter Bootcamp',
+    sWBootDesc: '3 live winter sessions (Dec 24, 26 &amp; 28): Festive Magic, Signature Style &amp; Hearts &amp; Memories. Create with Adobe Express!',
+    sWBootHint: 'Dec 24–28 • 6 Activities &amp; Live Links',
+    sWBootBtn: 'Open →',
     guideText: '<strong>Tap any box below</strong> to open it and start your creative work!',
     backBtn: 'Back to Sections',
     s1tag: 'Section 1',
@@ -1709,6 +1763,12 @@ var LANG = {
     sBootDesc: '3 लाइव सत्र: कॉमिक-ए-कॉन्सेप्ट, हीरो ऑफ़ माय नेशन, और माय चाइल्डहुड मेमोरी। एडोब एक्सप्रेस में जेन-एआई का उपयोग करें!',
     sBootHint: '3 लाइव सत्र • टेम्पलेट्स और यूट्यूब',
     sBootBtn: 'बूटकैंप खोलें →',
+    flowWinterBootcamp: 'विंटर बूटकैंप',
+    sWBootTag: 'सेक्शन 5 • विंटर बूटकैंप <span class="bc-winter-new">नया • 24–28 दिसं</span>',
+    sWBootTitle: 'केवीएस विंटर बूटकैंप',
+    sWBootDesc: '3 लाइव शीतकालीन सत्र (24, 26 व 28 दिसंबर): फेस्टिव मैजिक, सिग्नेचर स्टाइल और हार्ट्स एंड मेमोरीज़। एडोब एक्सप्रेस के साथ बनाएं!',
+    sWBootHint: '24–28 दिसंबर • 6 गतिविधियाँ व लाइव लिंक',
+    sWBootBtn: 'खोलें →',
     guideText: '<strong>नीचे किसी भी बॉक्स पर टैप करो</strong> और अपना क्रिएटिव काम शुरू करो!',
     backBtn: 'वापस जाओ',
     s1tag: 'सेक्शन 1',
@@ -1785,8 +1845,10 @@ function applyLang() {
   set('s2-tag', L.s2tag); set('s2-title', L.s2title); set('s2-desc', L.s2desc); set('s2-hint', L.s2hint); set('s2-btn', L.s2btn);
   set('s3-tag', L.s3tag); set('s3-title', L.s3title); set('s3-desc', L.s3desc); set('s3-hint', L.s3hint); set('s3-btn', L.s3btn);
   set('s4-tag', L.s4tag); set('s4-title', L.s4title); set('s4-desc', L.s4desc); set('s4-hint', L.s4hint); set('s4-btn', L.s4btn);
-    set('flowBootcamp', L.flowBootcamp);
+  set('flowBootcamp', L.flowBootcamp);
   set('sBoot-tag', L.sBootTag); set('sBoot-title', L.sBootTitle); set('sBoot-desc', L.sBootDesc); set('sBoot-hint', L.sBootHint); set('sBoot-btn', L.sBootBtn);
+  set('flowWinterBootcamp', L.flowWinterBootcamp);
+  set('sWBoot-tag', L.sWBootTag); set('sWBoot-title', L.sWBootTitle); set('sWBoot-desc', L.sWBootDesc); set('sWBoot-hint', L.sWBootHint); set('sWBoot-btn', L.sWBootBtn);
   set('s5-tag', L.s5tag); set('s5-title', L.s5title); set('s5-desc', L.s5desc); set('s5-hint', L.s5hint); set('s5-btn', L.s5btn);
   set('s6-tag', L.s6tag); set('s6-title', L.s6title); set('s6-desc', L.s6desc); set('s6-hint', L.s6hint); set('s6-btn', L.s6btn);
   set('s7-tag', L.s7tag); set('s7-title', L.s7title); set('s7-desc', L.s7desc); set('s7-hint', L.s7hint); set('s7-btn', L.s7btn);
@@ -3233,6 +3295,213 @@ function renderStudentBootcampSection() {
   return heroBanner + howToGuide + sessionsHtml + noticeBox;
 }
 
+
+/* ===== WINTER BOOTCAMP 2026 RENDERER ===== */
+function renderStudentWinterBootcampSection() {
+  var isHi = (currentLang === 'hi');
+  var winterFormUrl = 'https://forms.gle/ucqTvub5EYTXMWLy8';
+  var winterSheetUrl = 'https://docs.google.com/spreadsheets/d/1Ok6eGJrKPfoj0T2I7YCTRfA6HasLmwMdM5wOhdTN9tc/edit?usp=sharing';
+
+  var heroBanner =
+    '<div class="bc-hero-banner bc-winter-hero">' +
+      '<div style="flex:1;min-width:280px;z-index:2;">' +
+        '<div class="bc-winter-pill">❄️ ' + (isHi ? 'केवीएस विंटर बूटकैंप 2026 • नया सीज़न' : 'KVS Winter Bootcamp 2026 • New Season') + '</div>' +
+        '<div class="bc-timing-pill">📅 ' + (isHi ? '24 – 28 दिसंबर 2026 • शाम 4:00 से 5:00 बजे' : 'December 24 – 28, 2026 • 4:00 PM – 5:00 PM IST') + '</div>' +
+        '<h2 style="font-size:1.65rem;font-weight:900;letter-spacing:-.03em;line-height:1.2;margin-bottom:8px;color:#FFF;">' +
+          (isHi ? 'केवीएस विंटर बूटकैंप — रोमांचक नया सीज़न!' : 'Get Ready for an Exciting New Season of KVS Winter Bootcamp') +
+        '</h2>' +
+        '<p style="font-size:.88rem;color:rgba(255,255,255,0.88);max-width:590px;line-height:1.5;margin-bottom:14px;">' +
+          (isHi ? '3 लाइव इंटरैक्टिव यूट्यूब सत्र (24, 26 और 28 दिसंबर) और 6 मज़ेदार एडोब एक्सप्रेस गतिविधियाँ — फेस्टिव ग्रीटिंग्स, पर्सनलाइज़्ड ईयर-एंड स्टैम्प, मर्चेंडाइज़, ग्रैटिट्यूड जर्नल और पोस्टकार्ड बनाएं!' :
+                  '3 live interactive YouTube sessions (Dec 24, 26 & 28) with 6 guided Adobe Express activities — create festive greetings, personalized year-end stamps, merchandise, gratitude journals, and postcards!') +
+        '</p>' +
+        '<div style="font-size:.78rem;font-weight:800;color:#BAE6FD;text-transform:uppercase;letter-spacing:.05em;margin-bottom:14px;">' +
+          '✨ ' + (isHi ? 'एडोब एक्सप्रेस फॉर एजुकेशन • सीखें, बनाएं और साझा करें' : 'Adobe Express for Education • Create, Celebrate & Share') +
+        '</div>' +
+        '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">' +
+          '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#059669;color:#FFF;padding:9px 18px;border-radius:999px;font-weight:800;font-size:.82rem;text-decoration:none;box-shadow:0 3px 10px rgba(5,150,105,0.4);border:none;">' +
+            '📤 ' + (isHi ? 'प्रोजेक्ट सबमिट करें (Google Form) ↗' : 'Submit Your Project (Google Form) ↗') +
+          '</a>' +
+          '<a href="' + winterSheetUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sheet">' +
+            '📊 ' + (isHi ? 'गतिविधि शीट देखें ↗' : 'Activity Schedule Sheet ↗') +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+      '<div style="display:flex;flex-direction:column;align-items:center;gap:8px;z-index:2;">' +
+        '<img src="assets/winter_bootcamp_banner.jpg?v=1" alt="KVS Winter Bootcamp" class="bc-winter-thumb" onclick="window.open(\'assets/winter_bootcamp_full_poster.jpg\', \'_blank\')" title="' + (isHi ? 'पूरा शेड्यूल पोस्टर देखें' : 'Click to view full schedule poster') + '">' +
+        '<div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;">' +
+          '<a href="assets/winter_bootcamp_banner.jpg" target="_blank" rel="noopener noreferrer" download class="btn btn-ghost" style="font-size:.74rem;padding:4px 10px;color:#FFF;border-color:rgba(255,255,255,0.3);background:rgba(255,255,255,0.1);">' +
+            '🖼️ ' + (isHi ? 'बैनर देखें ↗' : 'View Banner ↗') +
+          '</a>' +
+          '<a href="assets/winter_bootcamp_full_poster.jpg" target="_blank" rel="noopener noreferrer" download class="btn btn-ghost" style="font-size:.74rem;padding:4px 10px;color:#FFF;border-color:rgba(255,255,255,0.3);background:rgba(255,255,255,0.1);">' +
+            '📄 ' + (isHi ? 'पूरा पोस्टर ↗' : 'Full Schedule Poster ↗') +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+
+  var howToGuide =
+    '<div class="bc-guide-box bc-winter-guide">' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px;">' +
+        '<h3 style="font-size:1.05rem;font-weight:900;color:var(--ink);">' +
+          '❄️ ' + (isHi ? 'विंटर बूटकैंप में भाग कैसे लें?' : 'How to Participate in Winter Bootcamp') +
+        '</h3>' +
+        '<span style="font-size:.75rem;font-weight:800;background:#E0F2FE;color:#0369A1;padding:3px 10px;border-radius:999px;border:1px solid #BAE6FD;">' +
+          (isHi ? '3 दिन • 6 एडोब एक्सप्रेस गतिविधियाँ' : '3 Live Days • 6 Adobe Express Activities') +
+        '</span>' +
+      '</div>' +
+      '<p style="font-size:.84rem;color:var(--ink-2);line-height:1.5;">' +
+        (isHi ? 'तीनों लाइव यूट्यूब सत्र शाम 4:00 से 5:00 बजे तक देखें, प्रत्येक दिन की दोनों एडोब एक्सप्रेस गतिविधियाँ पूरी करें, और अपना प्रोजेक्ट लिंक नीचे दिए गए गूगल फॉर्म में सबमिट करें।' :
+                'Join all 3 YouTube live sessions from 4:00 PM to 5:00 PM IST, complete both guided Adobe Express activities for each day, and submit your finished creations via the official Google Form.') +
+      '</p>' +
+      '<div class="bc-flow-steps">' +
+        '<div class="bc-step-item"><span class="bc-step-num bc-winter-step-num">1</span><span>' + (isHi ? 'शाम 4:00 बजे लाइव सत्र देखें' : 'Join Live at 4:00 PM') + '</span></div>' +
+        '<div class="bc-step-item"><span class="bc-step-num bc-winter-step-num">2</span><span>' + (isHi ? 'दोनों गतिविधियाँ / टेम्पलेट खोलें' : 'Open Both Activity Links') + '</span></div>' +
+        '<div class="bc-step-item"><span class="bc-step-num bc-winter-step-num">3</span><span>' + (isHi ? 'एडोब एक्सप्रेस में बनाएं व साझा करें' : 'Create in Adobe Express') + '</span></div>' +
+        '<div class="bc-step-item" style="cursor:pointer;" onclick="window.open(\'' + winterFormUrl + '\', \'_blank\', \'noopener,noreferrer\')"><span class="bc-step-num" style="background:#059669;color:#FFF;">4</span><span style="font-weight:800;color:#059669;">' + (isHi ? 'गूगल फॉर्म में सबमिट करें ↗' : 'Submit via Google Form ↗') + '</span></div>' +
+      '</div>' +
+    '</div>';
+
+  var sessionsHtml =
+    '<div style="margin-bottom:16px;">' +
+      '<h3 style="font-size:1.2rem;font-weight:900;color:var(--ink);letter-spacing:-.02em;">' +
+        '📚 ' + (isHi ? 'विंटर बूटकैंप सत्र एवं गतिविधियाँ (24 – 28 दिसंबर 2026):' : 'Winter Bootcamp Schedule & Activity Launchers (Dec 24 – 28, 2026):') +
+      '</h3>' +
+    '</div>' +
+    '<div class="bc-sessions-grid">' +
+
+      /* DAY 1 */
+      '<div class="bc-card w-session-1">' +
+        '<div>' +
+          '<div class="bc-card-hdr">' +
+            '<span class="bc-card-date">📅 24-Dec-2026 • Thu • 4–5 PM</span>' +
+            '<span class="bc-card-tag bc-wtag-1">' + (isHi ? 'दिन 1' : 'Day 1') + '</span>' +
+          '</div>' +
+          '<div class="bc-card-body">' +
+            '<h4 class="bc-card-title">Festive Magic: Create, Celebrate &amp; Share!</h4>' +
+            '<p class="bc-card-desc">' +
+              (isHi ? 'त्योहारी उत्साह के साथ अपना फेस्टिवल स्टार्टर किट और क्रिसमस ग्रीटिंग व्हाट्सएप पोस्ट / GIF एडोब एक्सप्रेस में तैयार करें।' :
+                      'Kick off the winter season by creating your own Festival Starter Kit and animated Christmas greeting WhatsApp post / GIF in Adobe Express.') +
+            '</p>' +
+            '<div class="bc-tools-badge">🛠️ ' + (isHi ? 'टूल्स: गाइडेड हाउ-टू, व्हाट्सएप पोस्ट / GIF टेम्पलेट' : 'Tools: Guided How-To, WhatsApp Post / GIF Template') + '</div>' +
+            '<span class="bc-activity-label">🎨 ' + (isHi ? 'दिन 1 की गतिविधियाँ और टेम्पलेट्स:' : 'Day 1 Activities & Templates:') + '</span>' +
+            '<div class="bc-tpl-list">' +
+              '<a href="https://new.express.adobe.com/new?instructions=view%3Aexpress%2Fhow-to%2Fin-app%2Fcreate-your-festival-starter-kit" target="_blank" rel="noopener noreferrer" class="bc-btn-tpl">' +
+                '<span>🎉 ' + (isHi ? 'गतिविधि 1: फेस्टिवल स्टार्टर किट' : 'Activity 1: Festival Starter Kit') + '</span> <span>↗</span>' +
+              '</a>' +
+              '<a href="https://new.express.adobe.com/design/template/urn:aaid:sc:VA6C2:f19f4d89-5ccf-5965-a1d4-572fd7e818a7?category=text&entryPoint=template&taskID=whatsapp-post" target="_blank" rel="noopener noreferrer" class="bc-btn-tpl">' +
+                '<span>🎄 ' + (isHi ? 'गतिविधि 2: सीज़नल ग्रीटिंग्स (क्रिसमस व्हाट्सएप पोस्ट / GIF)' : 'Activity 2: Seasonal Greetings (Christmas WhatsApp Post / GIF)') + '</span> <span>↗</span>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="bc-card-actions">' +
+          '<a href="https://youtube.com/live/sSQEmRDBURU?feature=share" target="_blank" rel="noopener noreferrer" class="bc-btn-yt">' +
+            '▶ ' + (isHi ? 'लाइव सत्र 1 देखें (YouTube) ↗' : 'Watch Live Day 1 (YouTube) ↗') +
+          '</a>' +
+          '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sub">' +
+            '📤 ' + (isHi ? 'प्रोजेक्ट सबमिट करें (Google Form) ↗' : 'Submit Project (Google Form) ↗') +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+
+      /* DAY 2 */
+      '<div class="bc-card w-session-2">' +
+        '<div>' +
+          '<div class="bc-card-hdr">' +
+            '<span class="bc-card-date">📅 26-Dec-2026 • Sat • 4–5 PM</span>' +
+            '<span class="bc-card-tag bc-wtag-2">' + (isHi ? 'दिन 2' : 'Day 2') + '</span>' +
+          '</div>' +
+          '<div class="bc-card-body">' +
+            '<h4 class="bc-card-title">My Signature Style: Stamp It &amp; Brand It!</h4>' +
+            '<p class="bc-card-desc">' +
+              (isHi ? 'अपनी अनूठी पहचान डिज़ाइन करें — एडोब एक्सप्रेस में पर्सनलाइज़्ड ईयर-एंड स्टैम्प और अपना व्यक्तिगत मर्चेंडाइज़ तैयार करें।' :
+                      'Build your creative signature! Design a Personalised Year-End Stamp and customize your very own Personal Merchandise in Adobe Express.') +
+            '</p>' +
+            '<div class="bc-tools-badge">🛠️ ' + (isHi ? 'टूल्स: एक्सरसाइज़ गाइड, ब्रांडिंग एवं मर्चेंडाइज़ डिज़ाइन' : 'Tools: Interactive Exercise, Branding & Merchandise') + '</div>' +
+            '<span class="bc-activity-label">🎨 ' + (isHi ? 'दिन 2 की गतिविधियाँ और टेम्पलेट्स:' : 'Day 2 Activities & Templates:') + '</span>' +
+            '<div class="bc-tpl-list">' +
+              '<a href="https://new.express.adobe.com/new?learn=exercise%3Aexpress%2Fhow-to%2Fin-app%2Fcreate-a-personalized-year-end-stamp&campaignId=exercise%3Aexpress%2Fhow-to%2Fin-app%2Fcreate-a-personalized-year-end-stamp" target="_blank" rel="noopener noreferrer" class="bc-btn-tpl">' +
+                '<span>🔖 ' + (isHi ? 'गतिविधि 1: पर्सनलाइज़्ड ईयर-एंड स्टैम्प' : 'Activity 1: Personalised Year End Stamp') + '</span> <span>↗</span>' +
+              '</a>' +
+              '<a href="https://new.express.adobe.com/new?instructions=view%3Aexpress%2Fhow-to%2Fin-app%2Fdesign-your-personal-merchandise" target="_blank" rel="noopener noreferrer" class="bc-btn-tpl">' +
+                '<span>👕 ' + (isHi ? 'गतिविधि 2: डिज़ाइन योर पर्सनल मर्चेंडाइज़' : 'Activity 2: Design your Personal Merchandise') + '</span> <span>↗</span>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="bc-card-actions">' +
+          '<a href="https://youtube.com/live/xjcpGum3rPo?feature=share" target="_blank" rel="noopener noreferrer" class="bc-btn-yt">' +
+            '▶ ' + (isHi ? 'लाइव सत्र 2 देखें (YouTube) ↗' : 'Watch Live Day 2 (YouTube) ↗') +
+          '</a>' +
+          '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sub">' +
+            '📤 ' + (isHi ? 'प्रोजेक्ट सबमिट करें (Google Form) ↗' : 'Submit Project (Google Form) ↗') +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+
+      /* DAY 3 */
+      '<div class="bc-card w-session-3">' +
+        '<div>' +
+          '<div class="bc-card-hdr">' +
+            '<span class="bc-card-date">📅 28-Dec-2026 • Mon • 4–5 PM</span>' +
+            '<span class="bc-card-tag bc-wtag-3">' + (isHi ? 'दिन 3' : 'Day 3') + '</span>' +
+          '</div>' +
+          '<div class="bc-card-body">' +
+            '<h4 class="bc-card-title">Hearts &amp; Memories: Gratitude, Love &amp; Creativity!</h4>' +
+            '<p class="bc-card-desc">' +
+              (isHi ? 'साल भर की यादों को संजोएं! एनीमेशन व ड्राइंग के साथ ग्रैटिट्यूड जर्नल और अपने प्रियजन के लिए एक प्यारा पोस्टकार्ड बनाएं।' :
+                      'Celebrate the moments that mattered! Create an animated Gratitude Journal with drawings and design a heartfelt Postcard for your loved one.') +
+            '</p>' +
+            '<div class="bc-tools-badge">🛠️ ' + (isHi ? 'टूल्स: एनीमेशन, ड्राइंग, पोस्टकार्ड टेम्पलेट' : 'Tools: Animations, Drawings, Postcard Template') + '</div>' +
+            '<span class="bc-activity-label">🎨 ' + (isHi ? 'दिन 3 की गतिविधियाँ और टेम्पलेट्स:' : 'Day 3 Activities & Templates:') + '</span>' +
+            '<div class="bc-tpl-list">' +
+              '<a href="https://new.express.adobe.com/new?instructions=view%3Aexpress%2Fhow-to%2Fin-app%2Fcreate-a-gratitude-journal-with-animations-and-drawings" target="_blank" rel="noopener noreferrer" class="bc-btn-tpl">' +
+                '<span>📔 ' + (isHi ? 'गतिविधि 1: डिज़ाइन ए ग्रैटिट्यूड जर्नल' : 'Activity 1: Design a Gratitude Journal') + '</span> <span>↗</span>' +
+              '</a>' +
+              '<a href="https://new.express.adobe.com/design/template/urn:aaid:sc:VA6C2:c81a1ad8-b354-54c2-83b2-a2921b0abd8d?category=text&entryPoint=template&taskID=postcard" target="_blank" rel="noopener noreferrer" class="bc-btn-tpl">' +
+                '<span>💌 ' + (isHi ? 'गतिविधि 2: अपने प्रियजन के लिए पोस्टकार्ड' : 'Activity 2: Postcard to your loved one') + '</span> <span>↗</span>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="bc-card-actions">' +
+          '<a href="https://youtube.com/live/-z45jt5bOP0?feature=share" target="_blank" rel="noopener noreferrer" class="bc-btn-yt">' +
+            '▶ ' + (isHi ? 'लाइव सत्र 3 देखें (YouTube) ↗' : 'Watch Live Day 3 (YouTube) ↗') +
+          '</a>' +
+          '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sub">' +
+            '📤 ' + (isHi ? 'प्रोजेक्ट सबमिट करें (Google Form) ↗' : 'Submit Project (Google Form) ↗') +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+
+    '</div>';
+
+  var noticeBox =
+    '<div style="background:var(--surface);border:1.5px solid #059669;border-left:5px solid #059669;border-radius:var(--radius);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;box-shadow:0 4px 14px rgba(5,150,105,0.08);">' +
+      '<div style="flex:1;min-width:260px;">' +
+        '<div style="font-size:.74rem;font-weight:900;color:#059669;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px;">' +
+          '✅ ' + (isHi ? 'आधिकारिक गूगल फॉर्म सबमिशन लिंक सक्रिय' : 'Official Winter Bootcamp Submission Link Active') +
+        '</div>' +
+        '<h4 style="font-size:1.05rem;font-weight:900;color:var(--ink);margin-bottom:4px;">' +
+          (isHi ? 'केवीएस विंटर बूटकैंप 2026 प्रोजेक्ट सबमिशन फॉर्म' : 'KVS Winter Bootcamp 2026 Project Submission Form') +
+        '</h4>' +
+        '<p style="font-size:.85rem;color:var(--ink-2);margin:0;line-height:1.45;">' +
+          (isHi ? 'सभी 3 दिनों (24, 26 और 28 दिसंबर) की सभी 6 गतिविधियों के एडोब एक्सप्रेस शेयर लिंक इस आधिकारिक फॉर्म में सबमिट करें।' :
+                  'Submit your Adobe Express share links for all 3 days (Dec 24, 26 & 28) and all 6 activities using this official Google Form.') +
+        '</p>' +
+      '</div>' +
+      '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#059669;color:#FFF;text-decoration:none;font-weight:800;padding:12px 24px;border-radius:999px;box-shadow:0 4px 14px rgba(5,150,105,0.35);font-size:.9rem;white-space:nowrap;">' +
+        '📤 ' + (isHi ? 'सबमिशन फॉर्म खोलें ↗' : 'Open Submission Form ↗') +
+      '</a>' +
+    '</div>' +
+    '<p style="font-size:.76rem;color:var(--ink-3);margin:10px 4px 0;">' +
+      (isHi ? 'ℹ️ नोट: दिन 3 का "Watch Live" बटन आधिकारिक 2026 यूट्यूब लाइवस्ट्रीम लिंक (पोस्टर QR कोड के अनुसार) खोलता है।' :
+              'ℹ️ Note: Day 3\'s Watch Live button opens the official 2026 YouTube livestream (verified from the poster QR code & embedded link).') +
+    '</p>';
+
+  return heroBanner + howToGuide + sessionsHtml + noticeBox;
+}
+
 /* ===== SECTIONS DATA ===== */
 var STUDENT_SECTIONS_DATA = {
   '1': {
@@ -3274,6 +3543,16 @@ var STUDENT_SECTIONS_DATA = {
     descEn: '3 Live interactive masterclasses from 4:00 PM to 5:00 PM: Comic-a-concept, Hero of My Nation, and My Childhood Memory. Use GenAI in Adobe Express!',
     descHi: 'शाम 4:00 से 5:00 बजे तक 3 लाइव इंटरएक्टिव मास्टरक्लास। यूट्यूब पर देखें, आधिकारिक एडोब एक्सप्रेस टेम्पलेट्स का उपयोग करें और अपनी डिजिटल कहानियां बनाएं!',
     render: function(lang) { return renderStudentBootcampSection(); }
+  },
+  'winter-bootcamp': {
+    num: '❄️',
+    tagEn: 'Section 5 • Winter Bootcamp',
+    tagHi: 'सेक्शन 5 • विंटर बूटकैंप',
+    titleEn: 'KVS Winter Bootcamp (December 24 – 28, 2026)',
+    titleHi: 'केवीएस विंटर बूटकैंप (24 – 28 दिसंबर 2026)',
+    descEn: '3 Live winter masterclasses from 4:00 PM to 5:00 PM IST with 6 Adobe Express activities: Festival Starter Kit, Christmas Greetings, Year-End Stamp, Personal Merchandise, Gratitude Journal & Postcard.',
+    descHi: 'शाम 4:00 से 5:00 बजे तक 3 लाइव शीतकालीन सत्र और 6 एडोब एक्सप्रेस गतिविधियाँ: फेस्टिवल स्टार्टर किट, क्रिसमस ग्रीटिंग्स, ईयर-एंड स्टैम्प, पर्सनल मर्चेंडाइज़, ग्रैटिट्यूड जर्नल और पोस्टकार्ड।',
+    render: function(lang) { return renderStudentWinterBootcampSection(); }
   }
   /*
   // Sections 5, 6, 7 [Commented out as not needed now]
@@ -3355,7 +3634,8 @@ var STUDENT_SECTIONS_DATA = {
 /* ===== NAVIGATION CONTROLLER ===== */
 function openSection(num, noScroll) {
   if (!num) return;
-  var normKey = (num + '').toLowerCase() === 'bootcamp' ? 'bootcamp' : (num + '');
+  var lowKey = (num + '').toLowerCase();
+  var normKey = lowKey === 'bootcamp' ? 'bootcamp' : ((lowKey === 'winter-bootcamp' || lowKey === 'winterbootcamp') ? 'winter-bootcamp' : (num + ''));
   var data = STUDENT_SECTIONS_DATA[normKey] || STUDENT_SECTIONS_DATA[num];
   if (!data) return;
   if (normKey === '3' && currentOpenSection !== '3') {
@@ -3425,7 +3705,8 @@ window.addEventListener('hashchange', function() {
   var hash = location.hash;
   if (hash.indexOf('#section-') === 0) {
     var rawKey = hash.replace('#section-', '');
-    var normKey = rawKey.toLowerCase() === 'bootcamp' ? 'bootcamp' : rawKey;
+    var lowRaw = rawKey.toLowerCase();
+    var normKey = lowRaw === 'bootcamp' ? 'bootcamp' : ((lowRaw === 'winter-bootcamp' || lowRaw === 'winterbootcamp') ? 'winter-bootcamp' : rawKey);
     if (STUDENT_SECTIONS_DATA[normKey] || STUDENT_SECTIONS_DATA[rawKey]) {
       var resolved = STUDENT_SECTIONS_DATA[normKey] ? normKey : rawKey;
       if (currentOpenSection !== resolved) {
@@ -3443,7 +3724,8 @@ window.addEventListener('DOMContentLoaded', function() {
   var hash = location.hash;
   if (hash.indexOf('#section-') === 0) {
     var rawKey = hash.replace('#section-', '');
-    var normKey = rawKey.toLowerCase() === 'bootcamp' ? 'bootcamp' : rawKey;
+    var lowRaw = rawKey.toLowerCase();
+    var normKey = lowRaw === 'bootcamp' ? 'bootcamp' : ((lowRaw === 'winter-bootcamp' || lowRaw === 'winterbootcamp') ? 'winter-bootcamp' : rawKey);
     if (STUDENT_SECTIONS_DATA[normKey] || STUDENT_SECTIONS_DATA[rawKey]) {
       var resolved = STUDENT_SECTIONS_DATA[normKey] ? normKey : rawKey;
       openSection(resolved);
