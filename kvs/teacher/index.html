@@ -751,6 +751,8 @@ footer p+p{margin-top:5px}
 .bc-winter-new { display: inline-flex; align-items: center; gap: 4px; background: #FEE2E2; color: #B91C1C; border: 1px solid #FECACA; padding: 2px 8px; border-radius: 999px; font-size: .68rem; font-weight: 900; margin-left: 6px; vertical-align: middle; }
 .bc-btn-sheet { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.34); color: #FFF; padding: 8px 16px; border-radius: 999px; font-size: .8rem; font-weight: 800; text-decoration: none; transition: all .18s; }
 .bc-btn-sheet:hover { background: rgba(255,255,255,0.24); color: #FFF; transform: translateY(-1px); }
+.bc-btn-gallery { display: flex; align-items: center; justify-content: center; gap: 6px; background: #6D28D9; color: #FFF; border: none; padding: 9px 16px; border-radius: 8px; font-size: .82rem; font-weight: 800; cursor: pointer; transition: all .18s; width: 100%; text-decoration: none; box-shadow: 0 2px 6px rgba(109,40,217,0.25); }
+.bc-btn-gallery:hover { background: #5B21B6; color: #FFF; transform: translateY(-1px); }
 .bc-activity-label { font-size: .72rem; font-weight: 900; color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; display: block; }
 
 /* CPD Subtabs & Leadership */
@@ -3036,6 +3038,7 @@ function renderTeacherBootcampSection() {
 function renderTeacherWinterBootcampSection() {
   var isHi = (currentLang === 'hi');
   var winterFormUrl = 'https://forms.gle/ucqTvub5EYTXMWLy8';
+  var winterGalleryUrl = 'https://adobe.ly/gallerylink';
   var winterSheetUrl = 'https://docs.google.com/spreadsheets/d/1Ok6eGJrKPfoj0T2I7YCTRfA6HasLmwMdM5wOhdTN9tc/edit?usp=sharing';
 
   var heroBanner =
@@ -3056,6 +3059,9 @@ function renderTeacherWinterBootcampSection() {
         '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">' +
           '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#059669;color:#FFF;padding:9px 18px;border-radius:999px;font-weight:800;font-size:.82rem;text-decoration:none;box-shadow:0 3px 10px rgba(5,150,105,0.4);border:none;">' +
             '📤 ' + (isHi ? 'छात्र सबमिशन फॉर्म (Google Form) ↗' : 'Student Submission Form (Google Form) ↗') +
+          '</a>' +
+          '<a href="' + winterGalleryUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#6D28D9;color:#FFF;padding:9px 18px;border-radius:999px;font-weight:800;font-size:.82rem;text-decoration:none;box-shadow:0 3px 10px rgba(109,40,217,0.4);border:none;">' +
+            '🖼️ ' + (isHi ? 'गैलरी लिंक — कार्य अपलोड करें ↗' : 'Gallery Links — Upload the Work ↗') +
           '</a>' +
           '<a href="' + winterSheetUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sheet">' +
             '📊 ' + (isHi ? 'मास्टर शेड्यूल शीट खोलें ↗' : 'Master Schedule Sheet ↗') +
@@ -3133,6 +3139,9 @@ function renderTeacherWinterBootcampSection() {
           '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sub">' +
             '📤 ' + (isHi ? 'छात्र सबमिशन फॉर्म (Google Form) ↗' : 'Student Submission Form (Google Form) ↗') +
           '</a>' +
+          '<a href="' + winterGalleryUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-gallery">' +
+            '🖼️ ' + (isHi ? 'गैलरी लिंक — कार्य अपलोड करें ↗' : 'Gallery Links — Upload the Work ↗') +
+          '</a>' +
         '</div>' +
       '</div>' +
 
@@ -3167,6 +3176,9 @@ function renderTeacherWinterBootcampSection() {
           '</a>' +
           '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sub">' +
             '📤 ' + (isHi ? 'छात्र सबमिशन फॉर्म (Google Form) ↗' : 'Student Submission Form (Google Form) ↗') +
+          '</a>' +
+          '<a href="' + winterGalleryUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-gallery">' +
+            '🖼️ ' + (isHi ? 'गैलरी लिंक — कार्य अपलोड करें ↗' : 'Gallery Links — Upload the Work ↗') +
           '</a>' +
         '</div>' +
       '</div>' +
@@ -3203,6 +3215,9 @@ function renderTeacherWinterBootcampSection() {
           '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-sub">' +
             '📤 ' + (isHi ? 'छात्र सबमिशन फॉर्म (Google Form) ↗' : 'Student Submission Form (Google Form) ↗') +
           '</a>' +
+          '<a href="' + winterGalleryUrl + '" target="_blank" rel="noopener noreferrer" class="bc-btn-gallery">' +
+            '🖼️ ' + (isHi ? 'गैलरी लिंक — कार्य अपलोड करें ↗' : 'Gallery Links — Upload the Work ↗') +
+          '</a>' +
         '</div>' +
       '</div>' +
 
@@ -3222,9 +3237,14 @@ function renderTeacherWinterBootcampSection() {
                   'Please share this official Google Form with students to submit their Adobe Express project share links across all 3 days (Dec 24, 26 & 28) and all 6 activities.') +
         '</p>' +
       '</div>' +
-      '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#059669;color:#FFF;text-decoration:none;font-weight:800;padding:12px 24px;border-radius:999px;box-shadow:0 4px 14px rgba(5,150,105,0.35);font-size:.9rem;white-space:nowrap;">' +
-        '📤 ' + (isHi ? 'सबमिशन फॉर्म खोलें ↗' : 'Open Submission Form ↗') +
-      '</a>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">' +
+        '<a href="' + winterFormUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#059669;color:#FFF;text-decoration:none;font-weight:800;padding:12px 22px;border-radius:999px;box-shadow:0 4px 14px rgba(5,150,105,0.35);font-size:.88rem;white-space:nowrap;">' +
+          '📤 ' + (isHi ? 'सबमिशन फॉर्म खोलें ↗' : 'Open Submission Form ↗') +
+        '</a>' +
+        '<a href="' + winterGalleryUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#6D28D9;color:#FFF;text-decoration:none;font-weight:800;padding:12px 22px;border-radius:999px;box-shadow:0 4px 14px rgba(109,40,217,0.35);font-size:.88rem;white-space:nowrap;">' +
+          '🖼️ ' + (isHi ? 'गैलरी लिंक — कार्य अपलोड करें ↗' : 'Gallery Links — Upload the Work ↗') +
+        '</a>' +
+      '</div>' +
     '</div>' +
     '<p style="font-size:.76rem;color:var(--ink-3);margin:10px 4px 0;">' +
       (isHi ? 'ℹ️ नोट: दिन 3 का यूट्यूब लाइव लिंक (पोस्टर QR कोड एवं एम्बेडेड हाइपरलिंक से सत्यापित) आधिकारिक 2026 सत्र खोलता है।' :
