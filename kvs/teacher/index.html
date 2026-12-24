@@ -3246,6 +3246,31 @@ function renderTeacherWinterBootcampSection() {
         '</a>' +
       '</div>' +
     '</div>' +
+    '<div style="background:var(--surface);border:1.5px solid #6D28D9;border-left:5px solid #6D28D9;border-radius:var(--radius);padding:20px 24px;margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;box-shadow:0 4px 14px rgba(109,40,217,0.08);">' +
+      '<div style="flex:1;min-width:260px;">' +
+        '<div style="font-size:.74rem;font-weight:900;color:#6D28D9;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px;">' +
+          '📱 ' + (isHi ? 'स्कैन करें और अपना कार्य अपलोड करें' : 'Scan QR Code • Share on Smartboard') +
+        '</div>' +
+        '<h4 style="font-size:1.05rem;font-weight:900;color:var(--ink);margin-bottom:6px;">' +
+          (isHi ? 'विंटर बूटकैंप गैलरी QR कोड' : 'KVS Winter Bootcamp Gallery QR Code') +
+        '</h4>' +
+        '<p style="font-size:.85rem;color:var(--ink-2);margin:0 0 12px;line-height:1.45;">' +
+          (isHi ? 'कक्षा में स्मार्टबोर्ड पर यह QR कोड दिखाएं ताकि छात्र फ़ोन से स्कैन करके एडोब एक्सप्रेस पब्लिक गैलरी में अपना कार्य अपलोड कर सकें।' :
+                  'Display this QR code on the classroom smartboard so students can scan it to open the official Adobe Express Winter Bootcamp Gallery and upload their work.') +
+        '</p>' +
+        '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">' +
+          '<a href="' + winterGalleryUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#6D28D9;color:#FFF;text-decoration:none;font-weight:800;padding:9px 18px;border-radius:999px;font-size:.84rem;white-space:nowrap;border:none;">' +
+            '🖼️ ' + (isHi ? 'गैलरी खोलें ↗' : 'Open Gallery ↗') +
+          '</a>' +
+          '<a href="assets/winter_bootcamp_gallery_qr.png" target="_blank" rel="noopener noreferrer" download class="btn btn-ghost" style="border:1.5px solid #C4B5FD;color:#5B21B6;font-weight:800;padding:8px 16px;border-radius:999px;font-size:.82rem;text-decoration:none;white-space:nowrap;">' +
+            '↓ ' + (isHi ? 'QR डाउनलोड करें' : 'Download QR') +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+      '<a href="assets/winter_bootcamp_gallery_qr.png" target="_blank" rel="noopener noreferrer" title="' + (isHi ? 'बड़ा QR कोड देखें' : 'Click to enlarge QR code') + '" style="display:inline-flex;padding:8px;background:#FFF;border:1.5px solid #DDD6FE;border-radius:12px;box-shadow:0 4px 12px rgba(109,40,217,0.12);flex-shrink:0;">' +
+        '<img src="assets/winter_bootcamp_gallery_qr.png?v=1" alt="KVS Winter Bootcamp Gallery QR Code" width="148" height="148" style="display:block;width:148px;height:148px;image-rendering:pixelated;" loading="lazy" decoding="async">' +
+      '</a>' +
+    '</div>' +
     '<p style="font-size:.76rem;color:var(--ink-3);margin:10px 4px 0;">' +
       (isHi ? 'ℹ️ नोट: दिन 3 का यूट्यूब लाइव लिंक (पोस्टर QR कोड एवं एम्बेडेड हाइपरलिंक से सत्यापित) आधिकारिक 2026 सत्र खोलता है।' :
               'ℹ️ Note: Day 3\'s YouTube link points to the verified 2026 livestream from the poster QR code & embedded PDF hyperlink.') +
